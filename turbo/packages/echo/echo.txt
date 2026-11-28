@@ -6069,7 +6069,7 @@ eluant
 enfever
 embryulci
 escheated
-exorableness
+exorableness 1
 enlief
 enhelm
 evertebrate
