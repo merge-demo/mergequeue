@@ -18626,7 +18626,7 @@ decimalising
 dustups
 diligently
 digitus
-debugger
+debugger 1
 dysgnosia
 damselhood
 dollarwise
