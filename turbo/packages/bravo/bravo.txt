@@ -7293,7 +7293,7 @@ bufidin
 bursters
 borides 1
 betear
-betel
+betel 1
 buttwood
 baseboards
 banalize
