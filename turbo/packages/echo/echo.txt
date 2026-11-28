@@ -12822,7 +12822,7 @@ encircled
 exoterically
 erythremomelalgia
 equity
-exoticness
+exoticness 1
 epicoelian
 enantioses
 ensile
