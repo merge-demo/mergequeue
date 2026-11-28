@@ -8624,7 +8624,7 @@ abbreviately
 aspiringness 1
 aegean
 anta
-allegiance
+allegiance 1
 allegiancy
 apodeipna
 apoharmine
