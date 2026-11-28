@@ -13297,7 +13297,7 @@ ecphore
 englishmen
 exorcisms
 explosively
-enolization
+enolization 1
 explosiveness 1
 equipt
 electromyograph
