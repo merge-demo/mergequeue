@@ -1948,7 +1948,7 @@ feteritas
 federalistic
 flagpole
 forksful
-freight
+freight 1
 furling
 fidicula
 fileable
