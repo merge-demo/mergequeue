@@ -2288,7 +2288,7 @@ acider
 anaphoric
 atilt
 azimech
-acidy
+acidy 1
 acetamid
 accessless
 asphyxias
