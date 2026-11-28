@@ -8582,7 +8582,7 @@ awns
 advisatory
 alkahestic
 admonishment
-allantoidean
+allantoidean 1
 allantoin
 afterings
 analyzer
