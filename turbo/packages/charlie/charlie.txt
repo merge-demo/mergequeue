@@ -31651,7 +31651,7 @@ carduelis
 conscripttion
 cuscohygrin
 cruciferous
-cuscus
+cuscus 1
 cuscuta
 convivio
 choiciest
