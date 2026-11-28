@@ -3215,7 +3215,7 @@ defeminized
 dipsadine
 dysmerism
 dryth
-drool
+drool 1
 dens
 dolichocnemic
 drunkards
