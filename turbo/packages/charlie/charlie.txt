@@ -15196,7 +15196,7 @@ centipede
 conforms
 cade
 clairseach
-caplan
+caplan 1
 cloisteral
 cardiemphraxia
 compresses
