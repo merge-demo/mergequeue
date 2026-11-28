@@ -5690,7 +5690,7 @@ ferratin
 footpound
 folioliferous
 fluidmeter
-flannelette
+flannelette 1
 fresnels
 factional
 facilitator
