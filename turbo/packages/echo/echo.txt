@@ -7185,7 +7185,7 @@ ephebi
 entender
 epistasis
 euphonym
-enchesoun
+enchesoun 1
 ensample
 evenlight
 embarren
