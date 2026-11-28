@@ -3617,7 +3617,7 @@ adatom
 adenitis
 alces
 anomaloscope
-adenoacanthoma
+adenoacanthoma 1
 adenocarcinomas
 antipellagric
 adenochrome
