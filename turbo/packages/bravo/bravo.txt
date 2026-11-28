@@ -5087,7 +5087,7 @@ beflag
 bamboo
 binits
 basilicon
-beflagged
+beflagged 1
 broidering
 bodymaking
 braconidae
