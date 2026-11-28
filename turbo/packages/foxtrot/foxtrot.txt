@@ -6611,7 +6611,7 @@ fogey 1
 foulbrood
 focalizes
 forwrap
-forgave
+forgave 1
 formulaically
 femalely
 fineish
