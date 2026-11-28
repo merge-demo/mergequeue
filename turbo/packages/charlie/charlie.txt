@@ -111,7 +111,7 @@ cronish
 cabildo
 cabildos
 cabin
-cabinet
+cabinet 1
 cladophyllum
 cabineting
 codshead
