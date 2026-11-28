@@ -7666,7 +7666,7 @@ espece
 epicuticle
 encircling
 editorializer
-extroversion
+extroversion 1
 epicuticular
 entomotomist
 ectodactylism
