@@ -31024,7 +31024,7 @@ carbaryl
 cuminic
 classes
 cryoplankton
-chry
+chry 1
 cummerbund
 cummerbunds
 cummers
