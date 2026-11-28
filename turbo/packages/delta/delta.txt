@@ -1722,7 +1722,7 @@ dearness
 douanier
 deteriorative
 dispensations
-decostate
+decostate 1
 defensibility
 deaspiration
 degree
