@@ -14633,7 +14633,7 @@ divvy
 derating
 depressing
 diallel
-docmac
+docmac 1
 dixain
 decentre
 diplococcocci
