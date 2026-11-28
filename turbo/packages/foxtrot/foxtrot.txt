@@ -5405,7 +5405,7 @@ flyswat
 feldspathization
 figuration 1
 fittest
-fruittime
+fruittime 1
 forthbringer
 formable
 flecking
