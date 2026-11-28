@@ -13464,7 +13464,7 @@ electrolyse
 ensuingly
 encopresis
 eatanswill
-emf
+emf 1
 elizabethanize
 euros
 expurgate
