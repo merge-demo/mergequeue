@@ -13859,7 +13859,7 @@ ethnozoological
 equipotentiality
 endotropic
 eelpot
-equivocation
+equivocation 1
 evaporize
 ethanamide 1
 ethionic
