@@ -7757,7 +7757,7 @@ deoxygenate
 disastimeter
 dogmatization
 disaggregative
-deadweight
+deadweight 1
 deviser
 devising
 direption
