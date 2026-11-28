@@ -2592,7 +2592,7 @@ camphires
 censuses
 cyclotrons
 cheesing
-canebrake
+canebrake 1
 cardioschisis
 cementmaking
 canebrakes
