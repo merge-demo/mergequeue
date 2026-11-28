@@ -6025,7 +6025,7 @@ enumerates
 enkidu
 ekatantalum
 enterospasm
-empaler
+empaler 1
 enhydrinae
 evenminded
 empiry
