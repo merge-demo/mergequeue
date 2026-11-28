@@ -27813,7 +27813,7 @@ coccidiosis
 coxes
 creeper
 chondrogeny
-coxitis
+coxitis 1
 crocin
 checkouts
 coupee
