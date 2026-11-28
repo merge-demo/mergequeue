@@ -10678,7 +10678,7 @@ gurl
 geocentricism
 glyceryl
 grove
-goldin
+goldin 1
 glyphographic
 generalty
 glycerols

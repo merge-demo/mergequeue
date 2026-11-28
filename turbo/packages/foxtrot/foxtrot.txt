@@ -3953,7 +3953,7 @@ furcating
 fogyism
 foxtongue
 foal
-freehold
+freehold 1
 footways
 funneling 1
 feedbacks
