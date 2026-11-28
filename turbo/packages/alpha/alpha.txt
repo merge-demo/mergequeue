@@ -23704,7 +23704,7 @@ aceology
 algorism
 auriflamme
 authorize
-aurigerous
+aurigerous 1
 aurigraphy
 aurotellurite
 akanekunik
