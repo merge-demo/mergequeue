@@ -12944,7 +12944,7 @@ evacuative
 erythrol
 expectantly
 expectation
-emictory
+emictory 1
 exclusion
 equipartile
 epicyclical
