@@ -15493,7 +15493,7 @@ boundary
 breaststroker
 breadberry
 bodoni
-banding
+banding 1
 burgh
 babyish
 batzen
