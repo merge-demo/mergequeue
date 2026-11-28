@@ -1044,7 +1044,7 @@ darlingness
 darn
 darndest
 darnels
-destandardize
+destandardize 1
 dishes
 diacodium
 disobliging
