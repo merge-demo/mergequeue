@@ -21614,7 +21614,7 @@ arthrosia
 adjudgment
 automolite
 allegement
-antiphonaries
+antiphonaries 1
 angary
 allegorist
 asporogenic
