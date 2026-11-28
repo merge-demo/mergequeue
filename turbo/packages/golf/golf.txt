@@ -10064,7 +10064,7 @@ gage
 graveolency
 gravedigger
 gelofer
-gimmal
+gimmal 1
 gyneconitis
 grabens
 gumshoed
