@@ -1334,7 +1334,7 @@ derelinquish
 didappers
 daunt
 disfellowship
-daunted
+daunted 1
 dhobies
 daunters
 daffy
