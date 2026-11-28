@@ -8682,7 +8682,7 @@ growthless
 goopy
 geyser
 glossless
-gobmouthed
+gobmouthed 1
 gateado
 gritty
 gres 2
