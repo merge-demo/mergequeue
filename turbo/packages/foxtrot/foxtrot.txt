@@ -4293,7 +4293,7 @@ foreshortens
 foiblesse
 foreordains
 fendable
-flunkyism
+flunkyism 1
 fastuous
 firk
 febrifuges
