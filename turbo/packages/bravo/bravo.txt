@@ -4002,7 +4002,7 @@ baetuli
 boilermaking
 butcheries
 beakerman
-bellite
+bellite 1
 beakermen
 bacitracin
 bunraku
