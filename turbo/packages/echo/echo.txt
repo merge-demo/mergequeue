@@ -11614,7 +11614,7 @@ exclosure
 emollition
 exacerbates
 empaneled
-enhances
+enhances 1
 enforcibility
 electrolytes
 embordering
