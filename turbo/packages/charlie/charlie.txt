@@ -23595,7 +23595,7 @@ collimators
 continuality
 conchiolin
 continuancy
-clupein
+clupein 1
 contretemps
 cheeky
 catholicising
