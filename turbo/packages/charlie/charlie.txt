@@ -14303,7 +14303,7 @@ cuneonavicular 1
 circumrotatory
 calochortus
 cask
-connectivity
+connectivity 1
 circumscribable
 condescend
 circumscribed
