@@ -4260,7 +4260,7 @@ fascistic
 faxed
 fatting
 fireplug
-firepot
+firepot 1
 foreflank
 forebooms
 flots
