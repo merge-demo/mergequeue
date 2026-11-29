@@ -4634,7 +4634,7 @@ epimerising
 eusuchian
 eddies
 excretionary
-efferous
+efferous 1
 enrapting
 eustachian 1
 eristalis
