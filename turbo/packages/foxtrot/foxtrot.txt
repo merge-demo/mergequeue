@@ -8152,7 +8152,7 @@ fibulas 1
 fasthold
 fribbling
 fideicommissor
-fructuously
+fructuously 1
 fingerboards
 fuliginous
 fidgeting
