@@ -7095,7 +7095,7 @@ factious
 fusional
 fingerstall
 fadmonger
-fewsome
+fewsome 1
 foolproof
 foolproofness
 ferret
