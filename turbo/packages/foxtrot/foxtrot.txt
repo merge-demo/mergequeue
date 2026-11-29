@@ -5906,7 +5906,7 @@ fencepost
 foetalism
 furlers
 frangent
-formlessness
+formlessness 1
 flockwise 1
 ferruginate
 fusibility
