@@ -12122,7 +12122,7 @@ angiosclerosis
 acidity
 avenalin
 admonitor
-anastomosing
+anastomosing 1
 anastrophy
 advisements
 activital
