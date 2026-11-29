@@ -7850,7 +7850,7 @@ formulate 1
 filler
 furison
 foreshots
-facings
+facings 1
 flenses
 franger
 farnesols

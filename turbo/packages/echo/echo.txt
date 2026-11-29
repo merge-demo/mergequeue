@@ -8571,7 +8571,7 @@ ejaculative
 eumorphic
 enunciative
 etheriform
-equatorwards
+equatorwards 1
 excessmen
 ectomeric
 ecalcarate
