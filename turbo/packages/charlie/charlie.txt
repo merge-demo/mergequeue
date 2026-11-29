@@ -17094,7 +17094,7 @@ coaction
 coactive
 counterquip
 coactively
-clubwoman
+clubwoman 1
 coacts
 companionized
 cavings
