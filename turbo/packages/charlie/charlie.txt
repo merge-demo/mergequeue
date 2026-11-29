@@ -27016,7 +27016,7 @@ counterparry
 counterpart
 counterpassant
 counterpendent
-culpa
+culpa 1
 chartae
 counterpicture
 combretum
