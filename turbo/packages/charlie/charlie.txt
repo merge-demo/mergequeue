@@ -5521,7 +5521,7 @@ cataclinal
 cataclysmal
 coumbite
 cratometer
-cataclysmatist
+cataclysmatist 1
 cataclysmic
 cataclysmically
 crowboot
