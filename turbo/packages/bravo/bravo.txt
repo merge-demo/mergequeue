@@ -5888,7 +5888,7 @@ bronchophonic
 bared
 belonging
 basisphenoid
-believing
+believing 1
 belongs
 bicameral
 bugdom
