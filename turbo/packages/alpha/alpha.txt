@@ -21899,7 +21899,7 @@ aplacophoran
 asbestous
 assistance
 agleam
-antithesize
+antithesize 1
 alphabet
 admonitive
 assister
