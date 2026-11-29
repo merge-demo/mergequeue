@@ -23508,7 +23508,7 @@ avert
 augure
 alliteratively
 augured
-abeigh
+abeigh 1
 anteroposteriorly
 anarcotin
 astasia
