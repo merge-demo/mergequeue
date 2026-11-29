@@ -2106,7 +2106,7 @@ dromedary
 dissyllabism
 defenseman
 decameral
-doline
+doline 1
 diapasm
 daunts
 doab
