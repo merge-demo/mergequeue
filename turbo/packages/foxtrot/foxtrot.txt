@@ -4730,7 +4730,7 @@ fougue
 feathermonger
 fratchety
 fijian
-fulgor
+fulgor 1
 ferrugineous
 flabella
 flyweight
