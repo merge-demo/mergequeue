@@ -8699,7 +8699,7 @@ epilepsy
 ejecta
 equipotential
 exconjugant
-epulotic
+epulotic 1
 equiprobably
 eldfather
 equiproportional
