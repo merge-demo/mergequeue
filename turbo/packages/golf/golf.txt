@@ -52,7 +52,7 @@ groats
 gargantua 1
 galatotrophic
 graperies
-gangue
+gangue 1
 gullish
 glaucolite
 guemal
