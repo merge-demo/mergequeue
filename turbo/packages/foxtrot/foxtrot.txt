@@ -5434,7 +5434,7 @@ feasten
 forefigure
 furor
 flurt 1
-fittingness
+fittingness 1
 floricultural
 fault
 firstfruits
