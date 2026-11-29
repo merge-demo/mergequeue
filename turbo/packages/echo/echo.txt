@@ -9826,7 +9826,7 @@ eatables
 entrance
 enanthema
 estats
-eternise
+eternise 1
 elenchtical
 exact
 estrich
