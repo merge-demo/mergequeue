@@ -9875,7 +9875,7 @@ beasties
 besmirches
 bitter 1
 bitterbloom
-bittered
+bittered 1
 beyerite
 bitterender
 boulevardize
