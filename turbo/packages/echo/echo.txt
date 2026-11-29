@@ -8319,7 +8319,7 @@ electrodeposit
 elev
 expressibly
 endured
-enchannel
+enchannel 1
 exercised
 emulating
 eagling
