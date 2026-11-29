@@ -4228,7 +4228,7 @@ dumpy
 disconformities
 delsartian
 downplayed
-dislocate
+dislocate 1
 dismaler
 diactinism
 deltalike
