@@ -18246,7 +18246,7 @@ classico 1
 coffeepots
 colloidize
 coffeeroom
-coffees
+coffees 1
 counterview
 continuant
 coffer
