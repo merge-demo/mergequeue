@@ -8636,7 +8636,7 @@ denatured
 diarrhea
 dows
 deathtime
-decarchy
+decarchy 1
 diarrhoeal
 downbeard
 dephysicalize
