@@ -7470,7 +7470,7 @@ damneder
 dodgery
 detrusion
 detumescence
-deposal
+deposal 1
 detune
 disruptionist
 detuning
