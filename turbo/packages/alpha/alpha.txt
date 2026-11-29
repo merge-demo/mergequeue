@@ -23158,7 +23158,7 @@ attendment
 aposoro 1
 attendress
 asteriscus
-attends
+attends 1
 acquittance
 agitate
 almshouses
