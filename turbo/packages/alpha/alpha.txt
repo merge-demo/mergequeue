@@ -22835,7 +22835,7 @@ atmolysis
 abecedaire
 atmolyzation
 atmologic
-anisotropous
+anisotropous 1
 albopannin
 arya
 atmometric
