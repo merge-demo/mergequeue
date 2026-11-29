@@ -19923,7 +19923,7 @@ armlets 1
 aiguellette
 asymbiotic
 aeolis
-armlike
+armlike 1
 armlock
 armonicas
 autoconvection
