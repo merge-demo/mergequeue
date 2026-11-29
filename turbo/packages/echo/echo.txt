@@ -14004,7 +14004,7 @@ extrapolatory
 entemple
 extraposition 1
 electrolytic
-exoskeleton
+exoskeleton 1
 extraprofessional
 extrapunitive
 endogen
