@@ -4986,7 +4986,7 @@ aeronaut
 alkalizing
 aeronautic
 argentose
-absorb
+absorb 1
 agama
 anticipations
 aeronautical
