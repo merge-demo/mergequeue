@@ -1637,7 +1637,7 @@ fretize
 fleuronnee
 fleaseed
 fellmongery
-fawners
+fawners 1
 frowned
 fulgurator
 futilities
