@@ -6875,7 +6875,7 @@ cloze
 celsian
 celt
 cofaster
-celtiberian
+celtiberian 1
 celticize
 celtidaceae
 celtiform
