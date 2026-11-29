@@ -7239,7 +7239,7 @@ forepeak
 fordwine 1
 footstall
 filature
-fridays
+fridays 1
 foreignize
 fleetings
 forel
