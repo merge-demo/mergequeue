@@ -6432,7 +6432,7 @@ farset
 fluorimetric 1
 fluorobenzene
 fructifies
-frizing
+frizing 1
 flasker
 foreship
 frivoled
