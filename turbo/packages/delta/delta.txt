@@ -8064,7 +8064,7 @@ descaled
 dafter
 dhooras
 dhooties
-dhootis
+dhootis 1
 denaturant
 domesticated
 dysgenetic
