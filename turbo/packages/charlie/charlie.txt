@@ -4678,7 +4678,7 @@ cabmen
 coupleress
 carouse
 caroused
-carousels
+carousels 1
 carp
 carpalia
 celiocele

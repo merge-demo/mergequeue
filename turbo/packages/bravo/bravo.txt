@@ -5083,7 +5083,7 @@ behoof
 balconette
 brachiofacial
 boundedness
-beflag
+beflag 1
 bamboo
 binits
 basilicon
