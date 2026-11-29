@@ -1992,7 +1992,7 @@ encyclopedist
 electrine
 edward
 enolate
-exophoric
+exophoric 1
 experienceless
 eryngo
 ekron
