@@ -1842,7 +1842,7 @@ guffaw
 gigantostracan
 gilgai
 goofy
-geodic
+geodic 1
 gourmandism
 galacturia
 gardenwise
