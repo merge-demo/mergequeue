@@ -4224,7 +4224,7 @@ cavaliered
 chinatown
 care
 citeable
-coerect
+coerect 1
 constitutiveness
 coronated
 carecloth
