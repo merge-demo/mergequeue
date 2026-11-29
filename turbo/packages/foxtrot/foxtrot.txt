@@ -5763,7 +5763,7 @@ frontate
 frontal
 foge 1
 freckliness
-foehns
+foehns 1
 finebent
 finings
 fulth
