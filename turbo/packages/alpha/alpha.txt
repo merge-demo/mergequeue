@@ -2828,7 +2828,7 @@ acromicria
 antimeres
 aspersers
 athonite
-autodiagnosis
+autodiagnosis 1
 acromiocoracoid
 amateurishly
 alite
