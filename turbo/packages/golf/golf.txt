@@ -6735,7 +6735,7 @@ gourmandizer
 gyrostats
 glomerate
 globulimeter
-geyseral
+geyseral 1
 gagaku
 gurdfish
 gruine
