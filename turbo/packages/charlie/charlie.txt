@@ -31880,7 +31880,7 @@ creamfruit
 chilies
 cipaye
 chloragen
-codable
+codable 1
 carrageenan
 catabiotic
 cutting
