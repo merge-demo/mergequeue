@@ -8702,7 +8702,7 @@ exconjugant
 epulotic
 equiprobably
 eldfather
-equiproportional
+equiproportional 1
 ebulliently
 equiproportionality
 egocentrism
