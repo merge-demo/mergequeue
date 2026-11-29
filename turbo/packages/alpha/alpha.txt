@@ -18286,7 +18286,7 @@ affidavit
 agoras
 alsoon
 arabians
-armor
+armor 1
 andarko
 amity
 aerogel
