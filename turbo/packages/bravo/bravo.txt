@@ -9946,7 +9946,7 @@ bituminous
 bisecting
 bilinguality 1
 bridleman
-burbles
+burbles 1
 biases
 bivalence
 blethering
