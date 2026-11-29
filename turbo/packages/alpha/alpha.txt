@@ -12508,7 +12508,7 @@ anecdotic
 anova
 aluminiform
 appealed
-anechoic
+anechoic 1
 amazed
 adar
 anelasticity
