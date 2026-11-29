@@ -9216,7 +9216,7 @@ dielectric 1
 doziest
 disparately
 dismerit
-deputing
+deputing 1
 discontinuor
 drosophilidae
 debarkation
