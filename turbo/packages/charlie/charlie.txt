@@ -6976,7 +6976,7 @@ ceremonially
 cuerda
 counterimitation
 censitaire
-champion
+champion 1
 curiosity
 caching
 chitchats
