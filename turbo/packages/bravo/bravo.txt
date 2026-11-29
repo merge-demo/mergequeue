@@ -3038,7 +3038,7 @@ barter
 blechnoid
 brilliancy
 blood
-bullace
+bullace 1
 bartholomewtide 1
 bartisan
 broadhorn
