@@ -2086,7 +2086,7 @@ freeform
 fideistic 1
 fogle
 federalist
-foreseeability
+foreseeability 1
 floriculture
 felicitator
 fudger
