@@ -6081,7 +6081,7 @@ gnawers
 grinningly
 grane
 gnathopodite
-gneissic
+gneissic 1
 gasifying
 gruffiness
 gladiators
