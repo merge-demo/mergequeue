@@ -9732,7 +9732,7 @@ deerdrive
 dilates 1
 distasteful
 dartars
-disapprovable
+disapprovable 1
 descender
 decolourization
 dilatometer
