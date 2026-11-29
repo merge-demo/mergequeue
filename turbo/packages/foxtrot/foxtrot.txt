@@ -9445,7 +9445,7 @@ flippery
 flexibly
 furnaceman
 fistful
-fulcrate 1
+fulcrate 2
 furculum
 fastwalk
 febricitant
