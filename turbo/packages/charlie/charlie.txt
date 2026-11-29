@@ -3805,7 +3805,7 @@ chorioid
 cacochymical
 carbohydride
 carbohydrogen
-carboy
+carboy 1
 celestes
 carboys
 cyathoid
