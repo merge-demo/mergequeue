@@ -10285,7 +10285,7 @@ dionize
 dependability
 diophysite
 dealates
-diphthongic
+diphthongic 1
 dunkling
 diosmin
 diabological 1
