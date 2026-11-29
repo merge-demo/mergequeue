@@ -13672,7 +13672,7 @@ doucin
 degases
 dissymmetric
 disturbances
-demisemitone
+demisemitone 1
 delectability
 dissymmetrically
 danseurs
