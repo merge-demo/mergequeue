@@ -1027,7 +1027,7 @@ fretful
 filicornia
 flatboats 1
 finalists
-farinometer
+farinometer 1
 farinose
 founce
 flourishing
