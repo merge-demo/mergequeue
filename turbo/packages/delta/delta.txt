@@ -3711,7 +3711,7 @@ drabble
 drepanoid
 didact
 dehydrogenate
-derogatory
+derogatory 1
 dawtet
 distillable
 disentangled
