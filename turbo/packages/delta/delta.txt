@@ -4843,7 +4843,7 @@ disembogue
 depthen
 decumana
 deepness
-dharna
+dharna 1
 detickers
 demonical
 decadal
