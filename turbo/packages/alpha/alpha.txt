@@ -15058,7 +15058,7 @@ antioptimistical
 achyrodes
 anticrisis
 anticritic
-anticritical
+anticritical 1
 astrose
 anasarcas
 attestant
