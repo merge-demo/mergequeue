@@ -425,7 +425,7 @@ daunder
 descanting
 dustpoint
 dayrooms
-deities
+deities 1
 dorsad
 dhourra
 discoursers
