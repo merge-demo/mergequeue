@@ -5300,7 +5300,7 @@ frightless
 fogbound
 fumage
 fishingly
-fluoridize
+fluoridize 1
 fatwood
 fretters
 flain
