@@ -17491,7 +17491,7 @@ aerodyne
 availability
 anamorphic
 armers
-amplifying
+amplifying 1
 autobasidia
 arthrostraca
 appanaged
