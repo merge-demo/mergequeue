@@ -18677,7 +18677,7 @@ darwinically
 detersively
 dwarfs
 dwindled
-dwindlement
+dwindlement 1
 deports
 dwindles
 dehisced
