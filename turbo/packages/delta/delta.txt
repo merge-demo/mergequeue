@@ -6210,7 +6210,7 @@ daredevil
 ditted
 decemvir 1
 deadwort
-derivativeness
+derivativeness 1
 dacoit
 derivedness
 dawks
