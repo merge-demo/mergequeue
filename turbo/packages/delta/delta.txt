@@ -18508,7 +18508,7 @@ datch
 drongos
 durances
 downcast
-delegative
+delegative 1
 divorced
 duraspinalis
 diacritic
