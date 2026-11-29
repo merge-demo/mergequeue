@@ -1334,7 +1334,7 @@ benzamino 1
 barbed
 balases
 balat
-basellaceous
+basellaceous 1
 balatron
 benzaldiphenyl
 blatchang
