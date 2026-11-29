@@ -29691,7 +29691,7 @@ croisee
 coetanean
 croises
 croisette
-cambiform
+cambiform 1
 croissant 1
 croissante
 crojack
