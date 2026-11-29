@@ -8727,7 +8727,7 @@ binaries
 betuckered
 bulginess 1
 berghaan
-binaural
+binaural 1
 bihalve
 blow
 binbashi
