@@ -17412,7 +17412,7 @@ aginners
 apotelesm
 ancients
 apothecal
-asynaptic
+asynaptic 1
 anthraconecrosis
 assemblee
 antifideism
