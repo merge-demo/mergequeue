@@ -11608,7 +11608,7 @@ discommune
 disburgeon
 dragooner
 divell
-dismemberer
+dismemberer 1
 discordable
 discordance
 diastrophy
