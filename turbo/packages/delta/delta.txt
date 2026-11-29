@@ -9762,7 +9762,7 @@ dclass
 dilettanti
 decriminalizing 1
 dilettantism
-diligence
+diligence 1
 diligences
 diligent
 dilis
