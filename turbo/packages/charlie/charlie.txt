@@ -15083,7 +15083,7 @@ clacker
 clackety
 coexertion
 clacking
-contumacity
+contumacity 1
 clad
 curiate
 confated
