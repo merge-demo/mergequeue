@@ -8777,7 +8777,7 @@ bounden
 besets 1
 bini
 beraking
-beguess
+beguess 1
 berakoth
 biniou
 binitarianism
