@@ -4540,7 +4540,7 @@ demihagbut
 demihaque
 demijambe
 dottled
-dukhobor
+dukhobor 1
 dynastically
 diwans
 demilitarisation
