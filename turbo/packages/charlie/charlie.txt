@@ -8010,7 +8010,7 @@ civilianization
 caryophyllaceous 1
 chador
 chaenolobus
-chamaephyte
+chamaephyte 1
 chaetae
 chemin
 chaetal
