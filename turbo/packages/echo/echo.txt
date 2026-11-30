@@ -12242,7 +12242,7 @@ emarginating
 ensignry 1
 expiate
 entrochus
-efflorescency
+efflorescency 1
 enteromegaly
 els
 everduring
