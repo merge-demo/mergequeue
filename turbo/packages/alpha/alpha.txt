@@ -11955,7 +11955,7 @@ aupaka
 anchylosis
 ancientness
 ataraxic
-anew
+anew 1
 amenism
 aricin
 anapaite
