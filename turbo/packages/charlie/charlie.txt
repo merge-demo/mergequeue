@@ -14313,7 +14313,7 @@ cardinally
 circumsinous
 circumsolar
 collow
-cocciferous
+cocciferous 1
 circumspangle
 caudal
 crambid
