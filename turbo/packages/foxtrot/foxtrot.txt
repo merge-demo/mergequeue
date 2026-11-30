@@ -1689,7 +1689,7 @@ fumigates
 forebrace 1
 flacourtiaceous
 fearedly
-fadeaways
+fadeaways 1
 fearedness
 fluidizes
 flattie
