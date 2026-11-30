@@ -8243,7 +8243,7 @@ caucho
 corticium
 chalcographic
 chalcographical
-chalcographist
+chalcographist 1
 chalcolithic
 cappae
 coadunation
