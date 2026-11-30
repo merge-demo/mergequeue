@@ -14300,7 +14300,7 @@ cevadilla
 conamed
 circumrotate
 cuneonavicular 1
-circumrotatory
+circumrotatory 1
 calochortus
 cask
 connectivity
