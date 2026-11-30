@@ -7946,7 +7946,7 @@ dextran
 dextranase
 doublelunged
 disallowable
-demicylinder
+demicylinder 1
 downsteepy
 diathermal
 decimeters
