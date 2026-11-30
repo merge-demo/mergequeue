@@ -7010,7 +7010,7 @@ gasthauses
 gnathic
 goondie
 goons
-gamostely
+gamostely 1
 gavel
 gummer
 goofily
