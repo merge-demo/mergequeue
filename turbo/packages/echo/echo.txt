@@ -1897,7 +1897,7 @@ errata
 eximiousness
 exacta
 effectively
-encashes
+encashes 1
 evanescency
 expulsion
 ethnics
