@@ -18977,7 +18977,7 @@ confidentiary
 clumped
 collators
 catenulate
-coenobitic
+coenobitic 1
 ciseleur
 culbut
 collect
