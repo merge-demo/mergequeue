@@ -8125,7 +8125,7 @@ fire
 formulates
 flexo
 flatcaps
-faithful
+faithful 1
 frivolity
 featurette
 fuchsias
