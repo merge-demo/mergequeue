@@ -12902,7 +12902,7 @@ deorientalize
 disobeying
 delineative
 dustiness
-desulphuration
+desulphuration 1
 disoblige
 dognapping
 decolorising 1
