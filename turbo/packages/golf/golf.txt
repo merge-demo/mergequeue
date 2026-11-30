@@ -6795,7 +6795,7 @@ gringo
 gentilitial
 geologically
 gazania
-gyrostatics
+gyrostatics 1
 genal
 genros
 gondola
