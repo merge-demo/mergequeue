@@ -3658,7 +3658,7 @@ degorge
 degradative
 degraded
 degradement
-dozing
+dozing 1
 depsid
 disrupt
 decimalisation
