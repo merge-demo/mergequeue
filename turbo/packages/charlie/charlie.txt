@@ -17926,7 +17926,7 @@ crude
 coef
 chromosphere
 contractibility
-coeff
+coeff 1
 coefficients
 coelacanthidae
 coelacanthous
