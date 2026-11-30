@@ -6083,7 +6083,7 @@ grane
 gnathopodite
 gneissic
 gasifying
-gruffiness
+gruffiness 1
 gladiators
 gemuetlich
 grizelin
