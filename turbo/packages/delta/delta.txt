@@ -6798,7 +6798,7 @@ desirousness
 drily
 dropsonde
 dedicates
-diaconate
+diaconate 1
 desize
 decompositional
 desklike
