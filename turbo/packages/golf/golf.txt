@@ -1186,7 +1186,7 @@ genitory
 gig
 gothic
 glabrescent
-grinned
+grinned 1
 gezerah
 guejarite
 gutturalize
