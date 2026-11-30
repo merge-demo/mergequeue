@@ -374,7 +374,7 @@ exosseous
 ebcd
 experts
 electrepeter
-eastings
+eastings 1
 embrasured
 elachistaceae
 entelodont
