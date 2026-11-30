@@ -4424,7 +4424,7 @@ encarnalize
 enteropneust
 esguard
 egghot 1
-extermine
+extermine 1
 effervesces
 echards
 edifices
