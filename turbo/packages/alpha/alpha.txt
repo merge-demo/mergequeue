@@ -11605,7 +11605,7 @@ alefnull
 abvolts
 agami
 anacephalize
-amanitin
+amanitin 1
 anacharis
 arriver
 alps
