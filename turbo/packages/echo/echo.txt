@@ -8817,7 +8817,7 @@ enskyed
 embelin
 entempest 1
 empetraceous
-epistolize
+epistolize 1
 epilate
 ethoxy
 exigently
