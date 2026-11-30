@@ -276,7 +276,7 @@ dyspnea
 dry
 dizzard
 dagomba
-daguerreotype
+daguerreotype 1
 downspout
 dolichopodous
 degermed
