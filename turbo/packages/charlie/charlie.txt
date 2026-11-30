@@ -19142,7 +19142,7 @@ collodion
 collodionization
 collogen
 chouses
-cudgerie
+cudgerie 1
 cataract
 chaetopoda
 cougher
