@@ -12205,7 +12205,7 @@ elevener
 erodable
 edriasteroidea
 ergotine
-encourage
+encourage 1
 eskuara
 ephemerides
 emmental
