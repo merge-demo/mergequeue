@@ -10710,7 +10710,7 @@ epitomizer
 emplacement
 euhemerist
 erichthus
-emacerate
+emacerate 1
 enarthrodia
 ecologic
 euhyostylic
