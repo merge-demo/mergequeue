@@ -9527,7 +9527,7 @@ combmaking
 concionate
 checkpoints
 commonize
-cogitative
+cogitative 1
 checkrack
 casehardens
 cricotracheotomy
