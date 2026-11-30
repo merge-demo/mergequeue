@@ -3002,7 +3002,7 @@ aphasias
 antireligious
 actinocrinite 1
 actinodielectric
-actinodromous
+actinodromous 1
 actinoelectrically
 antigenic
 aerogeography
