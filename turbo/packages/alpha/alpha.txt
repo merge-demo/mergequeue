@@ -2394,7 +2394,7 @@ aminovaleric
 aiseweed
 agadic
 acinary
-autolyze
+autolyze 1
 anisopodal
 abridgedly
 acinetic
