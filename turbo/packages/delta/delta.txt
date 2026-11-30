@@ -15382,7 +15382,7 @@ dedications 1
 dominae
 decarburization
 dittany
-disserviceably
+disserviceably 1
 derisions
 desperacy
 digestedness
