@@ -185,7 +185,7 @@ forums
 fatstocks
 flatfoots
 featherless
-furnarius
+furnarius 1
 flier
 factorable
 flimsies
