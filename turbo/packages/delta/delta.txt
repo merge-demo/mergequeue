@@ -1224,7 +1224,7 @@ dextrines
 dialyzers
 dermatoskeleton
 dreggier
-daystars
+daystars 1
 datebook
 dilacerated
 doucine
