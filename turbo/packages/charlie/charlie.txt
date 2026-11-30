@@ -11593,7 +11593,7 @@ conchotome
 cholelithic
 cholelithotomy
 chastising
-counterbore
+counterbore 1
 choriambuses
 cholelithotrity
 crosscurrent
