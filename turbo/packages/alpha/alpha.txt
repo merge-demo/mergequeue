@@ -7836,7 +7836,7 @@ arba 1
 ausubos
 atrickle
 anglicism
-aldrovanda
+aldrovanda 1
 achromaturia
 adequative
 alchemically

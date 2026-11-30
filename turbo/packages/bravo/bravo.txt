@@ -9667,7 +9667,7 @@ bourette
 bismite
 bankrupcy
 bismuthal
-bumblefoot
+bumblefoot 1
 bismuthate
 burhinus
 birchbark
