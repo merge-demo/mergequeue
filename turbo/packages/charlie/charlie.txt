@@ -11804,7 +11804,7 @@ converter
 choplogic
 choplogical
 chadors
-choregi
+choregi 1
 chalazoidite
 cryptomonad
 concerto
