@@ -19587,7 +19587,7 @@ ciliata
 chromaticism
 coextensiveness
 capanne
-coregence
+coregence 1
 columellia
 columelliaceae
 columnal
