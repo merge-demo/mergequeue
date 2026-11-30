@@ -2971,7 +2971,7 @@ deductive
 deductory
 deducts 1
 deduplication
-desmogenous
+desmogenous 1
 despoliations
 deecodder
 demobilise
