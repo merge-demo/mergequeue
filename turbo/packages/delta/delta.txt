@@ -5332,7 +5332,7 @@ diethylacetal
 dribber
 demurrage
 despotize
-diatomacean
+diatomacean 1
 decimalized
 dismissals
 demibombard
