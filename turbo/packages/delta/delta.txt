@@ -5000,7 +5000,7 @@ diversionary
 distinguish
 derk
 demultiplexer
-deicing
+deicing 1
 deurbanize
 dacoited
 demultiplexers
