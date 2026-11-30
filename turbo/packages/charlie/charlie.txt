@@ -19703,7 +19703,7 @@ combater
 combaters
 combating
 combative
-combativeness
+combativeness 1
 cocainized
 chrysanthemum
 crokinole
