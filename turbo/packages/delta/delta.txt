@@ -12407,7 +12407,7 @@ deresinize
 dishonoring
 divinizing
 debilitative
-dishonors
+dishonors 1
 desulfurate
 dividant
 dishorn

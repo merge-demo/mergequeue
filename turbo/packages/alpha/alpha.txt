@@ -22080,7 +22080,7 @@ astatines
 astatize 1
 alphanumerical
 asbestoses
-allelisms
+allelisms 1
 avenous
 astricting
 antiaristocrat
