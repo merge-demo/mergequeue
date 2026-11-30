@@ -12761,7 +12761,7 @@ diplomatism
 dotardly
 drawfiling
 donative
-disloyalist
+disloyalist 1
 decliner 1
 disloyally
 disloyalty
