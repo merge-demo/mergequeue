@@ -5405,7 +5405,7 @@ brainteasers
 brakes
 bathylimnetic
 boshvarks 1
-behaviored
+behaviored 1
 betravel
 behaviorists
 behavioural
