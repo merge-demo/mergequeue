@@ -9078,7 +9078,7 @@ ammonoid
 allowed
 attorned
 assertiveness
-acquiescing
+acquiescing 1
 assagais
 aftermarriage
 alochia
