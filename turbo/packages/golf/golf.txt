@@ -990,7 +990,7 @@ grimace
 geanticline
 gubernia
 gemmed
-grumblingly
+grumblingly 1
 gabgab
 generously
 glissette 1
