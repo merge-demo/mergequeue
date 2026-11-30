@@ -4184,7 +4184,7 @@ dicyclica
 discharger
 decussation
 deadlatch
-deloo
+deloo 1
 deloul
 decocted
 deloused
