@@ -15711,7 +15711,7 @@ blowzy
 bands
 bonbonniere
 barbering
-battarism
+battarism 1
 brunonia
 bourrides
 barbarously
