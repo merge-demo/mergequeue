@@ -3808,7 +3808,7 @@ carbohydrogen
 carboy
 celestes
 carboys
-cyathoid
+cyathoid 1
 carbolate
 carbolated
 cerning
