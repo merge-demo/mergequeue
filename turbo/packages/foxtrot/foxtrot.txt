@@ -8667,7 +8667,7 @@ forwarding
 ferreling
 footcandle
 foxings
-furlong
+furlong 1
 flutemouth
 febrifuge
 frankhearted
