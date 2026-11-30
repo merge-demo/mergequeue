@@ -6710,7 +6710,7 @@ deoxidant
 desiderative
 drunkard
 disorderliness
-delirament
+delirament 1
 darnex
 depends
 diatribes
