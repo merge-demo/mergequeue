@@ -25659,7 +25659,7 @@ completed
 corpuscularity
 corpuscule
 corpusculous
-chairlift
+chairlift 1
 corradial
 corradiate
 corradiated
