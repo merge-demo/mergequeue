@@ -6049,7 +6049,7 @@ dispends
 duplicident
 dismantlement
 drumlike
-deputed
+deputed 1
 demanding
 deselecting
 dlvy
