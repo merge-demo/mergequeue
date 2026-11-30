@@ -5201,7 +5201,7 @@ diaheliotropic
 detruncating
 devoid
 denitrifier
-denizenation
+denizenation 1
 diquats
 deflectionization
 drumbler
