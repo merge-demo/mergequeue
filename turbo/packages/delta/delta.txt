@@ -18620,7 +18620,7 @@ dustsheet
 dure
 djasakid
 denudational
-dusttight
+dusttight 1
 decentring
 decimalising
 dustups
