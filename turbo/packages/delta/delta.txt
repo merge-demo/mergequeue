@@ -6985,7 +6985,7 @@ disray
 derepression
 despiteously
 despites
-decease
+decease 1
 decuria
 diogenite
 dithionite
