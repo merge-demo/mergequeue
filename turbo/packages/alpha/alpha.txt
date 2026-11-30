@@ -1679,7 +1679,7 @@ autecologically
 ambiguously
 aphidid
 acculturation
-acculturize
+acculturize 1
 anarchoindividualist
 ancienty 1
 acrologism
