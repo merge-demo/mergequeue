@@ -1002,7 +1002,7 @@ endothermic
 edaphosaurus
 edana
 explosibility 1
-encapsules
+encapsules 1
 euthanasic
 enterocinetic
 epoxide
