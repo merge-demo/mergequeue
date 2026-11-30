@@ -2848,7 +2848,7 @@ decubiti
 deculturate
 driverless
 decuman
-deperm
+deperm 1
 dorosacral
 dihydronicotine
 desensitizations
