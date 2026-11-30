@@ -6058,7 +6058,7 @@ bequeathable
 blueball
 berat
 basketful
-benasty
+benasty 1
 beholdable
 bedrift
 buccinidae
