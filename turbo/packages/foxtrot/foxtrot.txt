@@ -9415,7 +9415,7 @@ franz
 furled
 fliers
 foodstuff
-foreteeth
+foreteeth 1
 flouriness 1
 frolicly
 forlore
