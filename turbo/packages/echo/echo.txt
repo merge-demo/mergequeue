@@ -3335,7 +3335,7 @@ equiangular
 emphemeralness 1
 expensefully
 ecdyses
-enthused
+enthused 1
 entitative
 eyry
 eulogic
