@@ -9829,7 +9829,7 @@ frib
 fruitage
 faden
 fribbler
-friskle
+friskle 1
 fricace
 fricandeaux
 fuliginously
