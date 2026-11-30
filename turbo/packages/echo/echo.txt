@@ -6861,7 +6861,7 @@ eucryptite
 epic
 exasperating
 electrochemical
-egoistically
+egoistically 1
 entomophthorales
 erythrodextrin
 enfeoffed
