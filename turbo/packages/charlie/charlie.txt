@@ -11552,7 +11552,7 @@ clammier
 chimachima
 countermeasure
 cholecystenterorrhaphy
-cholecystenterostomy
+cholecystenterostomy 1
 cholecystgastrostomy
 carburisation 1
 cholecystic
