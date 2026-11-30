@@ -11365,7 +11365,7 @@ dollie
 disobey
 disciplinarily
 distrouser
-disciplinatory
+disciplinatory 1
 datchas
 disciples
 discipling
