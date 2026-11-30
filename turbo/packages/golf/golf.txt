@@ -7551,7 +7551,7 @@ goldsmithing
 gcd
 greenths
 garbled
-glycolic
+glycolic 1
 grouty
 gametal
 goldarns
