@@ -16330,7 +16330,7 @@ dismount
 divergently
 discinoid
 decorum
-downsizing
+downsizing 1
 discontinuable
 dichord 1
 dovetails
