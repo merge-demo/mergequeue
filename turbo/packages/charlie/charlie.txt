@@ -3762,7 +3762,7 @@ convenership
 cunan
 coworking
 crocine
-counterpropagandize
+counterpropagandize 1
 cyclammonium
 cuttlebone
 carbaryls
