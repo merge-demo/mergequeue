@@ -10940,7 +10940,7 @@ beadroll
 blinker
 balancewise
 bitterful
-bovld
+bovld 1
 barretors
 blowhards
 blustered
