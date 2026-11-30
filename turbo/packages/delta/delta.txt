@@ -10433,7 +10433,7 @@ deteriorations
 drowsy
 duumvirs
 deglutitive
-distortion
+distortion 1
 dister
 droits
 denaturate
