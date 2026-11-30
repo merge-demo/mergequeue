@@ -4235,7 +4235,7 @@ deltalike
 downcry
 diluvial
 disacknowledge
-deltas
+deltas 1
 dukeling
 disconfirmation
 dook
