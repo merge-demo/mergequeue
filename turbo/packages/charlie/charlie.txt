@@ -18994,7 +18994,7 @@ collectivise
 collectivism 1
 collectivist
 circumcircle
-collectivistically
+collectivistically 1
 cocainization
 contraflow
 collectivists
