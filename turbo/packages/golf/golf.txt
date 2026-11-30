@@ -2242,7 +2242,7 @@ gapperi
 greeney
 geopolitik
 gradation 1
-glasswort
+glasswort 1
 glarry
 gospeller
 gangrel
