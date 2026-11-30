@@ -9604,7 +9604,7 @@ autoharp
 accountableness
 amphibious
 alture
-altus
+altus 1
 algivorous
 alpaca
 amazia
