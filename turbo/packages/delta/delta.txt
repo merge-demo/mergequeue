@@ -15476,7 +15476,7 @@ dispell
 desist
 depredator
 deflagrated
-decolorise
+decolorise 1
 dealers
 demodulates
 dependableness
