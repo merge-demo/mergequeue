@@ -27940,7 +27940,7 @@ crackled
 continues
 crackles
 crackless
-crackly
+crackly 1
 cracklier
 crassament
 cumbraite
