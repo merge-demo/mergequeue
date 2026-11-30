@@ -2810,7 +2810,7 @@ droller
 decretalist
 despumating
 debility
-dulcitude
+dulcitude 1
 desalinization
 deedbote 1
 donatory
