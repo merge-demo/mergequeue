@@ -17472,7 +17472,7 @@ cobblestoned
 corollated
 chokeweed
 cobbling
-cobbs
+cobbs 1
 characterize
 calixtin
 categorematically
