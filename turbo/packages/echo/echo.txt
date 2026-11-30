@@ -11139,7 +11139,7 @@ entity
 eadi 1
 evacuated
 endeavored
-elephantic
+elephantic 1
 evulse
 entropionize
 entocarotid
