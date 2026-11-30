@@ -8271,7 +8271,7 @@ gladii
 graphophone
 grossulariaceae
 gasteria
-graphoscope
+graphoscope 1
 glycoprotein
 grinderies
 guardhouses
