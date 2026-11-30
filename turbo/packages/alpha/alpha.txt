@@ -22632,7 +22632,7 @@ athanasies
 antisialagogue
 amblyaphia
 asparaginous
-alliterative
+alliterative 1
 auditoria
 antinomist
 antipathida
