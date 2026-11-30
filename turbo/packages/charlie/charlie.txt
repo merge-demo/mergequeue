@@ -26755,7 +26755,7 @@ cubicles
 counterblast
 counterborder
 caldrons
-counterbored
+counterbored 1
 celandine
 counterborer
 counterboring
