@@ -14721,7 +14721,7 @@ antibacchius
 anaglyphic
 adzes
 amphitricha
-antibacterial
+antibacterial 1
 anaglyptograph
 antiballooner
 agenesis
