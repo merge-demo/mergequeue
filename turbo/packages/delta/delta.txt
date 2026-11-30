@@ -12484,7 +12484,7 @@ defiled
 disinclination
 disinclined
 dolichotmema
-disindividualize
+disindividualize 1
 doorkeep
 dilative
 diaporthe
