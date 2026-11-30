@@ -2204,7 +2204,7 @@ animalculist
 ashmolean
 aethereal
 antecabinet
-aphotaxis
+aphotaxis 1
 achrodextrinase
 anticentralism
 achroglobin
