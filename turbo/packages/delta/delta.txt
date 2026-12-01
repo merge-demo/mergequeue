@@ -2669,7 +2669,7 @@ decompoundable
 diffractional
 decompoundly
 delinquent
-downstairs
+downstairs 1
 desmoma
 decompress
 decompresses
