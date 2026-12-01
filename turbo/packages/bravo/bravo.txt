@@ -9248,7 +9248,7 @@ becafico
 bannerette
 bipods
 botches
-bipolarity
+bipolarity 1
 bipolarization
 besmear
 bedivere
