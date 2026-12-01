@@ -3179,7 +3179,7 @@ distaff
 doltishness
 depolarizes
 dimitting
-defectless
+defectless 1
 declaratives
 defectlessness
 delegatory
