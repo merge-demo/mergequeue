@@ -10728,7 +10728,7 @@ grumping 1
 grandeur
 gubernatorial
 gox
-gussets
+gussets 1
 grovels
 gloms
 glimmeringly
