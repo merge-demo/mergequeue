@@ -14749,7 +14749,7 @@ divinator
 duppy
 disabusal
 diabolical
-doublegear
+doublegear 1
 docimasia
 desmacyte
 desertrice
