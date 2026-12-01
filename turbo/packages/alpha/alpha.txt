@@ -23751,7 +23751,7 @@ alopecurus
 auscultascope
 aldopentose
 andropetalar
-apocope
+apocope 1
 academic
 auscultates
 athrong
