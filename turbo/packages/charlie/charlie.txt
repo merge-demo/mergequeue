@@ -22545,7 +22545,7 @@ conjuncts
 conjunctur
 conjunctures
 conjuration
-conjurations
+conjurations 1
 cesar 1
 conjurement
 canel
