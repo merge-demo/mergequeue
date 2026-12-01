@@ -13207,7 +13207,7 @@ desaurine
 dendrobe 1
 displosion
 dronte
-deportable
+deportable 1
 deuterofibrinose
 dinnerless
 distempered
