@@ -2888,7 +2888,7 @@ fouettes
 floorcloth
 find
 febricide
-fimbricate
+fimbricate 1
 featuring
 feudalists
 fractionising
