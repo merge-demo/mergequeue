@@ -7932,7 +7932,7 @@ appropriates
 annunciation
 alembic
 automatontons
-abolishes
+abolishes 1
 arylamino
 alnus
 apogamy
