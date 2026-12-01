@@ -1174,7 +1174,7 @@ debromination
 dodecaphony
 donnybrook
 diachoretic
-dextrinize
+dextrinize 1
 dogfall
 discepted
 deglutitory
