@@ -23526,7 +23526,7 @@ conterminously
 coverslut
 conterminousness
 conterraneous
-chint
+chint 1
 contesseration
 concisely
 clethraceae
