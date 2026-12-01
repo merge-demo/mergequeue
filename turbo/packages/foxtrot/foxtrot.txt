@@ -925,7 +925,7 @@ fleabug
 fallouts
 ferrate
 faquir 1
-farad
+farad 1
 faradaic
 flopper
 filleted
