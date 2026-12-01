@@ -8022,7 +8022,7 @@ gangsman
 gouvernante
 grapnels
 glaucine
-gunstocking
+gunstocking 1
 gastronomy
 gata
 gunstock
