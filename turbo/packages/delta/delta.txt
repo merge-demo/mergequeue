@@ -9412,7 +9412,7 @@ dejunkerize
 diffusions
 doylt
 diffusive 1
-diffusors
+diffusors 1
 diabolus
 diner
 destructors
