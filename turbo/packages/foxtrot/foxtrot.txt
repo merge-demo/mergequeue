@@ -10018,7 +10018,7 @@ fringelet 1
 fruitier
 fringent
 frizzer
-feminacy
+feminacy 1
 fretless
 foreplot
 fimbles
