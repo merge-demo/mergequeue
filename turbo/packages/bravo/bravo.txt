@@ -1136,7 +1136,7 @@ barkstone
 bejel
 balize
 bromines
-bedimmed
+bedimmed 1
 boatload
 brindled
 bluethroat
