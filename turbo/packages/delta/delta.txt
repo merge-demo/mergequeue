@@ -1790,7 +1790,7 @@ dinitril
 disimprison
 debarbarization
 dilation
-desmoscolex
+desmoscolex 1
 dilemma
 debark
 dropseed
