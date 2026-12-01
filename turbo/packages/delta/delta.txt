@@ -9661,7 +9661,7 @@ desulphurization
 dikaryophasic
 dikaryophyte
 demission 1
-dikaryophytic
+dikaryophytic 1
 disfiguration
 deliquesces
 defamatory
