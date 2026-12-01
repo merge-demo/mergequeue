@@ -9876,7 +9876,7 @@ dumba
 dynamic
 diversipedate
 dimerism
-defectuous
+defectuous 1
 dimerization
 dipropargyl
 duscle
