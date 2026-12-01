@@ -1270,7 +1270,7 @@ ged
 gavall
 goethites
 gromatical
-galvayned
+galvayned 1
 gyrator
 glyphographer
 gumpus
