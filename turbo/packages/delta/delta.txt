@@ -1546,7 +1546,7 @@ dicranoid
 doubtfulness
 deactivation
 dandelion
-distressedness
+distressedness 1
 doublure
 driftbolt
 drail
