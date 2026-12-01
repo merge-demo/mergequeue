@@ -18583,7 +18583,7 @@ coiled
 coiler
 caserio
 combusted
-clerkhood
+clerkhood 1
 coin
 cephalopod
 coyly
