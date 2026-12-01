@@ -18602,7 +18602,7 @@ alforge
 arcacea
 aspergation
 architrave
-annulated
+annulated 1
 andria
 arcadias
 assalto
