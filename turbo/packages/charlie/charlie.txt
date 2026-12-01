@@ -10884,7 +10884,7 @@ clocher
 chypre
 cariacine
 chiquito
-clavate
+clavate 1
 chiral
 clerids
 cardstock
