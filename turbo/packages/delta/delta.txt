@@ -16479,7 +16479,7 @@ disnumber
 depside
 dracontic
 debones 1
-dwellings
+dwellings 1
 demagogical
 dairywoman
 detached
