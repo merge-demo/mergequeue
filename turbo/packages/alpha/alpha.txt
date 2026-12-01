@@ -19564,7 +19564,7 @@ arabidopsis
 argumental
 autecious
 anesthesiant
-asynchronous
+asynchronous 1
 aramayoite 1
 accede
 adjacency
