@@ -28205,7 +28205,7 @@ cryptoperthite
 calthrop
 churchman
 cranks
-corpulent
+corpulent 1
 crannage
 communalisation
 cobblerfish
