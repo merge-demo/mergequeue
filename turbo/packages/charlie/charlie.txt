@@ -4193,7 +4193,7 @@ cardiosphygmograph
 citternhead
 cardiotrophotherapy
 cardiovascular
-coalhole
+coalhole 1
 chamomile
 cypseliform
 carditis
