@@ -10746,7 +10746,7 @@ entopopliteal
 epicycloidal
 excystation
 euphonic
-englacial
+englacial 1
 enid
 ephemerae
 enclaret
