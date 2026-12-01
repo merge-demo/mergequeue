@@ -11246,7 +11246,7 @@ fornent
 fabiform
 fatherkin
 funkiness
-fezzes
+fezzes 1
 forerunnings
 frontispieces
 fucivorous
