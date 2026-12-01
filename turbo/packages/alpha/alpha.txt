@@ -22488,7 +22488,7 @@ astrophotometer
 astroscopy
 autocratorical
 astroscopus
-astrospectral
+astrospectral 1
 autochthonism
 acrasiaceae
 adversion
