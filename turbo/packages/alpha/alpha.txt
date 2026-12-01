@@ -22595,7 +22595,7 @@ abacist
 atelomyelia
 ateloprosopia
 axifera
-acquisitiveness
+acquisitiveness 1
 averrable
 appius
 apoaconitine 1
