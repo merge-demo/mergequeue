@@ -7343,7 +7343,7 @@ gossamered
 galega
 gossamers
 grunzie
-galloglass
+galloglass 1
 geochronometric
 graffias
 grieved
