@@ -1928,7 +1928,7 @@ disapprobations
 dacryd
 dinophilus
 deferments
-desire
+desire 1
 durocs
 dawsonite
 decenters
