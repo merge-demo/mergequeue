@@ -9978,7 +9978,7 @@ activator
 assayer
 ambaris
 afshah
-ambas
+ambas 1
 attestation
 ambassade
 appreciatively
