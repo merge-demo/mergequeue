@@ -23760,7 +23760,7 @@ apism
 amphicyrtic
 aerofoil
 anagnorises 1
-auscultatory
+auscultatory 1
 ausform
 amyotrophy
 ausforming
