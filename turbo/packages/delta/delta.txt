@@ -10078,7 +10078,7 @@ dislustring
 disciplinary
 dynamophone
 decentralised
-dynamos
+dynamos 1
 dadoing
 dynamostatic
 dynamotor
