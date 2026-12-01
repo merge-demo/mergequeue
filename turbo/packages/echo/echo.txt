@@ -335,7 +335,7 @@ enclaret
 encephalograph
 estops 1
 eastre
-enturret
+enturret 1
 extramolecular
 exempla
 empresse
