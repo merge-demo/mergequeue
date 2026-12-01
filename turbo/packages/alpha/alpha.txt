@@ -6584,7 +6584,7 @@ aline
 adjunctive
 afterripening
 arbalestre
-apocarpous
+apocarpous 1
 anoraks
 asperge
 asplanchnic
