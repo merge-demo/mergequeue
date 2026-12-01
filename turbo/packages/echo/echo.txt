@@ -2265,7 +2265,7 @@ ethnarchies
 endothys
 electricize
 electriferous
-energumen
+energumen 1
 equivalve
 epilating
 extortions
