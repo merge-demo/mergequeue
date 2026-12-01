@@ -2014,7 +2014,7 @@ firespout
 forerake
 fitched
 floative
-fayed
+fayed 1
 fogging
 fedora
 fide
