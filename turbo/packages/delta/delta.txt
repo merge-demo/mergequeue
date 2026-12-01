@@ -18678,7 +18678,7 @@ detersively
 dwarfs
 dwindled
 dwindlement
-deports
+deports 1
 dwindles
 dehisced
 dwindling
