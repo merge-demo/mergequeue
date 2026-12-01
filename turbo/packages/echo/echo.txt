@@ -3762,7 +3762,7 @@ embulk
 engulfing
 embull
 embush
-expiates
+expiates 1
 examinees
 ethos
 edaciously
