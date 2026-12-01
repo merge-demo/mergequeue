@@ -10430,7 +10430,7 @@ demibath
 diphonia
 dismiss
 deteriorations
-drowsy
+drowsy 1
 duumvirs
 deglutitive
 distortion
