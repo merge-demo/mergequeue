@@ -22223,7 +22223,7 @@ clunker
 cleuch
 congeeing
 congeing
-clinohedrite
+clinohedrite 1
 convict
 condign
 coppered
