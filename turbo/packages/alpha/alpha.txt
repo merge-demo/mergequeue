@@ -11449,7 +11449,7 @@ affrightfully
 ampullula
 amputate
 anuresis
-amputates
+amputates 1
 amputation
 aboding
 amputational
