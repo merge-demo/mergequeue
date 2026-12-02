@@ -12596,7 +12596,7 @@ argent
 arvo 1
 anencephalus
 anorexigenic
-anenst
+anenst 1
 antifame
 arboroid
 anepigraphic
