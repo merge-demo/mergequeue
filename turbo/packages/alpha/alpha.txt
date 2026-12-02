@@ -19618,7 +19618,7 @@ adhesions
 autoimmunization
 astringing
 apostolical
-ambages
+ambages 1
 arider
 asterospondyli
 apterium
