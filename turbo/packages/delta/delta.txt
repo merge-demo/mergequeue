@@ -18625,7 +18625,7 @@ decentring
 decimalising
 dustups
 diligently
-digitus
+digitus 1
 debugger
 dysgnosia
 damselhood
