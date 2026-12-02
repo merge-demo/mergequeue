@@ -1701,7 +1701,7 @@ calotermes
 calotype
 cosey
 cyclodiolefine
-contrasty
+contrasty 1
 calotypic
 calotypist
 crossbolt
