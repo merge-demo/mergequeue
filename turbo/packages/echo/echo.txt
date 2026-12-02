@@ -4762,7 +4762,7 @@ endocarpic
 encode
 exitance
 ethnolinguist
-ensnarements
+ensnarements 1
 encoding
 effectivity
 embrocate
