@@ -4386,7 +4386,7 @@ epimerism
 emphasised
 electrobioscopy
 endoparasite
-environmentally
+environmentally 1
 enfacing
 exarticulation
 ensigncies
