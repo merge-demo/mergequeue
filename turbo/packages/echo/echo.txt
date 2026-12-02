@@ -8893,7 +8893,7 @@ epergnes
 erysiphe
 execrated
 evonymus
-ergative
+ergative 1
 elmier
 embryotic
 etched
