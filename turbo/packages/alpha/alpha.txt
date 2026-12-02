@@ -11973,7 +11973,7 @@ aminta
 always
 alienage
 attatches
-amalgamize
+amalgamize 1
 anaphylactically
 araliaceae
 anaemias
