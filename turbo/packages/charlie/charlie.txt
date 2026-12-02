@@ -26685,7 +26685,7 @@ costrels
 chessart
 compilation
 counteraction
-counterpace
+counterpace 1
 calcaneotibial
 calamumi
 compatibly
