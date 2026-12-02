@@ -7201,7 +7201,7 @@ burgee
 breaching
 blades
 beveled
-buckjump
+buckjump 1
 bongrace
 bullbeggar
 bauta
