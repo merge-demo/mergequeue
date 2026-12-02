@@ -9260,7 +9260,7 @@ gemeled
 gristlier
 grene
 grasper
-gentianwort
+gentianwort 1
 griths
 gritted
 grittie 1
