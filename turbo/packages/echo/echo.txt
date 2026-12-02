@@ -4940,7 +4940,7 @@ exilable
 effacer
 emulsifiable
 embole
-endowed
+endowed 1
 expertly
 entopical
 epineurial
