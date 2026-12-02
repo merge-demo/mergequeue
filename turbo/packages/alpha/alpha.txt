@@ -10976,7 +10976,7 @@ amoebalike 1
 amoebas
 angiospermal
 antefix
-asmolder
+asmolder 1
 aggregatory
 amperometric
 amoebeum
