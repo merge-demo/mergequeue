@@ -3254,7 +3254,7 @@ gaelicist
 gulo
 galvanical
 gustatory
-giddiest
+giddiest 1
 grades
 grayback
 genuflect
