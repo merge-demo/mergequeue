@@ -10017,7 +10017,7 @@ fringehead
 fringelet 1
 fruitier
 fringent
-frizzer
+frizzer 1
 feminacy
 fretless
 foreplot
