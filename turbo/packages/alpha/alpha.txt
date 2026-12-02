@@ -3816,7 +3816,7 @@ adiathermancy
 antioxidase
 alcoranist
 accipitrary
-acaridea
+acaridea 1
 adiathetic
 adiating
 addends
