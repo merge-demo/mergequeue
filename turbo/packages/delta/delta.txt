@@ -9265,7 +9265,7 @@ diurne
 daguerreotyper
 dietaries
 dibbing
-deosculate
+deosculate 1
 disploding
 declinal
 dictatress
