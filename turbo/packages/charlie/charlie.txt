@@ -2526,7 +2526,7 @@ chaldaical
 confirmity
 candlefishes
 collogued 1
-candleholder
+candleholder 1
 candlelight
 chaloth
 confraternities
