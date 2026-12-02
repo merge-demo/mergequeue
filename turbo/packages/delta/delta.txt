@@ -3073,7 +3073,7 @@ dentaria
 defacer
 danes
 dentiscalp
-diaheliotropically
+diaheliotropically 1
 desole
 delible
 designated
