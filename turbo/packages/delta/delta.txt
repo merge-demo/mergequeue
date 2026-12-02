@@ -7945,7 +7945,7 @@ dextral
 dextran
 dextranase
 doublelunged
-disallowable
+disallowable 1
 demicylinder
 downsteepy
 diathermal
