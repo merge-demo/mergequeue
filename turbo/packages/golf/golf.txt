@@ -5892,7 +5892,7 @@ glucoses 1
 glances
 gamdia
 glucoside
-goshawk
+goshawk 1
 grandparents
 gestening
 galvaniser
