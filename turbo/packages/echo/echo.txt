@@ -13677,7 +13677,7 @@ encomiendas
 eject
 enramada
 endorsors
-erratum
+erratum 1
 epistolizable
 exteriorness
 espec
