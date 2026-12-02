@@ -2711,7 +2711,7 @@ genyplasty
 globularness
 glandule 1
 gravitons
-gamey
+gamey 1
 gusle
 grith
 gemmoid
