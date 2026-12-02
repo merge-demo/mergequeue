@@ -5948,7 +5948,7 @@ encoffin
 effate
 enhunger
 emissary
-enoptromancy
+enoptromancy 1
 epitheliogenetic
 eruc
 equestriennes
