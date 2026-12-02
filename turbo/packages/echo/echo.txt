@@ -12243,7 +12243,7 @@ ensignry 1
 expiate
 entrochus
 efflorescency
-enteromegaly
+enteromegaly 1
 els
 everduring
 exemplarism
