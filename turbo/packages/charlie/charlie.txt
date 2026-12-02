@@ -3429,7 +3429,7 @@ capriform
 caprylic
 cymene
 caprylyl
-coat
+coat 1
 chivarro
 counterplan
 caprimulgiformes
