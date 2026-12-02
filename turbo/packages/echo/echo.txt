@@ -7789,7 +7789,7 @@ elementality
 encyclopaedize
 engjateigur
 excircle
-evanescence
+evanescence 1
 epigastria
 engagement
 embiotocidae
