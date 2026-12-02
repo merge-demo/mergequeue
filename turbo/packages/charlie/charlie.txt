@@ -21312,7 +21312,7 @@ chausseemeile 1
 concessions
 ceras
 concessit
-craniate
+craniate 1
 conventionality
 concessiveness
 computerite
