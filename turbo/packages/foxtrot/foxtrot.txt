@@ -5419,7 +5419,7 @@ fiendhead
 foxfinger
 firs
 freed
-fetis
+fetis 1
 fragmentize
 forbled
 flaked
