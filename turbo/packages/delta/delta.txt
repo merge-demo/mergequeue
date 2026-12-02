@@ -6238,7 +6238,7 @@ dermasurgery
 dedolomitization
 dermatagra
 dermatophagus
-dihybrid
+dihybrid 1
 dermatotropic
 diaphragmatically
 desiccator
