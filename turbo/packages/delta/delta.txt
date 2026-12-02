@@ -6324,7 +6324,7 @@ disseminating
 depressions
 defensorship
 dermic
-delint
+delint 1
 diagonial
 destrer
 dermis
