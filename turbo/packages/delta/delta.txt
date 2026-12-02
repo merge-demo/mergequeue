@@ -12563,7 +12563,7 @@ dextrer
 dogs 1
 disintegrity
 diagenetic
-disinterest
+disinterest 1
 disinterestedly
 disinterestedness
 disinterment
