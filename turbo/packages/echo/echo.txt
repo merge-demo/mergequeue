@@ -3706,7 +3706,7 @@ eweries
 embryotome
 exhalatory
 eeten
-endecha
+endecha 1
 ephemerons
 echelette
 exhaustivity
