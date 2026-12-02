@@ -1593,7 +1593,7 @@ audioemission
 accounts
 anybody
 assisting
-allowableness
+allowableness 1
 adobos
 accouter
 asperous
