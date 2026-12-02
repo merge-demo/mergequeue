@@ -9807,7 +9807,7 @@ exponentiate
 eustace
 ebracteolate
 enhanced
-erythrophore
+erythrophore 1
 estaminet 1
 emittance
 exergue
