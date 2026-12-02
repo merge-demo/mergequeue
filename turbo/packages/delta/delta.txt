@@ -13673,7 +13673,7 @@ degases
 dissymmetric
 disturbances
 demisemitone
-delectability
+delectability 1
 dissymmetrically
 danseurs
 discoursive
