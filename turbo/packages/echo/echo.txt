@@ -476,7 +476,7 @@ entrada
 empasm
 extended
 endoconidium
-extorsion
+extorsion 1
 extrasensorial
 ecclesiastics
 encup 1
