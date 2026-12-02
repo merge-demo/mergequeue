@@ -5307,7 +5307,7 @@ cassiopeia
 cuculus
 cassiopeian
 chlorohydroquinone
-cassiopeid
+cassiopeid 1
 coreigner
 cassiopeium
 cladrastis
