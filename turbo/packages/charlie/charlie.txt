@@ -15000,7 +15000,7 @@ citropten
 cydippian
 colchian
 carbonizable
-crockeryware
+crockeryware 1
 civically
 civicism
 civicisms
