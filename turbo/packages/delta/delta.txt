@@ -6923,7 +6923,7 @@ delphinid 1
 deaconize
 despairing
 desparple
-downsinking
+downsinking 1
 decadation
 despatches
 deoxidise
