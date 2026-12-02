@@ -3216,7 +3216,7 @@ dipsadine
 dysmerism
 dryth
 drool
-dens
+dens 1
 dolichocnemic
 drunkards
 dissheathe
