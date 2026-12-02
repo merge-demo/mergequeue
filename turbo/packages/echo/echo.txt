@@ -7864,7 +7864,7 @@ ephod
 enterolith
 elbowed
 elbower
-epigrammatizing
+epigrammatizing 1
 enactory
 endonuclease
 endangerer
