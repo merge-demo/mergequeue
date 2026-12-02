@@ -872,7 +872,7 @@ endophyte
 entailed
 ectomorph
 ectoparasite
-exemptionist
+exemptionist 1
 educationalist
 evilnesses 1
 euxanthic
