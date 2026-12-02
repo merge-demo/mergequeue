@@ -5470,7 +5470,7 @@ arrange
 abstractionism
 assegai
 ascher
-afrit
+afrit 1
 attacher
 armary
 acetotoluidine
