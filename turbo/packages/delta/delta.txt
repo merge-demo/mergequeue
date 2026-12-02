@@ -5077,7 +5077,7 @@ dagged
 dendriform
 dialer
 dendritical
-deal
+deal 1
 derbyshire
 duchy
 diminishes
