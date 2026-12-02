@@ -9244,7 +9244,7 @@ entrant
 extirpate
 evocators
 ethnolinguistic
-epizzoa
+epizzoa 1
 ectotropic
 eloquential
 extrapleural
