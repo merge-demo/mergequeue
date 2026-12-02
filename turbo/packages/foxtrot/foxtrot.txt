@@ -1760,7 +1760,7 @@ focalises
 forfare
 foreshore
 floriferous
-freedman
+freedman 1
 foveal
 feeded
 forecastlemen
