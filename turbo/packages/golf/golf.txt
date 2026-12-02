@@ -10713,7 +10713,7 @@ grams
 gumma
 gastrolytic
 gallused
-gears
+gears 1
 gracioso
 guywire
 ganglionitis
