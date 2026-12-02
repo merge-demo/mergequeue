@@ -12728,7 +12728,7 @@ entertissue
 evictee
 endamageable
 etesians
-expurgator
+expurgator 1
 exorcistic
 erythroxylum
 euphonicalness
