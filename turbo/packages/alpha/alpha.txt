@@ -24676,7 +24676,7 @@ arabized
 actinidia
 anastrophia
 archimage
-autostylic
+autostylic 1
 averagely
 averageness
 averaging
