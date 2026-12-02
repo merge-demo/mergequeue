@@ -3306,7 +3306,7 @@ capnoides
 clipping
 creaker
 colonizes
-capnomancy
+capnomancy 1
 capnomor
 cirripede
 cowgram
