@@ -906,7 +906,7 @@ expeditionary
 enures
 emperies
 exsanguine
-extrastate
+extrastate 1
 electromechanical
 episedia
 encomiastic
