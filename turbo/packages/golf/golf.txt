@@ -2462,7 +2462,7 @@ geoisotherm
 grills
 grief
 geodynamic 1
-glandules
+glandules 1
 goading
 gingivoglossitis
 grewia
