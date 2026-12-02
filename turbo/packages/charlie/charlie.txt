@@ -8920,7 +8920,7 @@ crinivorous 1
 crowds
 catholicizing
 chareter
-comparatives
+comparatives 1
 charette
 censers
 chemisms
