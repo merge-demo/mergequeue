@@ -2354,7 +2354,7 @@ apiary
 acies
 altometer
 acanthopod
-acyetic
+acyetic 1
 apprehend
 albeit
 autocrat
