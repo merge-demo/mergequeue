@@ -10399,7 +10399,7 @@ diervilla 1
 diastoles
 diphenylene
 dessus
-despend
+despend 1
 dustlessness
 decodable
 diphenylenimine
