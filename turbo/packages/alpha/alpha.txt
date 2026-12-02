@@ -304,7 +304,7 @@ aurata
 affiant
 addleplot
 abnormals
-abdominoscopy
+abdominoscopy 1
 agas
 admiratively
 abdominothoracic

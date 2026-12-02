@@ -10709,7 +10709,7 @@ balian
 buchite
 bandfish
 baldfaced
-bitsy
+bitsy 1
 bogijiab
 batrachium
 brachistocephali
