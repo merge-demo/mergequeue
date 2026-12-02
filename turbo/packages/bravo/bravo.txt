@@ -8820,7 +8820,7 @@ bractlets
 bikinied
 bombycids
 boxtops
-bedchamber
+bedchamber 1
 bible
 binotonous
 baltimorean
