@@ -11623,7 +11623,7 @@ economics
 exacerbatingly
 expulses 1
 enddamaged
-exactable
+exactable 1
 exactas
 ergastoplasm
 elaterite
