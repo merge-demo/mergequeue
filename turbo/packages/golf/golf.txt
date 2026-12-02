@@ -7064,7 +7064,7 @@ gracias
 galyaks
 genericalness
 grayly
-gutturopalatal
+gutturopalatal 1
 gelidity
 gallicole
 ganglioneure
