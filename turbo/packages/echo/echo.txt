@@ -922,7 +922,7 @@ echinoids
 extropical
 encapsulating
 escalation
-electrotonic
+electrotonic 1
 exculpatory
 extravagated
 extracorporeal
