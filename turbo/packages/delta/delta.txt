@@ -2551,7 +2551,7 @@ dimaris
 disgout
 diplococcus
 declaring
-declasses
+declasses 1
 dorn
 disjudication
 declass
