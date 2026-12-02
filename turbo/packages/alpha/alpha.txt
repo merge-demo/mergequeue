@@ -12378,7 +12378,7 @@ asphyxiant
 assisi
 andian
 automatable
-andine
+andine 1
 angakut
 anding
 angiosarcoma
