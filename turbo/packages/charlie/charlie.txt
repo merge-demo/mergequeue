@@ -23779,7 +23779,7 @@ capacitator
 compressional
 coadmires
 contrapuntally 1
-contrapuntist
+contrapuntist 1
 concilium
 contrapunto
 contraregularity
