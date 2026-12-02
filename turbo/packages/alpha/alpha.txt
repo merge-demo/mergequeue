@@ -9458,7 +9458,7 @@ allodies
 armbone
 anemones
 apicad
-angiosclerotic
+angiosclerotic 1
 aluminise
 autocinesis
 alterable
