@@ -3691,7 +3691,7 @@ elec
 extratellurian
 ecklein
 effluvium
-epitheliosis
+epitheliosis 1
 emicate
 elucidators
 embryophore
