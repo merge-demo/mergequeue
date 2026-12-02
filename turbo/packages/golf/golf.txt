@@ -3596,7 +3596,7 @@ gargil
 gaelicize
 galany
 guttiform
-gananciales
+gananciales 1
 gantries
 glack
 goudy
