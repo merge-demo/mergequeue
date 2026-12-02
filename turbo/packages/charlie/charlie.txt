@@ -14423,7 +14423,7 @@ cirriped
 chowsed
 cirripedia
 conservable
-cirripedial
+cirripedial 1
 commie
 centiare
 carate
