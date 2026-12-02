@@ -13293,7 +13293,7 @@ bobbery
 backlet 1
 botanica
 bandoleered
-bacteriologically
+bacteriologically 1
 balantidiasis
 bivaulted
 botanically
