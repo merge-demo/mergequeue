@@ -7698,7 +7698,7 @@ epidemically
 evicting 1
 exalt
 escurialize
-evidentiary
+evidentiary 1
 erythrine
 enfevered
 epidemiography
