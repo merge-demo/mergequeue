@@ -16355,7 +16355,7 @@ adfroze
 absonant
 antitruster
 antituberculosis
-artophoria
+artophoria 1
 antituberculotic
 anticholagogue
 antitumoral
