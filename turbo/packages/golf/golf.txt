@@ -2420,7 +2420,7 @@ gekkones
 gimels
 grillage
 gemmulation
-graniferous
+graniferous 1
 gustativeness
 glycohemia
 gainsayer
