@@ -17136,7 +17136,7 @@ debentureholder
 dipodies
 dryly
 discrediting
-defacements
+defacements 1
 dullish
 dematerialise
 divvers
