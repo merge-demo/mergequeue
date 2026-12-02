@@ -8717,7 +8717,7 @@ greekize
 gavelling
 grammars 1
 gearing
-gastraeal
+gastraeal 1
 gleamless
 gates
 glunching
