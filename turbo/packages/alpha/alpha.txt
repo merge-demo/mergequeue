@@ -6573,7 +6573,7 @@ antiaggressive 1
 auksinu
 awk
 abjunctive
-aidful
+aidful 1
 aiding
 adenanthera
 atlantoodontoid
