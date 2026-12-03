@@ -8256,7 +8256,7 @@ feldspars
 foreboding
 fistulated
 fulltime
-feckly
+feckly 1
 fructuose
 forgettably
 faverole
