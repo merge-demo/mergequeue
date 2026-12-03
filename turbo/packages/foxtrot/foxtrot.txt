@@ -5911,7 +5911,7 @@ flockwise 1
 ferruginate
 fusibility
 flocs
-facilely
+facilely 1
 folliculosis
 frostbites
 flogs
