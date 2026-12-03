@@ -21512,7 +21512,7 @@ circumundulation
 concordance
 concordancer
 commands
-colons
+colons 1
 curliewurly
 cardiophobia
 concordances
