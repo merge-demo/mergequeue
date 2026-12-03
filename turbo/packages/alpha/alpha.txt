@@ -22994,7 +22994,7 @@ admirative
 awls
 amoebocyte
 affectless
-aphonics
+aphonics 1
 atrociously
 abysmally
 atrocities
