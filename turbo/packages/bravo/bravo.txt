@@ -5747,7 +5747,7 @@ biocellate
 bascology
 bunn
 bioluminescence
-bulak
+bulak 1
 bufo
 besaile
 bellbird
