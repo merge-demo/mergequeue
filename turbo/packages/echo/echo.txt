@@ -1366,7 +1366,7 @@ echelon
 examinative
 efficacy
 ethene
-efficacies
+efficacies 1
 engines
 endochylous
 exhortation
