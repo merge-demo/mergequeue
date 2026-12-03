@@ -9047,7 +9047,7 @@ emlen
 eleoplast
 exocyclic
 equiglacial 1
-empyreans
+empyreans 1
 epibranchial
 encrinitical
 ectocyst
