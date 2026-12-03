@@ -8859,7 +8859,7 @@ eremitism
 euploidy
 ecuelling
 epitheloid 1
-enkernel
+enkernel 1
 ecospecifically
 expressivity
 esthesiometer
