@@ -8881,7 +8881,7 @@ alids
 alcyonacea
 allochiria
 adaptionism
-alcoves
+alcoves 1
 allochlorophyll
 antigropelos
 allochroic
