@@ -5008,7 +5008,7 @@ endgate
 enneads
 elutriator
 extorsively
-emplane
+emplane 1
 eumitotic
 echinocereus
 equerry
