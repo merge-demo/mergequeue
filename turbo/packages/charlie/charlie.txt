@@ -9394,7 +9394,7 @@ clickless
 chazan
 chazanim
 capette
-chazans
+chazans 1
 chazanut
 chazy
 circularwise
