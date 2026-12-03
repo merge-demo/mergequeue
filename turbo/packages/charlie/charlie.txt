@@ -14491,7 +14491,7 @@ ciseaux
 courante
 cising
 cisium
-cisjurane
+cisjurane 1
 cisleithan
 cislunar
 cismontanism
