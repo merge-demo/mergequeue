@@ -7091,7 +7091,7 @@ anopsias
 astrild 1
 agaricin
 annectant
-aperture
+aperture 1
 abnerval
 acajous
 abantes
