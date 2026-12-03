@@ -10064,7 +10064,7 @@ complier
 cheselip
 coxocerite
 cyclogram
-cheskey
+cheskey 1
 cheslep
 crestings
 clothesbrush
