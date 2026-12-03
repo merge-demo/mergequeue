@@ -13539,7 +13539,7 @@ execrating
 extemporarily
 exscutellate
 extravagancy
-emotioned
+emotioned 1
 elflock
 eutaxie
 excitements
