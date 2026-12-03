@@ -14936,7 +14936,7 @@ bitthead
 breaster
 breastfast
 bura
-bearing
+bearing 1
 balantidium 1
 bolshevize
 breastheight
