@@ -3132,7 +3132,7 @@ ascendance
 antimonous
 action
 albiflorous
-allotrophic
+allotrophic 1
 antispirochetic
 antisupernaturalist
 actionably
