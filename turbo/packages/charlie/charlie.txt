@@ -12805,7 +12805,7 @@ camellias
 church
 courageousness 1
 churchcraft
-churches
+churches 1
 chondrocranium
 churchful
 clatters
