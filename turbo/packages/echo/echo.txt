@@ -11613,7 +11613,7 @@ empoison
 exclosure
 emollition
 exacerbates
-empaneled
+empaneled 1
 enhances
 enforcibility
 electrolytes
