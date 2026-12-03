@@ -2854,7 +2854,7 @@ dihydronicotine
 desensitizations
 dramatizations
 donors
-decumanus
+decumanus 1
 daphnin
 diskos
 discretively
