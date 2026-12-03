@@ -23772,7 +23772,7 @@ associational
 acetifier
 avowance
 alto
-auspice
+auspice 1
 alacrity
 authenticated
 asouth
