@@ -5491,7 +5491,7 @@ ectocarpic
 excitate
 examiner
 epizoal
-equiformity
+equiformity 1
 enzymosis
 enervation
 ethnically
