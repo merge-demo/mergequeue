@@ -9842,7 +9842,7 @@ chemiotropic
 crinet
 cryptogenic
 chemisette
-chemism
+chemism 1
 choosy
 chemisorb
 coprophilic
