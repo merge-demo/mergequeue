@@ -3159,7 +3159,7 @@ eau
 edict 1
 extortionists
 epiplastral
-exhaustiveness
+exhaustiveness 1
 eom
 epitra
 emmarble
