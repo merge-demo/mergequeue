@@ -10304,7 +10304,7 @@ ethnocracy
 energising
 expendable
 equipostile
-epifocal
+epifocal 1
 exosmic
 extemporise
 exaggerative
