@@ -1854,7 +1854,7 @@ epexegesis
 epicentra
 expletives
 executant
-executrix
+executrix 1
 eimak
 exulted
 eulima
