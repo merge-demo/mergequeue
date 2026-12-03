@@ -5468,7 +5468,7 @@ casuariiformes
 chloramide
 civetlike
 cantraips
-casuarius
+casuarius 1
 chamaecyparis
 coleoptile
 crunode
