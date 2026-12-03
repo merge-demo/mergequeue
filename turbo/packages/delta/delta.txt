@@ -8632,7 +8632,7 @@ diary
 diaglyph
 diarist
 dibbuk
-denatured
+denatured 1
 diarrhea
 dows
 deathtime
