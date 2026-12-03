@@ -5968,7 +5968,7 @@ gensengs
 graylag
 geodesics
 gazogenes
-galactopathy
+galactopathy 1
 grubs
 glaucodote
 ginkgoes

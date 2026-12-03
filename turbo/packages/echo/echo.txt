@@ -5899,7 +5899,7 @@ epiplastron
 explees
 ecarinate
 execrators
-exaggerativeness
+exaggerativeness 1
 earsplitting
 epitomise
 edeitis
