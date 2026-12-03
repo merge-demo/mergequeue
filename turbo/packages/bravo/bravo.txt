@@ -13092,7 +13092,7 @@ bicorporal
 beryls
 bobbling
 bassarisk
-basifixed
+basifixed 1
 brothiest
 batteling
 backfurrow
