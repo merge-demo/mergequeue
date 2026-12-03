@@ -386,7 +386,7 @@ diluents
 daimiote
 defension
 deployable
-didunculus
+didunculus 1
 dimmet
 daimons
 ditches
