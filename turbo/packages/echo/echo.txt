@@ -13598,7 +13598,7 @@ excern
 enteroceptor
 endosteomas
 extance
-extemporally
+extemporally 1
 elkanah
 eisegesis
 edriophthalmian
