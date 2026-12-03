@@ -2374,7 +2374,7 @@ belligerency
 bachelorlike
 barbula
 bardiness
-barbulate
+barbulate 1
 barbulyie
 barbwire
 barbwires
