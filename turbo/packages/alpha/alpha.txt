@@ -10100,7 +10100,7 @@ arles
 alchymies
 astral
 antimonarchists
-antasthmatic
+antasthmatic 1
 amblystegite
 autodialer
 amblotic
