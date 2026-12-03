@@ -10206,7 +10206,7 @@ getspa 1
 guyers
 gobet
 grindstone
-gitanemuk
+gitanemuk 1
 gondi
 garrot
 gladdon
