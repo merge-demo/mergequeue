@@ -7482,7 +7482,7 @@ fordrive
 forboded
 freakiest
 faultlessness
-faltered
+faltered 1
 flatuses
 furoate
 fluor
