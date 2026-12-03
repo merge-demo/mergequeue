@@ -5860,7 +5860,7 @@ deprecatory
 depose
 deoxidised
 desensitization
-deota
+deota 1
 degradingness
 dregless
 dirk
