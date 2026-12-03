@@ -5747,7 +5747,7 @@ catchlight
 cultivatability
 cornein
 clockcase
-crystallogy
+crystallogy 1
 cowpock
 caudillism
 counseling
