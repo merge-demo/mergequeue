@@ -9861,7 +9861,7 @@ ipnbal
 ipncforym
 ipnck
 ipndtxtgswg
-ipnk
+ipnk 1
 ipnkvkkfk
 ipnnki
 ipnnwkb
