@@ -2200,7 +2200,7 @@ farmhouse
 felts
 forthtell
 fastidiosity
-faintness
+faintness 1
 felwort
 fathearted
 faciobrachial
