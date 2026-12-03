@@ -4419,7 +4419,7 @@ consecutiveness
 ceruloplasmin
 cytogenetics
 caryophyllus
-cares
+cares 1
 crucifixions
 curite
 cutesy
