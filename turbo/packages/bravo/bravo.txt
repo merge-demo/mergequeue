@@ -9905,7 +9905,7 @@ byss
 bitterness
 bitternut
 benzoated
-buhl
+buhl 1
 biotite
 backfall
 berrying
