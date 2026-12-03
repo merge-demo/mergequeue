@@ -3679,7 +3679,7 @@ autodigestion
 abnegation
 abyssinian
 acephalite
-accumulative
+accumulative 1
 adenopodous
 adenosarcomata
 adiaphoristic
