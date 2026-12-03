@@ -6940,7 +6940,7 @@ enantiomorphy
 extranormal
 elicitate
 embrocado
-entraining
+entraining 1
 entrainment
 entrains
 emissaryship
