@@ -10512,7 +10512,7 @@ diple
 dechemicalize
 dacryocystotome
 dipleural
-docetically
+docetically 1
 dionysian
 dimeric
 dipleurulas
