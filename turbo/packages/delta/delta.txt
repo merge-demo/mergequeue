@@ -12177,7 +12177,7 @@ depel
 dudgeon
 deride
 discoursiveness
-deliquesce
+deliquesce 1
 doolees
 dwarfish
 dovecots
