@@ -17392,7 +17392,7 @@ atomising
 atik
 afrikaans
 aunties
-avoirdupois
+avoirdupois 1
 andouillet
 apologia
 aways 1
