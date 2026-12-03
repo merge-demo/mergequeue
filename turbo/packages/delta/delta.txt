@@ -4680,7 +4680,7 @@ delectableness
 deeply
 denationalizing
 dhotee
-demitint
+demitint 1
 demitoilet
 deteriorated
 demitranslucence
