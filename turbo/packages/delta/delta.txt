@@ -7040,7 +7040,7 @@ dorje
 degrees 1
 disjointed
 dealing
-desquamating
+desquamating 1
 difda
 desquamatory
 decivilization
