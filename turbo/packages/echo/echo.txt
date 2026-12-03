@@ -7172,7 +7172,7 @@ emforth
 eryopsid
 exuviability
 ethal
-ecumenic
+ecumenic 1
 elvishly
 endplate
 enneasyllabic
