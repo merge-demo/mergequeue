@@ -5290,7 +5290,7 @@ geometries
 gamelan
 gromil
 glycerite
-gigmanism 1
+gigmanism 2
 gymnadeniopsis
 grouping
 glyceroxide
