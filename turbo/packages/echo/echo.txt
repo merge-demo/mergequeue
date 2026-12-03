@@ -13977,7 +13977,7 @@ emceed
 enwreathed
 endears
 exundance
-exsuperance
+exsuperance 1
 ecphorable
 extraperiosteal
 extraterritorials
