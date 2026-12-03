@@ -14560,7 +14560,7 @@ disrobed
 diners
 develope
 decomposition
-divisor
+divisor 1
 digitalein
 deckels 1
 desalinize
