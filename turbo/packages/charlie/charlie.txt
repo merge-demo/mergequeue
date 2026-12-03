@@ -8555,7 +8555,7 @@ chandlers
 contester
 chylothorax
 carrion
-consumpt
+consumpt 1
 calenturing
 calemes
 cablish
