@@ -27247,7 +27247,7 @@ counterweights
 counterwheel
 counterwilling
 counterwork
-counterworking
+counterworking 1
 committee
 carminative
 counting
