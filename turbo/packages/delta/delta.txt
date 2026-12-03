@@ -337,7 +337,7 @@ disequilibration
 daidlie
 dimeran
 dummyweed
-disarm
+disarm 1
 deltaite
 denumberment
 damier
