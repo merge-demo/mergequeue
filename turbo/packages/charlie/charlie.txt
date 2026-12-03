@@ -1037,7 +1037,7 @@ calcanea
 chimpanzee
 chilopoda
 calcanean
-calcaneoastragaloid
+calcaneoastragaloid 1
 calcaneoplantar
 countersale
 calcaneoscaphoid
