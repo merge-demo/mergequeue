@@ -30289,7 +30289,7 @@ compressions
 crumpled
 chorten
 crumply
-cargoose
+cargoose 1
 convoluted
 cardiidae
 cycad
