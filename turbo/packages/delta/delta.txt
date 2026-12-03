@@ -14532,7 +14532,7 @@ detribalization
 divisa
 demode
 dimethylketol
-directrixes
+directrixes 1
 downpouring
 divisibility
 divisibilities
