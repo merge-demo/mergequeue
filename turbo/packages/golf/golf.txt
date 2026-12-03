@@ -4313,7 +4313,7 @@ garganeys
 guiltsick
 gnocchetti
 girse
-geometrize
+geometrize 1
 grubless
 gravidity
 gymnic
