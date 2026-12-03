@@ -7417,7 +7417,7 @@ detoxicator
 detoxifier
 draperess
 disapproved
-devest
+devest 1
 decarbonylating
 dunness
 digitately
