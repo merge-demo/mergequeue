@@ -10425,7 +10425,7 @@ equalities 1
 endothelium
 etiolated
 etiology
-europeanism
+europeanism 1
 epigeic 1
 enlacing
 etiologist

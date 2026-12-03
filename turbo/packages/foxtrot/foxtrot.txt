@@ -4005,7 +4005,7 @@ forechoose
 furcula
 friese 1
 flattish 1
-fireplace
+fireplace 1
 forfeited
 forlay
 flunk
