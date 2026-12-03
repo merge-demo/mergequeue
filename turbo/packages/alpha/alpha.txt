@@ -1750,7 +1750,7 @@ armouring
 aground
 adelaster
 armpit
-accustomedly
+accustomedly 1
 antifaction
 accustomizing
 autobiographer 1
