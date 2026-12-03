@@ -4512,7 +4512,7 @@ gulp
 gypsophila
 gypsophily
 gutters
-gomukhi
+gomukhi 1
 gins
 grame
 ginseng 1
