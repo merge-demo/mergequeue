@@ -10281,7 +10281,7 @@ beleaguerer
 besmircher
 bladewise
 bladygrass
-bionics
+bionics 1
 baluchithere
 bisme
 blennostasis
