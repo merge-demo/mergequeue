@@ -26229,7 +26229,7 @@ cosponsors
 catalytically
 cossack
 cessant
-coequality
+coequality 1
 conform
 crustification
 chandeliers
