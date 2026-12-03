@@ -21996,7 +21996,7 @@ configures
 coxcombry
 confinable
 coulterneb
-confine
+confine 1
 comports
 confined
 cadging
