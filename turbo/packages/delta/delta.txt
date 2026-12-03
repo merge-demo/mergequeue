@@ -18142,7 +18142,7 @@ decoded
 dermoskeletal 1
 decamp
 diorthoses
-dietic
+dietic 1
 dock
 diplocardia
 domiciliation
