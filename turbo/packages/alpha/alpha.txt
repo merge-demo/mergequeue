@@ -17505,7 +17505,7 @@ apsis
 astrographic
 anglicisation
 antacids
-adrammelech
+adrammelech 1
 aerostatics
 abstentious
 actinoidea
