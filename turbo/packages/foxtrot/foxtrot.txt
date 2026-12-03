@@ -1995,7 +1995,7 @@ fancy
 feebless
 fillock
 fernticle
-fouty
+fouty 1
 functionalize
 frigiferous
 flchette
