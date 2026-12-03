@@ -12985,7 +12985,7 @@ crates
 cyanoguanidine
 cursoriidae
 cyanometer
-cuneate
+cuneate 1
 camaile
 chiasmatypy
 curateship
