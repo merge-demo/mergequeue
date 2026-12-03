@@ -2277,7 +2277,7 @@ eudiometry
 enchantments
 exormia
 enbloc
-eyelets
+eyelets 1
 endolymph
 excretal
 eger
