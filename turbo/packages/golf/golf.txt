@@ -1606,7 +1606,7 @@ gaskin 1
 grists
 grants
 glossolalia
-gamobium
+gamobium 1
 glossophytia
 gastroxynsis
 gourdy
