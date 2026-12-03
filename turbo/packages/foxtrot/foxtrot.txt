@@ -5057,7 +5057,7 @@ frankalmoin
 fermions
 figlike
 fishline
-fosses
+fosses 1
 fetialis
 foveated 1
 fezes
