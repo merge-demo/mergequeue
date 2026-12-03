@@ -29849,7 +29849,7 @@ calculate
 crossband
 cystoparalysis 1
 crossbanding 1
-canadianism
+canadianism 1
 crossbar
 crossbars
 cerianthid
