@@ -7548,7 +7548,7 @@ acrostolium 1
 alepot
 alloplasm
 alodiaries
-anoopsias
+anoopsias 1
 albuminorrhea
 albuminoscope
 azalea
