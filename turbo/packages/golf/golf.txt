@@ -1142,7 +1142,7 @@ gander
 gravamens
 guava
 goners
-gantelope
+gantelope 1
 gantlet
 grocer
 gled
