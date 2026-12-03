@@ -11640,7 +11640,7 @@ electroirrigation
 eruca
 eburnian
 enfire
-exactitude
+exactitude 1
 electrohydraulic
 eleusinian
 endopolyploid
