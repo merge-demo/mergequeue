@@ -4718,7 +4718,7 @@ deflexionize
 disputatively
 datatypes
 dunt
-desperateness
+desperateness 1
 disnaturalize
 dolente
 diamondwise
