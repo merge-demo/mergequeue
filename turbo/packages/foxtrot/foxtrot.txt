@@ -11684,7 +11684,7 @@ finikin
 flare
 flyleaves
 fagaceous
-faced
+faced 1
 fibrinogenically
 flippancy
 fanlights
