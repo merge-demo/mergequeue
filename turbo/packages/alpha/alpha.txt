@@ -25132,7 +25132,7 @@ antiascetic 1
 affirmers
 amphotericin
 afflux
-advective
+advective 1
 archarios
 anthidium
 abhominable

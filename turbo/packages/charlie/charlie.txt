@@ -12402,7 +12402,7 @@ conacre
 courtroom
 chromium
 chromiums 1
-chromize
+chromize 1
 crocard
 corymbiate
 congoese
