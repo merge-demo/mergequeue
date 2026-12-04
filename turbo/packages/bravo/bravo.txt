@@ -7573,7 +7573,7 @@ bewhiten
 bifocals
 bedrivel
 breed
-bogglish
+bogglish 1
 bewhore
 bewidow
 bulldozers
