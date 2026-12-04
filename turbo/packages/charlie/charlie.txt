@@ -5375,7 +5375,7 @@ cinerararia
 chaufer
 castellate
 castellation
-cleruchies
+cleruchies 1
 castellatus
 circumposition
 copulates
