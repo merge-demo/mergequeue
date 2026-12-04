@@ -10963,7 +10963,7 @@ duoliteral
 discongruity
 durindana
 dutifulness 1
-disagreeing
+disagreeing 1
 disagreements
 dissevered
 deodorised
