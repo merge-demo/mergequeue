@@ -19413,7 +19413,7 @@ amuser
 argentan 1
 axisymmetry
 aerobacter
-anacrisis
+anacrisis 1
 arsacid
 albespine
 avouchment
