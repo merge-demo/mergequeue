@@ -5470,7 +5470,7 @@ civetlike
 cantraips
 casuarius
 chamaecyparis
-coleoptile
+coleoptile 1
 crunode
 casuistess
 cormorants
