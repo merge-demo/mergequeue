@@ -11565,7 +11565,7 @@ cholecystnephrostomy
 cupellation 1
 cognisability
 colonialization
-cholecystogastrostomy
+cholecystogastrostomy 1
 cholecystogram
 cholecystography
 cholecystokinin
