@@ -2628,7 +2628,7 @@ dispensaries
 displeaser
 discontinues
 decoloring
-disavowed
+disavowed 1
 diogenes
 deforce
 dispose
