@@ -4367,7 +4367,7 @@ aikuchi
 autotriploid
 adsorbability
 archpuritan
-allocryptic
+allocryptic 1
 adsorbable
 acnodal
 angiothlipsis
