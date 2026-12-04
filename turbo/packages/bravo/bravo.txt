@@ -1219,7 +1219,7 @@ bootloader
 bakeries
 budling
 backslappers
-bakerly
+bakerly 1
 brownstones
 bakersfield
 bakes
