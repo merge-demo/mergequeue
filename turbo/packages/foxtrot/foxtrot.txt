@@ -2930,7 +2930,7 @@ furloughs
 fungological
 froths
 fevered
-foraminiferan
+foraminiferan 1
 flitchen
 franklinian
 feveret
