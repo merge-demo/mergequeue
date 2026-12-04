@@ -11600,7 +11600,7 @@ crosscurrent
 coed
 crankbird
 cholepoietic
-choler
+choler 1
 cholera
 counterround
 circumjacent
