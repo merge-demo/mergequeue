@@ -3556,7 +3556,7 @@ defunctionalize
 defusion
 deformalize
 dingles
-dermatotome 1
+dermatotome 2
 dehwar
 defuze
 dakoities
