@@ -12989,7 +12989,7 @@ disorients
 dysoxidation
 dollarfishes
 disoxygenation
-debacchate
+debacchate 1
 distater
 dispand
 descaling
