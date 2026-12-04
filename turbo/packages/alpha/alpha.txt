@@ -678,7 +678,7 @@ abort
 alderfly
 aborted
 antiscorbutic
-abortient
+abortient 1
 anacardic
 assuring
 athwartship
