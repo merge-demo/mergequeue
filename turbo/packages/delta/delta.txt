@@ -18076,7 +18076,7 @@ diocletian
 dullnesses
 disgavelled
 deglaze
-deflexing
+deflexing 1
 demihearse
 devoto
 dulness

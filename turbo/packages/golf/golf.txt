@@ -6313,7 +6313,7 @@ griece
 ginglymostomoid
 gymnasial
 guidsire
-gaposis
+gaposis 1
 gyrons
 guijo
 gastroatonia
