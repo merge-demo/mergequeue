@@ -15231,7 +15231,7 @@ clam
 catostomus 1
 cabriolet
 circumnavigatory
-clamantly
+clamantly 1
 clamaroo
 ceraunophone
 cywydd
