@@ -26973,7 +26973,7 @@ countermined
 cullionry
 canthus
 countermission
-coinfeftment
+coinfeftment 1
 chromophor
 circumsciss
 carburizing
