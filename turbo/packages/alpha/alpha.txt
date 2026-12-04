@@ -18288,7 +18288,7 @@ alsoon
 arabians
 armor
 andarko
-amity
+amity 1
 aerogel
 accentuator
 achromous
