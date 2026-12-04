@@ -4144,7 +4144,7 @@ empodia
 eclegm
 embouchement
 energids
-expungement
+expungement 1
 erythrodermia
 especially
 externum
