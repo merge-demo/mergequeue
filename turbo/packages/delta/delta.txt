@@ -14133,7 +14133,7 @@ defeating 1
 diswarrening
 daisy
 ducker
-disulfid
+disulfid 1
 derris
 diazotizable
 disulfide
