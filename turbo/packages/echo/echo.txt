@@ -6740,7 +6740,7 @@ elaborator
 entrechat
 epitomic
 endoceratitic
-enthusiastically
+enthusiastically 1
 exculpated
 enthusiastly
 emydosaurian
