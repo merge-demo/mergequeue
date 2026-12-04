@@ -807,7 +807,7 @@ daneweed
 daneweeds
 dozened
 detections
-dactyliomancy
+dactyliomancy 1
 diabrotic
 deduced
 dangerousness
