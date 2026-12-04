@@ -10076,7 +10076,7 @@ coalbox
 chipchap
 chessdom
 coffins
-chesser
+chesser 1
 cabinda
 chesses
 chessylite
