@@ -4660,7 +4660,7 @@ fivesome
 flashproof
 frivoling
 frayedness
-futharcs
+futharcs 1
 filmgoer
 faust
 fulani
