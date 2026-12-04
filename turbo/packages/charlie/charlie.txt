@@ -23488,7 +23488,7 @@ contended
 contendent
 contending
 contendress
-corker
+corker 1
 cornstalk
 civil
 contends
