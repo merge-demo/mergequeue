@@ -9690,7 +9690,7 @@ deters
 desiderate
 dilatants
 dicalcic
-decremented
+decremented 1
 discutient
 dilatative
 dodecahedron
