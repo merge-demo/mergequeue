@@ -5060,7 +5060,7 @@ demographers
 docilely
 dueller
 duplicand
-denaturise
+denaturise 1
 disfigures
 dextrogyrate
 denaturization
