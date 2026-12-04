@@ -5027,7 +5027,7 @@ equimolal
 entomb
 enqueued
 excuses
-encumbrances
+encumbrances 1
 emollescence
 eucosmid
 excipulaceae
