@@ -3350,7 +3350,7 @@ eats
 embain
 encroaching 1
 egglike
-embays
+embays 1
 exhalent
 evangelistic
 ethylenediamine
