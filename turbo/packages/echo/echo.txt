@@ -12679,7 +12679,7 @@ exophasic
 etchers
 exalted
 exophthalmia
-embloom
+embloom 1
 epibolism
 exenterating
 exophthalmus
