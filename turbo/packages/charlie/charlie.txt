@@ -19059,7 +19059,7 @@ cepous
 collier
 cordel
 circuli
-cuprite
+cuprite 1
 chariots
 countertrades
 colliery
