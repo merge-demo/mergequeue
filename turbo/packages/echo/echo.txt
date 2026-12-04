@@ -10078,7 +10078,7 @@ epinglette
 escharine 1
 enforcers
 echidnidae
-evocate
+evocate 1
 ethenoid
 ethenol
 eyecups
