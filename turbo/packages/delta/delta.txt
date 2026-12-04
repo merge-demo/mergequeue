@@ -9538,7 +9538,7 @@ decimated
 draggly
 diastereomer
 dryadic
-digitron
+digitron 1
 dialogising
 digladiating
 decken
