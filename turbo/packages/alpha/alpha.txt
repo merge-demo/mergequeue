@@ -25003,7 +25003,7 @@ alliterating
 awhile
 atlatls
 awhir
-awhirl
+awhirl 1
 aswim
 autotruck
 antedon
