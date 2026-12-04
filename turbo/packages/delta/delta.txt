@@ -18052,7 +18052,7 @@ dipotassium
 detrusor
 dullardness
 dispauper
-dullards
+dullards 1
 donatories
 dolerite
 downhills
