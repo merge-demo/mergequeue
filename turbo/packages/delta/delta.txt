@@ -4192,7 +4192,7 @@ dribs
 decimal
 deodorisation
 doorjamb
-detectible
+detectible 1
 delphacidae
 disincorporated
 dogcart
