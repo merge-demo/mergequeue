@@ -15324,7 +15324,7 @@ cookish
 clangors
 cappella
 commodes
-clangoured
+clangoured 1
 clangouring
 cakewalks
 campings
