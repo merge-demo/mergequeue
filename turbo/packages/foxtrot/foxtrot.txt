@@ -2360,7 +2360,7 @@ flanneled
 fencelike
 flunked
 funerary
-floorward 1
+floorward 2
 favel
 femineity
 frightener
