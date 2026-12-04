@@ -2440,7 +2440,7 @@ dialectologies
 deprehension
 dendritiform
 darghin
-denizenize
+denizenize 1
 disimprisonment
 dissipable
 dietetist
