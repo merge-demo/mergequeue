@@ -19442,7 +19442,7 @@ argentometry
 aerocartography
 aday
 anchoritical
-aeriness
+aeriness 1
 actinians
 aahing
 afterstate
