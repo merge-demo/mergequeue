@@ -12126,7 +12126,7 @@ dehusk
 depthometer
 dha
 deadlily
-disfavoured
+disfavoured 1
 discursion
 disfeaturement
 dialogised
