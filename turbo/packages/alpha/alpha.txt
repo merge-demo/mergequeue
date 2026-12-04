@@ -22081,7 +22081,7 @@ astatize 1
 alphanumerical
 asbestoses
 allelisms
-avenous
+avenous 1
 astricting
 antiaristocrat
 adverbs
