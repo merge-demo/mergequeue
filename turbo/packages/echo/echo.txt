@@ -1476,7 +1476,7 @@ empathic
 etui
 emeraude
 epizootically
-effused
+effused 1
 elasmobranchii
 explanatorily
 exonarthex
