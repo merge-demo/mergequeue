@@ -6776,7 +6776,7 @@ fleechment
 frosts
 frosteds
 fledgeless
-foredevised
+foredevised 1
 floridean
 foldaway
 feretory
