@@ -4316,7 +4316,7 @@ girse
 geometrize
 grubless
 gravidity
-gymnic
+gymnic 1
 gymnemic
 gloeosporiose
 globosity
