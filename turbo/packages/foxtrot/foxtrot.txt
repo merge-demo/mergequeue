@@ -2425,7 +2425,7 @@ foiler
 ferling
 flemishes
 furls
-fortnightly
+fortnightly 1
 fermail
 fobbed
 festivities
