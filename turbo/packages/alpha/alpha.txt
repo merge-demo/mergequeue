@@ -15165,7 +15165,7 @@ antiempiric
 amphitruo
 apothecia
 aggrandiser
-absents
+absents 1
 antiapoplectic
 aquilon
 altars
