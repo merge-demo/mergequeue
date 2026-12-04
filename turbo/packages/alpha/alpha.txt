@@ -6102,7 +6102,7 @@ aminopeptidase
 aminocaproic
 airproofed
 abaff
-apothegmatic
+apothegmatic 1
 anostosis
 axumite
 availment
