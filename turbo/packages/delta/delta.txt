@@ -17387,7 +17387,7 @@ droppers
 diurnalness
 deathbed
 disframe
-declaims
+declaims 1
 departmentalisation
 droppings
 drops
