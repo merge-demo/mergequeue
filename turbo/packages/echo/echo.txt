@@ -12212,7 +12212,7 @@ emmental
 exhibiters
 ellinge
 ecclesiolater
-equipment
+equipment 1
 epanalepsis
 eclogue
 executress
