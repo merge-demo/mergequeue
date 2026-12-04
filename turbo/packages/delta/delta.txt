@@ -6526,7 +6526,7 @@ dekameter
 diffracting
 deschool
 decoyed
-dirtbird
+dirtbird 1
 dreggily
 distomiasis
 descort
