@@ -27537,7 +27537,7 @@ complementizer
 cameroon
 covent
 cardiacean
-coventrate
+coventrate 1
 calving
 coventry
 coroplast
