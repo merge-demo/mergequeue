@@ -5696,7 +5696,7 @@ depletions
 danton
 depletive 1
 disparities
-dishearteningly
+dishearteningly 1
 delthyrium
 deploy
 desipramine
