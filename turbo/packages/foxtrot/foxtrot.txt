@@ -6514,7 +6514,7 @@ forgie
 farweltered
 fip
 failsoft
-frapping
+frapping 1
 forspread
 furcular
 foldskirt
