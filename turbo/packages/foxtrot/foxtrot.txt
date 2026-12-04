@@ -10503,7 +10503,7 @@ federalizations
 fortuities
 feodality
 featherback
-flees
+flees 1
 flattered
 fum
 fumelike
