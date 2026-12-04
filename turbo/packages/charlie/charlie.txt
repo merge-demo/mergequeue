@@ -26953,7 +26953,7 @@ cushioniness
 creedalist
 calibres
 countermanding
-countermaneuver
+countermaneuver 1
 countfish
 columbotitanate
 colorable
