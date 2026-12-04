@@ -6503,7 +6503,7 @@ cavernal
 cavernlike
 cavernoma 1
 cavernous
-cavernously
+cavernously 1
 cavernulous
 caves
 cavetti
