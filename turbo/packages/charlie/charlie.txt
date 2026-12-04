@@ -7798,7 +7798,7 @@ cervicitis
 cervicoauricular
 conditione
 chippable
-cervicobregmatic
+cervicobregmatic 1
 cobitis
 cervicobuccal
 cervicodynia
