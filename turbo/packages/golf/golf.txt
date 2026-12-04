@@ -5955,7 +5955,7 @@ gutless
 gestapo
 grayness
 goss
-glumosity
+glumosity 1
 gegenschein
 gondang
 gonopodia
