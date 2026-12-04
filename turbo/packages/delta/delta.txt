@@ -11013,7 +11013,7 @@ dichroic
 dyophysite 1
 disincarcerate
 disannuls
-dysenteries
+dysenteries 1
 disembay
 diagnosticating
 diplopterous
