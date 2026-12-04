@@ -2873,7 +2873,7 @@ geobotanic
 grievants 1
 gustation
 gradualism
-glazes
+glazes 1
 grapy
 gamblers
 gaincope
