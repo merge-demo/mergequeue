@@ -18578,7 +18578,7 @@ dush
 dusked
 ditchdigger
 dusky
-dozer
+dozer 1
 derivatively
 dapico
 duikers
