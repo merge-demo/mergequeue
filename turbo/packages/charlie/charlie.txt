@@ -15603,7 +15603,7 @@ clatter
 cartographers
 clattered
 coxcombries
-countering
+countering 1
 clatterer
 crucifier
 clattery
