@@ -313,7 +313,7 @@ backberend
 backbite
 burgeon
 baize
-backbitingly
+backbitingly 1
 bother
 backblow
 backboard
