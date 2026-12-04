@@ -10488,7 +10488,7 @@ dacryocystorhinostomy
 decurvation
 discorder
 derangeable
-delaminate
+delaminate 1
 diphaser
 divinize
 dihydrocupreine
