@@ -10079,7 +10079,7 @@ escharine 1
 enforcers
 echidnidae
 evocate
-ethenoid
+ethenoid 1
 ethenol
 eyecups
 eperva
