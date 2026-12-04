@@ -5787,7 +5787,7 @@ bedlamic
 bombyliidae
 batfish
 bimetallism
-berengelite
+berengelite 1
 bonasa
 barbitos
 bielby
