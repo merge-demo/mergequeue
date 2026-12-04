@@ -8791,7 +8791,7 @@ grogram
 galactoscope
 glaserite
 gatherable
-gentilism 1
+gentilism 2
 glyceryls
 gravel
 gazpachos
