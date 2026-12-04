@@ -899,7 +899,7 @@ apogeotropic
 anaemia
 archband
 aures
-absyrtus
+absyrtus 1
 amylon
 absis
 absit
