@@ -16310,7 +16310,7 @@ clypeate
 conspicuous
 colporrhexis
 caraco
-clypeated
+clypeated 1
 clypeola
 clypeolar
 clypeus
