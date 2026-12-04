@@ -13826,7 +13826,7 @@ digram 1
 dindle
 dampishly
 distain
-distaining
+distaining 1
 devolatilized
 denumeration
 diatomic 1
