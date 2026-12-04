@@ -17909,7 +17909,7 @@ duenas
 duenesses
 disserted
 diddles
-datable
+datable 1
 dissonous
 duennaship
 duer
