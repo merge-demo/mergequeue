@@ -4384,7 +4384,7 @@ encadre
 ender
 epimerism
 emphasised
-electrobioscopy
+electrobioscopy 1
 endoparasite
 environmentally
 enfacing
