@@ -9840,7 +9840,7 @@ chemiotaxis
 cupriferous
 chemiotropic
 crinet
-cryptogenic
+cryptogenic 1
 chemisette
 chemism
 choosy
