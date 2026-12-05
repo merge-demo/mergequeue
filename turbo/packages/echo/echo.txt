@@ -8712,7 +8712,7 @@ eked
 equisetaceous
 epicondylar
 endothelia
-enchain
+enchain 1
 erupting
 enamorate
 eradications
