@@ -2231,7 +2231,7 @@ galley
 gaumy
 galax
 gonidiogenous
-gehlenite
+gehlenite 1
 goblet
 gratuity
 grunted
