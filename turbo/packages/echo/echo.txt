@@ -2707,7 +2707,7 @@ electrotype
 entosphenoid
 electrotypy
 enolase
-edinburgh
+edinburgh 1
 earwigged
 eightyfold
 esquamulose
