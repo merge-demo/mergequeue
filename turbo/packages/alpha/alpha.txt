@@ -23542,7 +23542,7 @@ accipenser
 auksinas
 allotropy
 achiest
-anchoretism
+anchoretism 1
 antirecruiting
 andalusite
 aldeia
