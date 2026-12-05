@@ -4542,7 +4542,7 @@ demijambe
 dottled
 dukhobor 1
 dynastically
-diwans
+diwans 1
 demilitarisation
 demilitarised
 dehydrogenase
