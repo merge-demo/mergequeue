@@ -1972,7 +1972,7 @@ glyptical
 gaurian
 gasting 1
 gaurs
-gravitative
+gravitative 1
 glamourous
 gaussage 1
 gaskings
