@@ -22115,7 +22115,7 @@ asterisk
 antesunrise
 artilleryman
 anteromedial
-amphigamous
+amphigamous 1
 amphipeptone
 arousement
 aguaji
