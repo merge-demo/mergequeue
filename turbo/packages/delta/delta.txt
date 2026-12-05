@@ -3800,7 +3800,7 @@ diwan
 durani
 dislikeness
 dysphemistic
-denigrative
+denigrative 1
 donkey
 dienes
 dicier
