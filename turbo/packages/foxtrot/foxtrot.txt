@@ -11098,7 +11098,7 @@ foulard
 functus
 furivae
 fessewise 1
-frostwork
+frostwork 1
 flatter
 fundamentalist
 font
