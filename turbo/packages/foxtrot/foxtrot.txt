@@ -327,7 +327,7 @@ fittage
 fewnesses
 fornicatory
 fplot
-fluxionary
+fluxionary 1
 feods
 forces
 fail
