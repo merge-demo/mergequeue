@@ -12021,7 +12021,7 @@ cordyl 1
 chockler
 casal
 chorusmaster
-chorussed
+chorussed 1
 chorusses
 cathedralic
 chorussing
