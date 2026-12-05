@@ -4568,7 +4568,7 @@ cationic
 centillionth
 carnification
 carnificial
-carnifies
+carnifies 1
 colonel
 cnidocell
 carniform
