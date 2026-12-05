@@ -1349,7 +1349,7 @@ damagement
 discerners 1
 duelli
 definer
-dauphine
+dauphine 1
 dauphines
 drooping
 drawboard
