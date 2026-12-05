@@ -5528,7 +5528,7 @@ gastrorrhaphy
 gastropoda 1
 gustier
 genear
-globalizing
+globalizing 1
 gisants
 growls 1
 groggeries
