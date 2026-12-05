@@ -896,7 +896,7 @@ benzidin
 benzalcohol
 beffroy
 baggala
-borderlight
+borderlight 1
 bagganet
 bawcock
 beseechingly
