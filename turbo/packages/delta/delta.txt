@@ -7391,7 +7391,7 @@ demiadult
 detonating
 decenyl
 detonation
-disowned
+disowned 1
 detonations
 dusking
 demean
