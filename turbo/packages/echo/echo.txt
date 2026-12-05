@@ -1065,7 +1065,7 @@ embalmment
 ephrathite
 exterritorial
 enshrouded
-edgrow
+edgrow 1
 encephaloscope
 expos
 enormous
