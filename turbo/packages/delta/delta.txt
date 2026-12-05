@@ -1761,7 +1761,7 @@ debriefs
 deathtrap
 devocalization
 drof
-deathward
+deathward 1
 ductility
 docent
 downlier
