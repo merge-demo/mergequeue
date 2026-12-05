@@ -12951,7 +12951,7 @@ boleros
 berthold
 boardinghouses
 bootman
-boots
+boots 1
 bottoms
 bephilter
 blouson
