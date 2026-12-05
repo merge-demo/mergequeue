@@ -2291,7 +2291,7 @@ definable
 decennoval
 deflux
 decentering
-discomfortableness
+discomfortableness 1
 daidled
 drips
 dirtplate
