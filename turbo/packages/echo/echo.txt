@@ -6778,7 +6778,7 @@ entoblastic
 entobronchium 1
 equitriangular
 eelgrass
-entocyemate
+entocyemate 1
 everett
 efoliolate
 enneatic
