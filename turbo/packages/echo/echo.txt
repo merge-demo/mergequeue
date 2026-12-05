@@ -5514,7 +5514,7 @@ exoterics
 espiritual
 enfeebles
 eulogistical
-extirpatory
+extirpatory 1
 enfeebling
 eucarida
 epigrammatised
