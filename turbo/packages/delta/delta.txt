@@ -4787,7 +4787,7 @@ deair
 daimiate
 dictyonema
 disseizor
-diagonalize
+diagonalize 1
 dentalizing
 demography
 denigrations
