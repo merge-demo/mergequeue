@@ -15766,7 +15766,7 @@ dorp
 diphthongalize
 dorpers
 dorr
-doomage
+doomage 1
 dorsa
 dentiparous
 demountability 1
