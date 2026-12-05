@@ -3730,7 +3730,7 @@ enslaving
 encumbers
 enfetter
 embrocates
-efflower
+efflower 1
 endiaper
 erugation
 electroendosmotic
