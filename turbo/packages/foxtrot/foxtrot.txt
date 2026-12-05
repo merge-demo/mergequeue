@@ -5579,7 +5579,7 @@ fluorite
 fascicle 1
 fibbing
 felon
-fungic
+fungic 1
 flacourtiaceae
 flyby
 forbiddingness
