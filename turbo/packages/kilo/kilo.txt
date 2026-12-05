@@ -12197,7 +12197,7 @@ kujpgts
 kujpod
 kujpw 1
 kujqgpstk
-kujqi
+kujqi 1
 kujrl
 kujrxq
 kujs
