@@ -5685,7 +5685,7 @@ delegacies
 demigods
 desterilized
 dialysed
-disposit
+disposit 1
 deplenish
 dialup
 depleteable
