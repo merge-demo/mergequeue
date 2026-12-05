@@ -1571,7 +1571,7 @@ eglantines
 endocardia
 ethnogenist
 exobiologist
-equinity
+equinity 1
 eglomerate
 eaglets
 embossment
