@@ -19866,7 +19866,7 @@ allotropes
 acapsular
 adeptest
 acquereur
-armies
+armies 1
 abthainry
 armiferous
 agnoetism
