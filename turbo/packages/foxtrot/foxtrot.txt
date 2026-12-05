@@ -6849,7 +6849,7 @@ foreporch
 fonnish
 falconlike
 folios
-faradizes
+faradizes 1
 fathmur
 foliose
 flachery
