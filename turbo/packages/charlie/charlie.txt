@@ -1702,7 +1702,7 @@ calotype
 cosey
 cyclodiolefine
 contrasty
-calotypic
+calotypic 1
 calotypist
 crossbolt
 congratulated
