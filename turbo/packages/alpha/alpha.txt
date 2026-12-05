@@ -1021,7 +1021,7 @@ acrogenously
 answerless
 abstricted
 abstricting
-abstrusest
+abstrusest 1
 avulsing
 antiwit
 appetent
