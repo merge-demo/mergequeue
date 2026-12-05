@@ -7960,7 +7960,7 @@ freestones
 foreshow
 flinting
 fistulous
-flajolotite
+flajolotite 1
 flagrantly
 femic
 felicitousness

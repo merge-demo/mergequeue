@@ -7014,7 +7014,7 @@ emote
 eudemian
 entrapping
 entrustment
-eurygaea
+eurygaea 1
 exchequers
 enterocoela
 exocoetus
