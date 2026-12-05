@@ -4058,7 +4058,7 @@ afric 1
 application
 analysed
 acetophenin
-acidogenic
+acidogenic 1
 aureola
 admiring
 anality
