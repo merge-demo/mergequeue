@@ -3806,7 +3806,7 @@ electrized
 ekerite
 enterocystoma
 enterprisingly
-expiratory
+expiratory 1
 esthetical
 exla
 emparl
