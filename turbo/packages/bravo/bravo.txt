@@ -9084,7 +9084,7 @@ blackthorns
 bombax
 biosystematy 1
 byssine
-bighted
+bighted 1
 biosociological
 bistable
 budzart
