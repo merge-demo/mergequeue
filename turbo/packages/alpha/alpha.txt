@@ -12286,7 +12286,7 @@ advertise
 argumentatively
 amazonite
 arcades
-anchusas
+anchusas 1
 aselgeia
 amblypoda
 arteriosympathectomy
