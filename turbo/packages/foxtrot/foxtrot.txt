@@ -3409,7 +3409,7 @@ feminality
 fierasferoid
 farcie
 fungible
-floc
+floc 1
 flecker
 featherlike
 fellatory
