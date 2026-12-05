@@ -25220,7 +25220,7 @@ aalii
 atrocha
 abscisse
 amoralize
-axwise
+axwise 1
 aurivorous
 aeon
 antecessor

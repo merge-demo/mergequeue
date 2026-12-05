@@ -3410,7 +3410,7 @@ gibraltar
 galleting
 gyromancy
 gentisate
-geometrized
+geometrized 1
 globularia
 gourmets
 gerrymander
