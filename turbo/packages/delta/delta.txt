@@ -9427,7 +9427,7 @@ digamies
 divekeeper
 disfranchise
 displume
-deglut
+deglut 1
 destructively
 digamma
 demilegato
