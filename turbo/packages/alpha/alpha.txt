@@ -5481,7 +5481,7 @@ attuned
 antiputrid
 aerobiological
 afrormosia
-aft
+aft 1
 afteract
 appetitive
 afterlife
