@@ -12141,7 +12141,7 @@ administer
 alchemize
 antambulacral
 accepter
-artou
+artou 1
 aegeriid
 appels
 anathematizer
