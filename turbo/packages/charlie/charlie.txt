@@ -15229,7 +15229,7 @@ chlorphenol
 crassina
 clam
 catostomus 1
-cabriolet
+cabriolet 1
 circumnavigatory
 clamantly
 clamaroo
