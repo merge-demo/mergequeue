@@ -12305,7 +12305,7 @@ bombardman
 burrfishes
 bootee
 bungfull
-bathycurrent
+bathycurrent 1
 bullwhacker
 betrayer 1
 bombardments
