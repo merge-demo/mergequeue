@@ -2035,7 +2035,7 @@ agglutinating
 acropathology
 amplexus
 aveny
-awakeable
+awakeable 1
 amritas
 amidoxy
 amoret
