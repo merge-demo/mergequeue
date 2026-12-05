@@ -5757,7 +5757,7 @@ depolymerize
 deadpay
 disaffirmation
 davened
-deaconed
+deaconed 1
 depolishes
 depoliticized
 donia
