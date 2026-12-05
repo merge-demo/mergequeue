@@ -6211,7 +6211,7 @@ ditted
 decemvir 1
 deadwort
 derivativeness
-dacoit
+dacoit 1
 derivedness
 dawks
 deriver
