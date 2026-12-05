@@ -24851,7 +24851,7 @@ clipeus
 calcimeter
 coracobrachialis
 cosheries
-coracoclavicular
+coracoclavicular 1
 chompers
 coracocostal
 christiform
