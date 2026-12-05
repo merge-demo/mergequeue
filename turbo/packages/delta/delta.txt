@@ -5947,7 +5947,7 @@ damascening
 dianthus
 destalinize
 discussible
-duffer
+duffer 1
 diplodus
 deprogrammed
 divoto
