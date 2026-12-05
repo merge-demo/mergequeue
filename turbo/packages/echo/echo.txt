@@ -5915,7 +5915,7 @@ enharden
 eurytopicity
 exoenzymic
 embuskin
-ephemeron
+ephemeron 1
 exclave
 efflorescence 1
 esophagogastrostomy
