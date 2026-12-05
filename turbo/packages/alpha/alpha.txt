@@ -18689,7 +18689,7 @@ acroanesthesia
 architraval
 archaises
 archaising
-applicable
+applicable 1
 archaism
 algebraically
 ati
