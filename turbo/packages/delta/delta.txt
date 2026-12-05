@@ -5479,7 +5479,7 @@ dissolubility 1
 deadest
 devoiced
 dorsiventrality
-doryphoros
+doryphoros 1
 dews
 deoxygenated
 divestitures
