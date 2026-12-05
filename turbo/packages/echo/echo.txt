@@ -12775,7 +12775,7 @@ exarchist
 exostra 1
 ebullition
 engraves
-elementary
+elementary 1
 exostrae
 exoteric
 estafet
