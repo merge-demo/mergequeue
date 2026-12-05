@@ -4884,7 +4884,7 @@ fixes
 fortunetellers
 firmhearted
 frondiferous
-factuality
+factuality 1
 fabricational
 funks
 foldedly

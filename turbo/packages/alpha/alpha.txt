@@ -22370,7 +22370,7 @@ anhaline
 asperger
 antarala
 aplanat
-autoreduction
+autoreduction 1
 amplect
 atmologist
 astrocompass
