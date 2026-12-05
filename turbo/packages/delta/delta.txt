@@ -1205,7 +1205,7 @@ deleterious
 depressive
 developoid
 disinvolve
-dextrans
+dextrans 1
 datary
 dataries
 defogs
