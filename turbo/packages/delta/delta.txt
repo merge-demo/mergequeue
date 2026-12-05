@@ -6065,7 +6065,7 @@ diaconicon
 dolous
 dells
 digitalization
-delicacy
+delicacy 1
 dilli
 dehumanise
 dramaticism
