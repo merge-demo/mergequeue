@@ -4500,7 +4500,7 @@ goalkeeper
 gays
 grapeshot
 grubbers
-galactemia
+galactemia 1
 gawcey
 gorry
 graveless
