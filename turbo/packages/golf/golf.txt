@@ -415,7 +415,7 @@ galateas
 geom
 glucogenesis
 gazogene
-galbula
+galbula 1
 gelding
 gallify
 gimleted
