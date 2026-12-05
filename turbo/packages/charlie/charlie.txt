@@ -15396,7 +15396,7 @@ cordoban
 clapping
 claps
 consecratedness
-clapstick
+clapstick 1
 centrosome
 clapt 1
 chicane
