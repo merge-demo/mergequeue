@@ -9880,7 +9880,7 @@ frickle
 ferrel
 furilic
 fruitcakes
-frozenly
+frozenly 1
 flamingo
 feverless
 filibusters
