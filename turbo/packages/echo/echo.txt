@@ -2789,7 +2789,7 @@ exclamations 1
 enjeopard
 extricates
 endomixis
-expiscatory
+expiscatory 1
 ecthyma
 ephebeibeia
 engarble
