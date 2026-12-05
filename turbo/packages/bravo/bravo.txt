@@ -3556,7 +3556,7 @@ bathylithic
 bathymetrical
 biggonet
 bathing 1
-bastinadoes
+bastinadoes 1
 beckoning
 balon
 byronish
