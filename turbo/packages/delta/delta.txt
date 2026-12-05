@@ -3754,7 +3754,7 @@ depolarized
 dehorted
 damaskine
 defatigate
-dehorting
+dehorting 1
 digitoxin
 decompensation
 duckweed
