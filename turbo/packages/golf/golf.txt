@@ -6732,7 +6732,7 @@ gauges
 gametangia
 ganevs
 gourmandizer
-gyrostats
+gyrostats 1
 glomerate
 globulimeter
 geyseral
