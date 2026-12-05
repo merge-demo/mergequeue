@@ -1289,7 +1289,7 @@ epyllia
 epicranius
 earthless
 enfelon
-effectiveness
+effectiveness 1
 eesome
 escuages
 explicatively
