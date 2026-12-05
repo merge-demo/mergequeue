@@ -27300,7 +27300,7 @@ countship
 coupage
 coupe
 couped
-canner
+canner 1
 complaints
 cicrumspections
 cocus
