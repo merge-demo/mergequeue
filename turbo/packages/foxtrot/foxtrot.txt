@@ -10810,7 +10810,7 @@ faintful
 fuchsine 1
 furmint
 flustra
-facet
+facet 1
 foredestined
 footcandles
 fleeten
