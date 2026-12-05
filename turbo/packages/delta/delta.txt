@@ -7326,7 +7326,7 @@ diphenylenimide
 detorsion
 deashed
 disvulnerability
-determiner
+determiner 1
 diameters
 didine
 disseise
