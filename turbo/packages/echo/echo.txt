@@ -4143,7 +4143,7 @@ eccentring
 empodia
 eclegm
 embouchement
-energids
+energids 1
 expungement
 erythrodermia
 especially
