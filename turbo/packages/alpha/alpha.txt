@@ -6663,7 +6663,7 @@ adradius
 aboon
 arakanese
 anatolian
-aporetical
+aporetical 1
 amidoketone
 albedos
 accidential
