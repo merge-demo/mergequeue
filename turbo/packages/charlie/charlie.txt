@@ -17751,7 +17751,7 @@ cocobolo
 condemnate
 cockalan
 cc
-cocreate
+cocreate 1
 cocreated
 corojo
 cocreator
