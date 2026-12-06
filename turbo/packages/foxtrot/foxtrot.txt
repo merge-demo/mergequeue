@@ -3038,7 +3038,7 @@ foursquare
 fishier
 fungicide
 fibreless
-flatcar
+flatcar 1
 foregone
 filate
 ferrimagnetism
