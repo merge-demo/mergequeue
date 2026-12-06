@@ -6322,7 +6322,7 @@ debit
 defibrillate
 disseminating
 depressions
-defensorship
+defensorship 1
 dermic
 delint
 diagonial
