@@ -7502,7 +7502,7 @@ dipsadinae
 doorwise
 degger
 dibase
-denitrify
+denitrify 1
 disentwine
 desolatingly
 denda
