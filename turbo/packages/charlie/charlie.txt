@@ -3451,7 +3451,7 @@ convoking
 caprizant
 caldron
 caproin
-concubinate
+concubinate 1
 camptodrome
 causeuse
 comprehends
