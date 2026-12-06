@@ -11087,7 +11087,7 @@ esquiredom
 encage
 entune
 ewery
-emulated
+emulated 1
 emblemish
 eutaenia
 etheostomoid
