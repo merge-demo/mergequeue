@@ -3604,7 +3604,7 @@ carabines
 calefaction
 carabinier
 carabiniere
-carabinieri
+carabinieri 1
 cotrespasser
 choosable
 caaba
