@@ -3576,7 +3576,7 @@ drome
 disguise
 debunker
 degassed
-disappears
+disappears 1
 dodecant
 destituting
 diatonous
