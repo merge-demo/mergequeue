@@ -4226,7 +4226,7 @@ care
 citeable
 coerect
 constitutiveness
-coronated
+coronated 1
 carecloth
 cadetcy
 cared
