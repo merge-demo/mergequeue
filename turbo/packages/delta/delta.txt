@@ -6998,7 +6998,7 @@ despoiled
 destroyers
 despoiler
 disabilities
-despoilers
+despoilers 1
 decongest
 decamps
 discreditably
