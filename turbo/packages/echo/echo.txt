@@ -10299,7 +10299,7 @@ enrobes
 eulophid
 ela
 ebullitions
-exsiccated
+exsiccated 1
 ethnocracy
 energising 1
 expendable

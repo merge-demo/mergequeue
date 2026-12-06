@@ -15007,7 +15007,7 @@ autograft
 anakrousis
 aljama
 anticonventional
-assonance
+assonance 1
 anticor
 anticorona
 anticorrosiveness
