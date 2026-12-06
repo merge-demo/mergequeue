@@ -5321,7 +5321,7 @@ astipulate
 astrid
 amortization
 affixed
-apophantic
+apophantic 1
 andantinos
 androsin
 affixers
