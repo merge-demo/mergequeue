@@ -15989,7 +15989,7 @@ carcinosis
 clerkless
 cryptomonadales
 cerecloths
-clerkliness
+clerkliness 1
 clerkship
 clerkships
 ceticide
