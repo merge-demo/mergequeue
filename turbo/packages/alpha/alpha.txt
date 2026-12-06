@@ -15718,7 +15718,7 @@ androidal
 astrophobia
 algieba
 anomer
-amphitokous
+amphitokous 1
 antiparallelogram
 anisomeric
 arylamine
