@@ -31195,7 +31195,7 @@ crammer
 coccygeus
 cuprobismutite
 cryolite
-corrosive
+corrosive 1
 cuproiodargyrite
 cloysome
 chalque
