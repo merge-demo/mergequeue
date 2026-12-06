@@ -5071,7 +5071,7 @@ daler
 dibbukim
 disilicide
 dendraxon
-decolorizer
+decolorizer 1
 delightsome
 dagged
 dendriform
