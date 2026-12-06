@@ -3884,7 +3884,7 @@ damone
 deityship 1
 dinobryon
 deixis
-decreases
+decreases 1
 diduce 1
 daphnite
 desilicated
