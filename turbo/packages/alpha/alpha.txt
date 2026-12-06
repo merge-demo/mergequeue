@@ -4525,7 +4525,7 @@ aface
 arming
 atelopodia
 ako
-adventurous
+adventurous 1
 aeronautism
 anaglyptic
 adventurousness
