@@ -13133,7 +13133,7 @@ bagasses
 baksheesh
 bestirs
 bornites
-bornitic
+bornitic 1
 berob
 borofluohydric
 boroglycerine
