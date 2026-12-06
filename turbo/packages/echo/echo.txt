@@ -9390,7 +9390,7 @@ epoptic
 erythrolitmin
 eventail
 embolies 1
-eucleid
+eucleid 1
 edifyingness
 ebdomade
 extensionalism
