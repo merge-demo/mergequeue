@@ -6977,7 +6977,7 @@ cuerda
 counterimitation
 censitaire
 champion
-curiosity
+curiosity 1
 caching
 chitchats
 cisalpine
