@@ -262,7 +262,7 @@ dochmiasis
 duckweeds
 daggling
 daghesh
-deoxyribonuclease
+deoxyribonuclease 1
 duplicative
 dappling
 denitrate
