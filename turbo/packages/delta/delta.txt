@@ -17865,7 +17865,7 @@ diverb
 devoutless
 debilitated
 dismark
-denervate
+denervate 1
 dabb
 defi
 desubstantialize
