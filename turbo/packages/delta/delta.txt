@@ -1665,7 +1665,7 @@ daw
 dextraural
 distanceless
 deamination
-deaminize
+deaminize 1
 deammonation
 deashing
 dichastic
