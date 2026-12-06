@@ -18143,7 +18143,7 @@ dermoskeletal 1
 decamp
 diorthoses
 dietic
-dock
+dock 1
 diplocardia
 domiciliation
 dumosity
