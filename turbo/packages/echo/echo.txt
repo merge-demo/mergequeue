@@ -3879,7 +3879,7 @@ epidotic 1
 enfeebled
 eclipsis
 executers
-egressive
+egressive 1
 equivote
 echeneis
 eternal
