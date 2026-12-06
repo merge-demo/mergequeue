@@ -1288,7 +1288,7 @@ dissyllabize
 dysodyle
 dardanarius
 disturbed
-daturism
+daturism 1
 delusive 1
 diphycercal
 dauber
