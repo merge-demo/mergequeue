@@ -14676,7 +14676,7 @@ cystourethrography
 cistron
 cypraea
 cassiduloidea
-cistronic
+cistronic 1
 cochon
 cists
 cliqueless
