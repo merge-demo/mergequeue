@@ -7592,7 +7592,7 @@ flacherie
 forjudgment
 fatimid
 fgn
-fructuarius
+fructuarius 1
 funiculus
 fanciers
 flintworker
