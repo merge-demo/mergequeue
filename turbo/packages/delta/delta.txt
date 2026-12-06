@@ -4902,7 +4902,7 @@ deigns
 diminuendo
 demonologer
 damasse
-demonology
+demonology 1
 demonologically
 disluster
 densitometers 1
