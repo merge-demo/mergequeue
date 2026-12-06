@@ -5119,7 +5119,7 @@ caseases
 caseated
 caseation
 casebearer
-collectivity
+collectivity 1
 casebox
 cased
 cisatlantic
