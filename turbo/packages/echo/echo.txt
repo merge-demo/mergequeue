@@ -13399,7 +13399,7 @@ edacities
 escalates 1
 excitatory
 evilmouthed
-eutelegenic
+eutelegenic 1
 emaciates
 eltime
 espadrilles
