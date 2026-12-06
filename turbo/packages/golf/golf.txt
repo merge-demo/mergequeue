@@ -772,7 +772,7 @@ goods
 geomorphic
 gathers
 grizzliest
-gemologies
+gemologies 1
 galvanotropism
 globulolysis
 ganymede
