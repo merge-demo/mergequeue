@@ -7719,7 +7719,7 @@ galvanized
 gunpowderous
 gauzy
 globus
-gallivanter
+gallivanter 1
 goldworker
 gamins
 grouf
