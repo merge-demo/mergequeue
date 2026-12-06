@@ -11802,7 +11802,7 @@ chopins
 coinquinate
 converter
 choplogic
-choplogical
+choplogical 1
 chadors
 choregi
 chalazoidite
