@@ -1515,7 +1515,7 @@ forestology 1
 formamido
 fastens
 fermentatory
-fetchingly
+fetchingly 1
 fanaticism
 froise
 foresend
