@@ -7941,7 +7941,7 @@ estragol
 ensilation
 expounds
 excudate
-epimanikion
+epimanikion 1
 epimeres
 electrostenolysis
 enterolithiasis 1
