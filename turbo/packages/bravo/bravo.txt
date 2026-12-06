@@ -12226,7 +12226,7 @@ bolognas
 bolognese
 balaenopteridae
 birdling
-bedsore
+bedsore 1
 broos
 brailling
 bolographic
