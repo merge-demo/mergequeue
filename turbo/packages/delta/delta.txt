@@ -1740,7 +1740,7 @@ duckpond
 dysenteric
 deathless
 decad
-decumaria
+decumaria 1
 delineable 1
 deathlessness
 deathlikeness
