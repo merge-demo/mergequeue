@@ -8775,7 +8775,7 @@ bingos
 binh
 bounden
 besets 1
-bini
+bini 1
 beraking
 beguess
 berakoth
