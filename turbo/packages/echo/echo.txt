@@ -7392,7 +7392,7 @@ epenla
 edgings
 epentheses
 exotic
-eleotrid
+eleotrid 1
 elvan
 encolumn
 etruria 1
