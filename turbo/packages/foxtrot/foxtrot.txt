@@ -8278,7 +8278,7 @@ flump
 forehoof
 frontlets
 fifthly
-forgiving
+forgiving 1
 flintify
 finableness
 forgoer
