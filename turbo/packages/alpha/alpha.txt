@@ -17427,7 +17427,7 @@ apothecaryship
 archosyrinx
 afret
 archenemy
-apothecium
+apothecium 1
 antozonite
 adonized
 antitrope
