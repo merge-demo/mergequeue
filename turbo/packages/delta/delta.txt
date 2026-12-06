@@ -2155,7 +2155,7 @@ disassemble
 distresses
 downfall
 decalcomanias
-decapodal
+decapodal 1
 dawn
 draggletailedly
 del
