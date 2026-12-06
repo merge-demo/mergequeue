@@ -14725,7 +14725,7 @@ decahedral
 doctorbird
 dekametre
 declinedness
-darnation
+darnation 1
 dioptrically
 dedolomitize
 decalvation
