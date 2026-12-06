@@ -21196,7 +21196,7 @@ concelebration
 concenter
 compasses
 concento
-concolor
+concolor 1
 chthonic
 chemicobiological
 concentrated
