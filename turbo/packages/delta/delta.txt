@@ -17641,7 +17641,7 @@ dsname
 dsri
 defeminization
 dromornis
-dtd
+dtd 1
 dielectrical
 dyspneic 1
 dilatate
