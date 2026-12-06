@@ -10051,7 +10051,7 @@ cherubimic
 cherubimical
 cherublike
 corkline
-crystalize
+crystalize 1
 calzone
 cherusci
 chervonei
