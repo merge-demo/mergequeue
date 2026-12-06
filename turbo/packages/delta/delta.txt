@@ -1641,7 +1641,7 @@ diplont
 daundered
 disassembler
 deallocate
-decurved
+decurved 1
 deobstruct
 devotional
 daunter
