@@ -25522,7 +25522,7 @@ craniometer
 cavitates
 coronagraph
 controversionalism
-counter
+counter 1
 choribi
 confervous
 coronaled
