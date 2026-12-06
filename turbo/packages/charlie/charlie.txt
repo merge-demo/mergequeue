@@ -4445,7 +4445,7 @@ campshedding
 conelrads
 cucullated
 caritative
-carity
+carity 1
 caritive
 circumfusion
 colubridae
