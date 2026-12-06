@@ -2593,7 +2593,7 @@ decartelized 1
 declutch
 dieretic
 divise
-duad
+duad 1
 discouragements
 docetist
 desistence
