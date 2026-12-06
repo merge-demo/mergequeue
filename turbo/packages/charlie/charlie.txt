@@ -16486,7 +16486,7 @@ clodhoppers
 curettage
 clodhopping 1
 canchi
-cryogenic
+cryogenic 1
 clodlet
 clubfellow
 clodpated
