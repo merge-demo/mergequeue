@@ -3407,7 +3407,7 @@ greco
 gynaeolatry
 gerontotherapy
 gibraltar
-galleting
+galleting 1
 gyromancy
 gentisate
 geometrized
