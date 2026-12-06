@@ -2147,7 +2147,7 @@ buckshots
 bidstand
 bantam
 bantamize
-banteng
+banteng 1
 beglerbegship
 barriers
 banter
