@@ -18240,7 +18240,7 @@ capelets
 chemicovital
 coffeehouse
 catchline
-coffeehouses
+coffeehouses 1
 coffeeman
 classico 1
 coffeepots
