@@ -8858,7 +8858,7 @@ characterless
 cringes
 characterlessness
 characterology
-coffle
+coffle 1
 crosshead
 cassinette
 ctenostomata
