@@ -6837,7 +6837,7 @@ fulgidity
 frescoers
 favoringly
 foliate
-favourableness
+favourableness 1
 facemaking
 friarhood
 fistiness
