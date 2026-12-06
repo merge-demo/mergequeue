@@ -3085,7 +3085,7 @@ cap
 capa
 conferrable
 capability
-charks
+charks 1
 capable
 capableness
 clayoquot

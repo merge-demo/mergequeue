@@ -14105,7 +14105,7 @@ episodal
 exorcize
 emissile
 enzymically
-extendedness
+extendedness 1
 epiphyses
 entrancements
 extrinsically
