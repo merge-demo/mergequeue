@@ -9651,7 +9651,7 @@ floyt
 freezy 1
 fubbed
 fashed
-fromage
+fromage 1
 frocked
 fletcher
 furfures 1
