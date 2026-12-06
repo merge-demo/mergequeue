@@ -10999,7 +10999,7 @@ flintiest
 foreproffer
 foreweep 1
 furfurol
-feign
+feign 1
 fumbles
 fumblingness
 fumed
