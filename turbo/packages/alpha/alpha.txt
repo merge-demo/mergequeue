@@ -19858,7 +19858,7 @@ agoroth
 aethon
 animalization 1
 aginner
-archthief
+archthief 1
 araguato
 armhole
 agnomen
