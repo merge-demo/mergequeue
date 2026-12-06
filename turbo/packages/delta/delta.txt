@@ -7265,7 +7265,7 @@ dextrally
 dournesses
 defalk 1
 disarrest
-deterioration
+deterioration 1
 deuce
 data
 dear
