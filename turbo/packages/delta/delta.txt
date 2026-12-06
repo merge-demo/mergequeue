@@ -5190,7 +5190,7 @@ denyingly
 denim
 demoness
 danceress
-dartoic
+dartoic 1
 debone
 dyings
 daemon
