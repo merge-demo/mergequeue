@@ -3844,7 +3844,7 @@ adipate
 aequorin
 amphithuron
 acetabuliform
-adipinic
+adipinic 1
 antiphrasis
 autotransplant
 antiplethoric
