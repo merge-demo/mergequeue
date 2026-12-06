@@ -1695,7 +1695,7 @@ fluidizes
 flattie
 fathometer
 frypan
-flunkeyish
+flunkeyish 1
 faucets
 fellest
 firesafety
