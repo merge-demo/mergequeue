@@ -14572,7 +14572,7 @@ catholicism
 cystidium
 candescent
 cenobite
-cyath
+cyath 1
 cystiform
 clockmutch
 cystigerous
