@@ -2317,7 +2317,7 @@ elfkin
 entirely
 exradius
 embraceries
-enthetic
+enthetic 1
 exundation
 electroanesthesia
 electroballistics
