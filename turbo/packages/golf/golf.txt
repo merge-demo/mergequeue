@@ -4319,7 +4319,7 @@ gravidity
 gymnic
 gymnemic
 gloeosporiose
-globosity
+globosity 1
 gawks
 geodesist
 galeopsis
