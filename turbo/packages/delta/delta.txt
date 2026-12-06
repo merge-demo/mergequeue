@@ -2278,7 +2278,7 @@ deepish
 decemvirship
 decayer 1
 depurator
-decennial
+decennial 1
 dislikeful
 dingdongs
 decennium
