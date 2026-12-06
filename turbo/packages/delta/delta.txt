@@ -1216,7 +1216,7 @@ dithers
 datcha
 disparison
 disclamation
-demiassignation
+demiassignation 1
 dulcinist
 douzepers
 dolorimetrically
