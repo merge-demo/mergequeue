@@ -2222,7 +2222,7 @@ genette 1
 gekkonid
 gibers
 gristle
-gossipmongering 1
+gossipmongering 2
 galactase
 gastrotome
 grifts
