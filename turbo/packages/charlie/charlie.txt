@@ -9493,7 +9493,7 @@ checkerbloom
 calyciform
 cleaner
 chromatid
-checkery
+checkery 1
 checkering
 consignifying
 cataphysical
