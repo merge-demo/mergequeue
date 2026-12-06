@@ -7991,7 +7991,7 @@ archidium
 alethoscope
 anthogenous
 anticombination
-augural
+augural 1
 appliers
 aldehydrol
 aspirators
