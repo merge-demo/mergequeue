@@ -679,7 +679,7 @@ bynames
 bungles
 backbitten
 boigid
-bacterized
+bacterized 1
 barefacedly
 brisk
 backflow
