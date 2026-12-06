@@ -9252,7 +9252,7 @@ geochronological
 grist
 guanase
 growthiness
-gluttons
+gluttons 1
 glucagon
 guanos
 gyroceran
