@@ -6756,7 +6756,7 @@ enemied
 ergon
 educator
 extramural
-entire
+entire 1
 epithumetic
 epinephelus
 enjoys
