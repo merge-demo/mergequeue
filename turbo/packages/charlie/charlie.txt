@@ -11809,7 +11809,7 @@ chalazoidite
 cryptomonad
 concerto
 chopper
-choppers
+choppers 1
 choppier
 cados
 choppiest
