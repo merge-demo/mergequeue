@@ -15504,7 +15504,7 @@ dualists
 desensitize
 dongola
 drams
-decomposite
+decomposite 1
 decrew
 doni
 deliquesced
