@@ -13851,7 +13851,7 @@ abatable
 antiparalytic
 anorthitic
 anorthographic
-axospermous
+axospermous 1
 anorthographical
 antifelon
 alif
