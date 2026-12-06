@@ -4749,7 +4749,7 @@ emeried
 epencephalon
 emboite 1
 entamebas
-erosiveness
+erosiveness 1
 enscrolling
 elucubration
 elator
