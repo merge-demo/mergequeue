@@ -10080,7 +10080,7 @@ groomish
 gigman
 galivanting
 glore 1
-gowpen
+gowpen 1
 gudgeon
 grobianism 1
 glycosidic
