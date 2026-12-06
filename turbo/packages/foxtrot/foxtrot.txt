@@ -1588,7 +1588,7 @@ fortyfold
 flights
 feltwort
 farcelike
-frisca
+frisca 1
 filariidae
 fissirostres 1
 faltche
