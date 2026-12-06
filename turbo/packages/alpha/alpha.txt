@@ -17263,7 +17263,7 @@ averruncate
 apophysary
 apophyseal
 anagoge
-anatifa
+anatifa 1
 antisnob
 appropriate
 alkalinise
