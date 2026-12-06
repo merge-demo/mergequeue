@@ -4302,7 +4302,7 @@ exfodiation
 egranulose
 empowering 1
 extraterritoriality
-enterable
+enterable 1
 endothelioid
 entrenches
 esture
