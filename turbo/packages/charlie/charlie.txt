@@ -7528,7 +7528,7 @@ cercus
 cerdonian 1
 cereal 1
 centrifugalizing
-carrus
+carrus 1
 changeability
 cervices
 caliology
