@@ -8503,7 +8503,7 @@ garum
 glisteningly
 glossotype
 gurgle
-gravely
+gravely 1
 galops
 groupers
 gayal
