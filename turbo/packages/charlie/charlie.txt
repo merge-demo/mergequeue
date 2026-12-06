@@ -3593,7 +3593,7 @@ carabidan
 carabidoid
 carabids
 cappy
-colorist
+colorist 1
 chauri
 carabine
 carabiner
