@@ -16822,7 +16822,7 @@ clownade
 clownery
 capitative 1
 clowneries
-clownheal
+clownheal 1
 coadjutrices
 clownship
 crinkle
