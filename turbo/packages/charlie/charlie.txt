@@ -3294,7 +3294,7 @@ capitulate
 capitulates 1
 capitulator
 capituliform
-cystolithic
+cystolithic 1
 crotchwood
 celebratory
 coilers
