@@ -14718,7 +14718,7 @@ doblon
 dissymmettric
 dobos
 drumlier
-damaging
+damaging 1
 dactyloscopic
 detained
 decahedral
