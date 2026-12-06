@@ -5541,7 +5541,7 @@ brominism 2
 bejuggle
 bejumbles
 bejumbling
-bunko
+bunko 1
 browses
 belatedness
 bekah
