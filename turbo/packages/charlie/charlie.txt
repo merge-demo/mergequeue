@@ -8960,7 +8960,7 @@ celadons
 carbinyl
 cortex
 chariot
-continuo
+continuo 1
 charioting
 chariotman
 collegiately
