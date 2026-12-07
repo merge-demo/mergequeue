@@ -2081,7 +2081,7 @@ emu
 endamoebae
 eggberry
 ethmoturbinal
-extirpateo
+extirpateo 1
 expropriatory
 enent
 ectocarpus
