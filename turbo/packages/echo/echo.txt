@@ -5409,7 +5409,7 @@ extrabulbar
 eyewort
 ecderonic
 endseal
-endshake
+endshake 1
 elfishly
 egretta
 esthetology
