@@ -18368,7 +18368,7 @@ blawort
 bortsch
 bepaint
 buzz
-bedew
+bedew 1
 buzzard
 beylical
 beasts
