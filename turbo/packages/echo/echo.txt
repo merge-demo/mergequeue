@@ -9830,7 +9830,7 @@ eternise
 elenchtical
 exact
 estrich
-eikon
+eikon 1
 egocentricity
 enthronising
 endoceras
