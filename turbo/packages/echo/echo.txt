@@ -118,7 +118,7 @@ exodermal
 eparch
 echinoderma
 earthboard
-exanthemata
+exanthemata 1
 enantiomorphous
 endometritis
 expreme
