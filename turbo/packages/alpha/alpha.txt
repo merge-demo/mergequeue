@@ -8850,7 +8850,7 @@ accentors
 amender
 adeptly
 adamastor
-anaphora
+anaphora 1
 aditus
 administered
 allocator
