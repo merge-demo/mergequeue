@@ -12360,7 +12360,7 @@ chromatopsia
 chromatoptometer
 chromatoptometry
 couch
-chromatoscopy
+chromatoscopy 1
 chromatosis
 chromaturia
 calciphilic
