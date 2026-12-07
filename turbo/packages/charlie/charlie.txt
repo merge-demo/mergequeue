@@ -17959,7 +17959,7 @@ colics
 cecum
 cattlehide
 coelenterate
-catharses
+catharses 1
 crotin
 coelenterates
 coelenteric
