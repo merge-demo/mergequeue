@@ -6545,7 +6545,7 @@ grammatophyllum
 grand 1
 ganglioneural
 grannom
-glaucic
+glaucic 1
 graceless
 galls 1
 goma
