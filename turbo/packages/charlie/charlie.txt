@@ -15918,7 +15918,7 @@ contravariant
 clenchers
 clarshech
 clenches
-cleoid
+cleoid 1
 cleomes
 chimbs
 clep
