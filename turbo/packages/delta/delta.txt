@@ -8925,7 +8925,7 @@ dumpishness
 disgustingness 1
 deboshment
 damascene
-dogproof
+dogproof 1
 deceivable
 dichotically
 disklike
