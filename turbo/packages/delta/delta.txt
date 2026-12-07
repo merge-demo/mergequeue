@@ -6050,7 +6050,7 @@ duplicident
 dismantlement
 drumlike
 deputed
-demanding
+demanding 1
 deselecting
 dlvy
 demolitionary
