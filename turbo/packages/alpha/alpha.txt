@@ -12092,7 +12092,7 @@ autodestruction
 aletris
 abstractors
 armit 1
-anastasian
+anastasian 1
 alveus
 amblyopsis
 autostability
