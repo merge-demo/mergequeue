@@ -4149,7 +4149,7 @@ erythrodermia
 especially
 externum
 encl
-encaustes
+encaustes 1
 exporter
 elaeosia
 engraphy
