@@ -6508,7 +6508,7 @@ erythrocytometer
 entamoebic
 encarpium
 endostosis
-ephyra
+ephyra 1
 exactly
 extratension
 entail
