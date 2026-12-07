@@ -10489,7 +10489,7 @@ decurvation
 discorder
 derangeable
 delaminate
-diphaser
+diphaser 1
 divinize
 dihydrocupreine
 devitalising
