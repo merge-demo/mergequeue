@@ -1546,7 +1546,7 @@ galliardise
 grassless 1
 gassed
 gypsumed
-gentlemens
+gentlemens 1
 glutelin
 gripe
 glassless
