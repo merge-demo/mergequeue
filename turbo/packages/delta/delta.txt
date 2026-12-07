@@ -18053,7 +18053,7 @@ detrusor
 dullardness
 dispauper
 dullards
-donatories
+donatories 1
 dolerite
 downhills
 decreed
