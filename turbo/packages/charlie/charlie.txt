@@ -11424,7 +11424,7 @@ chobie
 cabinetry
 cudeigh
 choca
-coalfish
+coalfish 1
 cornetfish
 cosmographist
 cauliform
