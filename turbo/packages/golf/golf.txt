@@ -5121,7 +5121,7 @@ glaucidium
 gainyield 1
 gandhist
 gummas
-gromatics
+gromatics 1
 grassland
 gubbo
 glycoside
