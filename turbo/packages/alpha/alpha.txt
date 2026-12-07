@@ -17062,7 +17062,7 @@ albus
 ascitic
 auriscalp
 apocynthion
-auriculoparietal 1
+auriculoparietal 2
 apocynthions
 apocyte
 apocopate
