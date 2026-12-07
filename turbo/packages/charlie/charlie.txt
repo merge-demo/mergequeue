@@ -4118,7 +4118,7 @@ cardinal
 cardinalfish
 cory
 croslet
-cancans
+cancans 1
 cardinalfishes
 casuist
 capitate
