@@ -5755,7 +5755,7 @@ extinguish
 eke
 ephorus
 enticers
-expose
+expose 1
 embossments
 esophagomalacia
 exodoi
