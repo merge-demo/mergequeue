@@ -9354,7 +9354,7 @@ duncify
 deprive
 difficileness
 difficilitate
-dignosle
+dignosle 1
 desertlike
 dewinesses
 doucely
