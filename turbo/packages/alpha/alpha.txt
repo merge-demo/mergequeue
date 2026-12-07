@@ -5775,7 +5775,7 @@ adawn
 awl
 andouille
 agaricaceous 1
-agaricoid
+agaricoid 1
 agarics
 apluda
 acephalia
