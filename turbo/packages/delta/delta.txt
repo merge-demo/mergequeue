@@ -16364,7 +16364,7 @@ drastically
 dewret
 downthrown
 denaturation
-delayage
+delayage 1
 downtown
 debar
 downtrampling
