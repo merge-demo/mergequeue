@@ -2763,7 +2763,7 @@ druthers
 dungeonlike
 daddies 1
 drawhorse
-despited
+despited 1
 dearies
 dives
 doubtable
