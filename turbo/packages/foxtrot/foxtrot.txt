@@ -9555,7 +9555,7 @@ futilitarian
 freightyard
 forwalk
 foolmonger
-fluorid
+fluorid 1
 fogginess
 flatette
 figureless
