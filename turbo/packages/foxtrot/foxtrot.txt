@@ -7831,7 +7831,7 @@ friaries
 favorite
 fippence
 focusing
-fatiguable
+fatiguable 1
 fellen
 fourscorth
 findings
