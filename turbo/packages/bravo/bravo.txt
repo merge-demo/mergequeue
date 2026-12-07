@@ -17070,7 +17070,7 @@ bailed
 bulkhead
 bulkheading
 bulky
-bulkier
+bulkier 1
 bitterweed
 befavour
 bihydrazine
