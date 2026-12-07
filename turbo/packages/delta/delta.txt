@@ -14289,7 +14289,7 @@ dibasic
 ditolyl
 ditremid
 disharmonies
-diffusiveness
+diffusiveness 1
 despectant
 downsitting
 ditrichotomous
