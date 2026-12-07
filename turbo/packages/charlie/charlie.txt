@@ -8972,7 +8972,7 @@ countersignature
 compartment
 charism
 charismata
-consuete
+consuete 1
 charismatic
 collationer
 collunaria
