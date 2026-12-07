@@ -11152,7 +11152,7 @@ flywire
 fruitiest
 frumple
 fingerhold
-funeralize
+funeralize 1
 footnoted
 ferulae
 featurally
