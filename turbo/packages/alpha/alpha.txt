@@ -20733,7 +20733,7 @@ articulative
 alody
 agrostographic
 alwise
-agrosteral
+agrosteral 1
 azeotropy
 aeroscopy
 articulators
