@@ -10659,7 +10659,7 @@ archoptoma
 alcatras 1
 attend
 assinuate
-atone
+atone 1
 amylohydrolysis
 adossee
 aptly
