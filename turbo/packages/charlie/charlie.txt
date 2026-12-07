@@ -19870,7 +19870,7 @@ comfit
 comfiture
 comfort
 cryptoglaux
-comfortableness
+comfortableness 1
 comfortation
 churchly
 comfortative
