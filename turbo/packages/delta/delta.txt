@@ -9725,7 +9725,7 @@ dodona
 deodaras
 delouse 1
 dilater
-deforcement
+deforcement 1
 decussated
 disilicane
 deerdrive
