@@ -10762,7 +10762,7 @@ dotterel
 diptychs 1
 differencing
 diver
-disadvantageous
+disadvantageous 1
 diquat
 decolorization
 deoxidized
