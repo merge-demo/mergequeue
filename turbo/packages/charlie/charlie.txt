@@ -1067,7 +1067,7 @@ calceolaria
 calceolate
 calceus
 challengable
-costoclavicular
+costoclavicular 1
 calchas 1
 calche
 cordials
