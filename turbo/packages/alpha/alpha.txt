@@ -23093,7 +23093,7 @@ acetol
 adenoma
 attaints
 archsatrap
-amitotically
+amitotically 1
 almirah
 aumoniere
 asyzygetic
