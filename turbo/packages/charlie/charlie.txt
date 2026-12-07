@@ -15545,7 +15545,7 @@ classicality
 chaya
 classicise
 compatibleness
-chromophoric
+chromophoric 1
 classicism
 chaetopterin
 classicist
