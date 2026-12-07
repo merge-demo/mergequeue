@@ -13657,7 +13657,7 @@ distractedness
 dolce
 def 1
 dissimilars
-dentaries
+dentaries 1
 dequantitate
 diedral
 dissimilate
