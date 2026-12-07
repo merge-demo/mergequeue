@@ -5696,7 +5696,7 @@ factional
 facilitator
 flyovers 1
 flype
-feodaries
+feodaries 1
 funiculi
 forbode
 forkmen
