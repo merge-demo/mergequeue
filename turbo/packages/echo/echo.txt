@@ -5803,7 +5803,7 @@ episode
 enray
 ephoi
 effluvia
-environing
+environing 1
 elephant
 electroencephalograms
 egyptologer 1
