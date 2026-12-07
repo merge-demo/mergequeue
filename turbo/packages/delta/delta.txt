@@ -15993,7 +15993,7 @@ dewani
 dispetal
 douane
 doub
-downsize
+downsize 1
 decrepitude
 decator
 direct
