@@ -8327,7 +8327,7 @@ darkishness
 damoclean 1
 ditrigonally
 dresses
-dockmaster
+dockmaster 1
 dialectician
 disfavourable
 decapodous
