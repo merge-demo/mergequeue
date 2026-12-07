@@ -3170,7 +3170,7 @@ advolution
 active
 aweather
 apostrophized
-actives
+actives 1
 apparency
 attunely
 activin
