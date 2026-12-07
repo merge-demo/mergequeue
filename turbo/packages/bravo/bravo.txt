@@ -5880,7 +5880,7 @@ belock
 basimesostasis
 belomancy
 bethwack
-belonephobia
+belonephobia 1
 belonger
 bagonet
 biased
