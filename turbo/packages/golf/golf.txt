@@ -5294,7 +5294,7 @@ gigmanism 1
 gymnadeniopsis
 grouping
 glyceroxide
-glycide
+glycide 1
 glabrous
 gangmaster
 glusid
