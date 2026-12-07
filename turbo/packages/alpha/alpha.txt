@@ -4785,7 +4785,7 @@ acarology
 autopathic
 anaretic
 antihum 1
-aorists
+aorists 1
 aeriality
 angiasthenia
 acmaea
