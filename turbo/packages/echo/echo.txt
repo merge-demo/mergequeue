@@ -5144,7 +5144,7 @@ entresol
 elytrorrhaphy
 earbob
 epicarp
-encyclic
+encyclic 1
 erava
 exceedingness
 endothermically
