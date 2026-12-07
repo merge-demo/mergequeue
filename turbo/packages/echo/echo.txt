@@ -11852,7 +11852,7 @@ extancy
 elutes
 exceeded
 endosperm
-evanescent
+evanescent 1
 eucre
 econometric
 epiphytically
