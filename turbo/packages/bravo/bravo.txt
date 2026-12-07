@@ -18047,7 +18047,7 @@ basifying
 bottler
 busthead
 barberries
-bustian
+bustian 1
 bifistular
 bradypod
 bustics
