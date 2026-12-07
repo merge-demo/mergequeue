@@ -3138,7 +3138,7 @@ baseburner
 basecourt
 boosting
 boneset
-baselevel
+baselevel 1
 biradiate
 bismarck
 bustards 1
