@@ -7319,7 +7319,7 @@ cephalization
 cephaloauricular
 cephalobranchiata
 chelicera
-cerusites
+cerusites 1
 carneys 1
 carks
 comnenian
