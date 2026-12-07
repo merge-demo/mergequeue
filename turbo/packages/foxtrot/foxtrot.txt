@@ -6063,7 +6063,7 @@ fantasie
 fenceful
 freebooted
 fraternate
-flocculating
+flocculating 1
 flagonless
 floridity
 floriscope
