@@ -8231,7 +8231,7 @@ bovarysm
 broilers
 bigamies
 brewages
-bigamist
+bigamist 1
 boyars
 burstiness
 bedesman
