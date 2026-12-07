@@ -4217,7 +4217,7 @@ antigrammatically
 adoptionist
 apocynum
 apepsy
-acroparalysis
+acroparalysis 1
 ador
 adorable
 ablegate
