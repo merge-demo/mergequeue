@@ -7399,7 +7399,7 @@ etruria 1
 exigences
 etalon
 eluvivia
-encheat
+encheat 1
 escarpment
 eternalizing
 eperua
