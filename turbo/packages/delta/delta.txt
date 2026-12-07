@@ -7264,7 +7264,7 @@ deifier
 dextrally
 dournesses
 defalk 1
-disarrest
+disarrest 1
 deterioration 1
 deuce
 data
