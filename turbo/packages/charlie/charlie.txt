@@ -6806,7 +6806,7 @@ cellared
 chamoix
 cellaress
 chanceable
-cellars
+cellars 1
 chirologies
 cellarwoman
 cellblock
