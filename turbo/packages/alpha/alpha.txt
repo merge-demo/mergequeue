@@ -7741,7 +7741,7 @@ aff
 alcosol
 armozine
 analyticities
-adnascence
+adnascence 1
 angustia 1
 ald
 aldane
