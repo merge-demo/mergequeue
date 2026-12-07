@@ -9195,7 +9195,7 @@ fertilising
 fascinatress
 freeborn
 fragmentariness
-forgab
+forgab 1
 fragmentist 1
 foundries
 faucals
