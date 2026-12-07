@@ -9173,7 +9173,7 @@ eolopile
 erode
 eosinophilic
 erodent
-eirenic
+eirenic 1
 erodes
 edgeless
 exterminatory
