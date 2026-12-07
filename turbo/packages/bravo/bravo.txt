@@ -6505,7 +6505,7 @@ bactericidin
 buckeyes
 bequests
 buster
-bushelful
+bushelful 1
 blenniiformes 1
 bolar
 berakah
