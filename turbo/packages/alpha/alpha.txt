@@ -14504,7 +14504,7 @@ almoign
 anthropodeoxycholic
 achenium
 animadverts
-addictiveness
+addictiveness 1
 affrontedly
 anthropogeographical
 anthropoglot
