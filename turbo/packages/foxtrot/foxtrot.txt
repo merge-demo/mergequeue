@@ -10759,7 +10759,7 @@ fleeing
 flagstaves 1
 flirter
 fletches 1
-forgotten
+forgotten 1
 footraces
 folious
 firedragon
