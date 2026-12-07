@@ -2574,7 +2574,7 @@ candlewicks
 complementative 1
 candlewright
 candling
-cynically
+cynically 1
 campaniles
 candollea
 candolleaceae
