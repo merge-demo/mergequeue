@@ -11879,7 +11879,7 @@ bortzes
 battleplane
 bouillons
 boedromion
-brevirostrate
+brevirostrate 1
 besmutting
 barabora
 boron
