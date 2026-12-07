@@ -12222,7 +12222,7 @@ exch
 endosteal
 enchases
 expertized
-encommon
+encommon 1
 executrixes
 endodontic
 evolutionarily
