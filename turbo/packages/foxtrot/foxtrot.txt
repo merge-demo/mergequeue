@@ -5715,7 +5715,7 @@ flyproof
 flush
 flavins
 flirt
-fixatif
+fixatif 1
 footed
 fortifies
 flirtatiously
