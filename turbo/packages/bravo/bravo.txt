@@ -2349,7 +2349,7 @@ bromite
 briber
 blomstrandine
 barbita
-barbital
+barbital 1
 brighteners
 barbiton
 bloodworm
