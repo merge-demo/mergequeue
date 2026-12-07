@@ -376,7 +376,7 @@ graphed
 gasogenic 1
 gorefish
 gangrenous
-goniometrical
+goniometrical 1
 guyer
 galactosis
 grimsire
