@@ -11769,7 +11769,7 @@ epithelioid
 extracorpuscular
 euripidean
 ekphore
-eversive
+eversive 1
 epimerise
 extrospective
 exorcises 1
