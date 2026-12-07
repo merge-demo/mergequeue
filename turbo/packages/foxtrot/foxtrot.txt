@@ -6758,7 +6758,7 @@ frayed
 fried 1
 formative
 fronded
-frondesce
+frondesce 1
 focal
 firestorm
 folacin
