@@ -12063,7 +12063,7 @@ clubmonger
 chout
 culturist
 chowanoc
-chowchows
+chowchows 1
 clockwork
 chowhound
 coapprehend
