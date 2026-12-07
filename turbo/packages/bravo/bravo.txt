@@ -7089,7 +7089,7 @@ bespell
 bespelled
 bespend
 bespew
-boucherism
+boucherism 1
 batan
 bonking
 breadthwise
