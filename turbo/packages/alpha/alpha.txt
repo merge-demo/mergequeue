@@ -5983,7 +5983,7 @@ aggrege
 allopathy
 amphigoric
 appraisable
-anergia
+anergia 1
 angulosplenial
 alimenter
 aggressed
