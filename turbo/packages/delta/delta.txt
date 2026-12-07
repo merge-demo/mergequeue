@@ -8341,7 +8341,7 @@ daemonies
 disruptable
 dioestrum
 disincline
-depredation
+depredation 1
 disvouch
 decalobate
 dromed
