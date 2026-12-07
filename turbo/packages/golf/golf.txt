@@ -1871,7 +1871,7 @@ generalists
 gerbillus
 germaniums
 groundable
-gowd
+gowd 1
 grails
 golland 1
 grelot
