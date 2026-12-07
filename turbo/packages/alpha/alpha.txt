@@ -22792,7 +22792,7 @@ accomodate
 akepiros
 atlantic 1
 asteroidean
-amphistylic
+amphistylic 1
 animikite
 acromastitis
 anchoritish
