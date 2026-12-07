@@ -5045,7 +5045,7 @@ darci 1
 denationalise
 denationalize
 dedicator
-decaesarize
+decaesarize 1
 diblastula
 densification
 dayal
