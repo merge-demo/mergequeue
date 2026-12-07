@@ -3525,7 +3525,7 @@ doom
 defraying
 desaturate
 desiccated
-decorate
+decorate 1
 dagobas
 desmomyaria
 dufoil
