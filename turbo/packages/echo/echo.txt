@@ -8267,7 +8267,7 @@ enlaurel
 epitheliomatous 1
 epitaphian
 ejection
-ectoplasmic
+ectoplasmic 1
 ellagate
 exemplification
 epitaxis
