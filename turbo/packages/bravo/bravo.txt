@@ -6956,7 +6956,7 @@ breme
 bepaid
 beslobber
 besluit
-basenjis
+basenjis 1
 bespread 1
 besmile
 besmiled
