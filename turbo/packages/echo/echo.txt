@@ -8595,7 +8595,7 @@ epigrammatism
 endocrinopathy
 egall
 ergatomorph
-equidimensional
+equidimensional 1
 equidist
 exrx
 essancias
