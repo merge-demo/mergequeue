@@ -14288,7 +14288,7 @@ dichrooscope
 dibasic
 ditolyl
 ditremid 1
-disharmonies
+disharmonies 1
 diffusiveness
 despectant
 downsitting
