@@ -15718,7 +15718,7 @@ clavicularium
 claviculate
 chrysohermidin
 chirotype
-clima
+clima 1
 consilient
 chrysograph
 claviger

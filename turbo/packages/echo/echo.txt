@@ -10922,7 +10922,7 @@ euphuize
 eupyrion
 eupittone
 entomolegist
-enteritis
+enteritis 1
 exams 1
 eventognathi
 eyebeams
