@@ -4527,7 +4527,7 @@ demigauntlet
 doting
 disclosing 1
 dignosce
-decussis
+decussis 1
 dendrite
 decern
 dorsilumbar
