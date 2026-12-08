@@ -14490,7 +14490,7 @@ dipleidoscope
 decolonised 1
 dewfalls
 divided
-dividends
+dividends 1
 dividendus
 divident
 dromograph
