@@ -8521,7 +8521,7 @@ fulgid
 flacourtia
 fished
 frond 1
-flapped
+flapped 1
 foreanswer
 forehatchway
 flusterate
