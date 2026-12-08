@@ -5430,7 +5430,7 @@ disprover
 divagational
 disincrustion
 divineress
-detachable
+detachable 1
 damyankee
 deditician
 deodorization
