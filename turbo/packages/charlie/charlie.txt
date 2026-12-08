@@ -26333,7 +26333,7 @@ cosets
 crownpiece
 ceteosaur
 chalcomancy
-costovertebral
+costovertebral 1
 costraight
 cloudberries
 chasteness
