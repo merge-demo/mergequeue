@@ -1391,7 +1391,7 @@ ganyie
 gallotannin
 gasified
 gausterer
-gearshift
+gearshift 1
 gangplow
 galvanopsychic
 gossipee
