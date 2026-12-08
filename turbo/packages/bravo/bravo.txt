@@ -2615,7 +2615,7 @@ bears
 brittlely
 barytophyllite
 blawed
-brushproof
+brushproof 1
 bridgelike
 bluestocking
 betterments
