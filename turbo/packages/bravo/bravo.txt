@@ -9997,7 +9997,7 @@ bivocalized
 buffos
 bivoluminous
 bivouaced
-bivouacked
+bivouacked 1
 balaphon
 bodes
 bouilli
