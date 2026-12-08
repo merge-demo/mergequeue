@@ -9835,7 +9835,7 @@ chemiloon
 chemiluminescence
 chemiotactic
 chemiotaxic
-carvone
+carvone 1
 chemiotaxis
 cupriferous
 chemiotropic
