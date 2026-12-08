@@ -8096,7 +8096,7 @@ blasphemer
 beltmaker
 besieging
 bloodhound
-bidiagonal
+bidiagonal 1
 bidimensional
 binucleate
 barble
