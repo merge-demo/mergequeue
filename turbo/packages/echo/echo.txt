@@ -3654,7 +3654,7 @@ entombment
 epigrammatist
 endura
 euploids
-eruptiveness
+eruptiveness 1
 exscinded
 eskers
 endocrinopathic
