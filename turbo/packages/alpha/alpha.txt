@@ -537,7 +537,7 @@ acephala
 ablatival
 agitator
 alimentotherapy
-ablative
+ablative 1
 anatomopathological
 ambitioned
 able
