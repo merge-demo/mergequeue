@@ -312,7 +312,7 @@ extensible
 enamoured
 extortionate
 expedient
-ebon
+ebon 1
 embrew
 eradicate
 esotericism
