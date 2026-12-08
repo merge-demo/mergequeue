@@ -1865,7 +1865,7 @@ frilly
 frictions
 fore
 feastless
-febrific
+febrific 1
 feloid 1
 febrile
 forrue
