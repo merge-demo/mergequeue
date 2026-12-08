@@ -7802,7 +7802,7 @@ florette
 flutebird
 fluidimeter
 factiousness
-fashes
+fashes 1
 fuzed
 frounces
 forenote
