@@ -4888,7 +4888,7 @@ demonographies
 determinants
 denature
 dramseller
-deactivator
+deactivator 1
 drupose
 dismality
 dissimilation
