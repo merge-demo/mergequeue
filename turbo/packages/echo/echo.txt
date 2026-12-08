@@ -7220,7 +7220,7 @@ etymologicon
 electropercussive
 exocycloida
 enguard
-effervesce
+effervesce 1
 economese
 ergatomorphism
 enaena
