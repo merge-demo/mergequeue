@@ -1047,7 +1047,7 @@ calcannei
 chloroplastid
 channellers
 calcareous
-calcareousness
+calcareousness 1
 capitalise
 chiliaedron
 calcariferous
