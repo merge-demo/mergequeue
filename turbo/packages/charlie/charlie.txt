@@ -2517,7 +2517,7 @@ candyweed
 caseconv
 candle
 coehorn
-candleball
+candleball 1
 candleberries
 candlebomb
 candlefish
