@@ -6921,7 +6921,7 @@ dehydrogenating
 despairfully
 delphinid 1
 deaconize
-despairing
+despairing 1
 desparple
 downsinking
 decadation
