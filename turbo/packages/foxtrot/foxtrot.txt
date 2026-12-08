@@ -5436,7 +5436,7 @@ furor
 flurt 1
 fittingness
 floricultural
-fault
+fault 1
 firstfruits
 finnip
 fleecy
