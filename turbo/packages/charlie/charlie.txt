@@ -20544,7 +20544,7 @@ chotts
 compeering
 checkerspot
 chromatophorous
-compellable
+compellable 1
 cheirognomy
 compelled
 carpogenic
