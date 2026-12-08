@@ -2970,7 +2970,7 @@ equipede
 elbowchair
 enjoining
 encephalopsychesis
-extraovate
+extraovate 1
 eliminable
 etymologizing
 eradiation
