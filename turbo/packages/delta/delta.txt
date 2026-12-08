@@ -7641,7 +7641,7 @@ didinium
 developer
 diswarn
 developing
-didelphis
+didelphis 1
 developmentally
 decompressions
 decolouring
