@@ -931,7 +931,7 @@ eyelashes
 efreet
 ensisternal
 equipping
-endowments
+endowments 1
 endorsements 1
 ectropium
 eluvia
