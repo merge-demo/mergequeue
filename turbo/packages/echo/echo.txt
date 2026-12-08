@@ -827,7 +827,7 @@ epicarpal
 enwrite
 erythrinidae
 eral 1
-endocyst
+endocyst 1
 excrescent
 extremest
 electroengrave
