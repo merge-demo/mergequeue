@@ -22919,7 +22919,7 @@ alyssum
 atonicity 1
 ageusia
 alcelaphus
-academism
+academism 1
 atorai
 arzun
 atour
