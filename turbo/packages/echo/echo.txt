@@ -9915,7 +9915,7 @@ exude
 exoculated
 enskies
 extravertive 1
-effemination
+effemination 1
 epidermatic
 expiatoriness
 epigenic
