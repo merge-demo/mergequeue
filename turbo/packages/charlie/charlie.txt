@@ -19383,7 +19383,7 @@ coloraturas
 carnivoracity
 colorature
 celesta
-colorblind
+colorblind 1
 cavallas
 cartomancies
 colorcasting
