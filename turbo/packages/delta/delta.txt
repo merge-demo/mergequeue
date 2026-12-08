@@ -5579,7 +5579,7 @@ dolphin
 dukeship
 dieters
 depeopled
-deperdit
+deperdit 1
 disentrancing
 duffel
 determiners
