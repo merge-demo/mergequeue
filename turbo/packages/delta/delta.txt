@@ -9794,7 +9794,7 @@ disenfranchise
 diggings
 dills 1
 delusiveness
-deputations
+deputations 1
 dimetria
 dier
 dromos
