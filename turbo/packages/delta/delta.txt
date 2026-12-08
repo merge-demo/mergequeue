@@ -4663,7 +4663,7 @@ demurring
 dismantle
 demisuit
 dumminess
-dithyrambos
+dithyrambos 1
 diphthongous
 denoted
 dimissory
