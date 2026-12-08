@@ -948,7 +948,7 @@ entada
 ecttypal
 equates
 eparchies
-emanatory
+emanatory 1
 exeresis
 ecuadorian
 ecumenacy
