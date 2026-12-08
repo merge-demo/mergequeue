@@ -1341,7 +1341,7 @@ blatchang
 boser
 bermudian
 bernoullian
-bingy
+bingy 1
 burelage
 bedways
 bluecap
