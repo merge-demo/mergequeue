@@ -14093,7 +14093,7 @@ antecolic
 antecornu
 antecourt
 antecubital
-antecurvature
+antecurvature 1
 academising
 abdiel
 anted
