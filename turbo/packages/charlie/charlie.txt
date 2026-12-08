@@ -22941,7 +22941,7 @@ considers
 chequeen
 calyptra
 consign
-consignatary
+consignatary 1
 caddice
 consignataries
 counterretreat
