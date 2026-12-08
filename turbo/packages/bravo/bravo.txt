@@ -8098,7 +8098,7 @@ besieging
 bloodhound
 bidiagonal
 bidimensional
-binucleate
+binucleate 1
 barble
 befouls
 biding
