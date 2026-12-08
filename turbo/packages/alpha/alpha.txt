@@ -10002,7 +10002,7 @@ antimerging
 autophytography
 autoregressive
 ambergris
-aduncous
+aduncous 1
 asellidae
 artiller
 ahankara
