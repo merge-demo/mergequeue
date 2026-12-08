@@ -10784,7 +10784,7 @@ arthroses
 alterableness
 amitate
 abandonments
-anteinitial
+anteinitial 1
 amities
 amitotic
 azotizes
