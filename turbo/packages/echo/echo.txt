@@ -8928,7 +8928,7 @@ erichthoid
 ewder
 ergotoxine
 ergots
-evap
+evap 1
 ecumenicism
 essive
 errhine
