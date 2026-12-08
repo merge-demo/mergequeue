@@ -20798,7 +20798,7 @@ coalyard
 conite
 complimental
 complimentally
-complimentarily
+complimentarily 1
 complimentariness
 complimentarity
 complimentation
