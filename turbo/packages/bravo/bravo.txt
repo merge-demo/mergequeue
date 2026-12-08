@@ -4576,7 +4576,7 @@ backjaw
 bedarkening
 bedaub
 ballplayer
-barks
+barks 1
 besuit 1
 bundeli
 borborus
