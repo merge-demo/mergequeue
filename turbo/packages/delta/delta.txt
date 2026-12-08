@@ -4389,7 +4389,7 @@ dragonets
 duplexity
 dizening
 drawk
-divort
+divort 1
 demeanor
 doit
 disembark
