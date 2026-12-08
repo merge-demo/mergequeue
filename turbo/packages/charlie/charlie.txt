@@ -4007,7 +4007,7 @@ correctify
 carcinemia
 croquettes
 carcinogenesis
-carcinoid
+carcinoid 1
 compartmental
 crystalloluminescence
 carcinolysin
