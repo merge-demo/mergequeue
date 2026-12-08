@@ -3062,7 +3062,7 @@ azotise
 abdominoanterior
 alligatoring
 annapolis
-averish
+averish 1
 aught
 apickpack
 aphanophyre
