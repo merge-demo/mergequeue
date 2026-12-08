@@ -18066,7 +18066,7 @@ dermestoid
 derail
 divisionist
 disturbing
-deanimalize
+deanimalize 1
 desiccates
 dullity
 disgaveling
