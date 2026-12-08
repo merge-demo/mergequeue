@@ -3464,7 +3464,7 @@ fraternisation
 fecundity
 fleeches
 fingerable 2
-foreseason
+foreseason 1
 foreconsider
 fallback
 fighteress
