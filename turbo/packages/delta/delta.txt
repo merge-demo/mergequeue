@@ -11315,7 +11315,7 @@ distrainee
 dorsolum
 discerption
 difficulties
-diggers
+diggers 1
 dischargeable
 dispirited
 dilacerating
