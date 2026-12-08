@@ -14184,7 +14184,7 @@ ewound
 endemial
 extracapsular
 experrection
-eupanorthus
+eupanorthus 1
 exfetation
 enterococci
 erysibe
