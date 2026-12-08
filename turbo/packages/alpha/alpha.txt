@@ -12165,7 +12165,7 @@ anatomiser
 antoecians
 anatomize
 anopsy
-anatomizer
+anatomizer 1
 advisiveness
 attacco
 anatopism
