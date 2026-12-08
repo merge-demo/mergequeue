@@ -10603,7 +10603,7 @@ diplomats
 dysporomorph
 drawfile
 diphtheritic
-deceptivity
+deceptivity 1
 diplonema
 deuteric
 detritus 1
