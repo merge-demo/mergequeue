@@ -3820,7 +3820,7 @@ carbolics
 centricity
 cavalryman
 carbolising
-carbolize
+carbolize 1
 carbolized
 catamount
 carbolizes
