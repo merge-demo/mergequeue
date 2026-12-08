@@ -5226,7 +5226,7 @@ aratinga
 affection
 apostasies
 arbutinase
-atoneness
+atoneness 1
 affectional
 affectionateness
 affectioned
