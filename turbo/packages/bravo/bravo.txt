@@ -7192,7 +7192,7 @@ bestiary
 backdating
 blastomeric
 bur
-bestiarian
+bestiarian 1
 biathlon
 bestock
 bestow
