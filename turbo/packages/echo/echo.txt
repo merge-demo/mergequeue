@@ -12966,7 +12966,7 @@ encephalopyosis
 electromotiv
 erminette
 evicke
-exposals
+exposals 1
 emotion
 entice
 electrodeposition 1
