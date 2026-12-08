@@ -4614,7 +4614,7 @@ blader
 boanerges 1
 bucklered
 beddingroll
-bubble
+bubble 1
 bogans
 bewilderingly
 broomwood
