@@ -8123,7 +8123,7 @@ farmland
 foison
 fire
 formulates
-flexo
+flexo 1
 flatcaps
 faithful
 frivolity
