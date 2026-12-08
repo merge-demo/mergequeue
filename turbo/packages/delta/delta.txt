@@ -15104,7 +15104,7 @@ dipolarization
 dogstones
 dogtie
 dumpler
-degenerated
+degenerated 1
 dogtooth
 diabetogenous
 delegare
