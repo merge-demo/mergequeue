@@ -13752,7 +13752,7 @@ bescurf
 burga
 bufflehorn
 bovaristic
-burgout
+burgout 1
 bovate
 bonniness
 besmirching
