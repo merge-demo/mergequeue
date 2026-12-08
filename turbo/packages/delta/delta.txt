@@ -8407,7 +8407,7 @@ dt
 dishonorably
 dysphasic
 drowned
-diallings
+diallings 1
 dehair
 dovefoot
 deputise
