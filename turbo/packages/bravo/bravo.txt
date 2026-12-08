@@ -3353,7 +3353,7 @@ backspread
 bran 1
 boller
 bronchobuster
-basoid
+basoid 1
 baraithas
 beltine 1
 banus
