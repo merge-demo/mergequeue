@@ -12614,7 +12614,7 @@ ardennite
 antidoron
 appenditious
 allotransplant
-aligns
+aligns 1
 aboriginary
 andromania
 aeropleustic
