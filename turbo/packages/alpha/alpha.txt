@@ -10591,7 +10591,7 @@ aposematically
 alphamerical
 amygdal
 aludels
-affectate
+affectate 1
 amygdala
 antirobin
 amygdalaceous
