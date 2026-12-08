@@ -4703,7 +4703,7 @@ fistlike
 fizgig
 fizgigs
 figaro
-feta
+feta 1
 fairyish
 forsake
 fjord
