@@ -14680,7 +14680,7 @@ cistronic
 cochon
 cists
 cliqueless
-cistudo
+cistudo 1
 colonic
 criocephalus
 cistus
