@@ -11926,7 +11926,7 @@ choric
 chorines
 collunarium
 cachina
-chorioallantoic
+chorioallantoic 1
 chorioallantois
 centrifugation
 cornbread
