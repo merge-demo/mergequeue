@@ -1750,7 +1750,7 @@ epanorthoses
 enswathe
 evan
 eyepiece
-enrapturer
+enrapturer 1
 everard
 ew
 embattle
