@@ -11846,7 +11846,7 @@ donatress
 decurrence
 dioptomiter
 delicat
-disdained
+disdained 1
 disdainer
 dongon
 distrouble
