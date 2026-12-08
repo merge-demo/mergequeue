@@ -16829,7 +16829,7 @@ autopore
 aphorist
 ailuropus
 autoportraiture
-aphorize
+aphorize 1
 abos
 aphorizes
 aphorizing
