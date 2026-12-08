@@ -6714,7 +6714,7 @@ fighters
 feast
 fellowships
 forelegs
-foray
+foray 1
 fogon
 forstand
 flaughter
