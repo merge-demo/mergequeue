@@ -7633,7 +7633,7 @@ beeper
 bori
 burgling
 bewraps
-basilisks
+basilisks 1
 belesprit
 bewrapt
 bewreck
