@@ -10315,7 +10315,7 @@ fluoridized
 fortiori
 flexible
 frondless
-feezing
+feezing 1
 federalese
 fantasized
 frondlet
