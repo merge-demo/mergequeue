@@ -27618,7 +27618,7 @@ covolume
 catchpennies
 centrutra
 coarser
-cognoscitively
+cognoscitively 1
 cypressroot
 crescentwise
 cow
