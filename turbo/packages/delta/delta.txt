@@ -15977,7 +15977,7 @@ dotterels
 ducato
 dottier
 dragonnade
-decoctible
+decoctible 1
 dissimulative
 dimberdamber
 devolutionary
