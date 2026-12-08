@@ -10689,7 +10689,7 @@ chimneyless
 chimneylike
 chimneyman
 chimneypiece
-chimopelagic
+chimopelagic 1
 chymotrypsinogen
 creedalism
 coilsmith
