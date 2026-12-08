@@ -3027,7 +3027,7 @@ bearbine
 bidirectionally
 boist 1
 brecciated
-bartenders
+bartenders 1
 bartending
 bulbiferous
 bartends
