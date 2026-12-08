@@ -4442,7 +4442,7 @@ awonder
 abductores
 ap
 adumbrating
-adumbrations
+adumbrations 1
 asthenias
 agrypnode
 angild
