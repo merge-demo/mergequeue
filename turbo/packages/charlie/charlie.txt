@@ -14827,7 +14827,7 @@ cytokinesis
 cytokinetic
 captan
 coradical
-cytokinin
+cytokinin 1
 cytol
 coziest
 conjoined
