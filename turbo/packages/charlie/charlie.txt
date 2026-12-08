@@ -12534,7 +12534,7 @@ chronic 1
 chronica
 chronicle
 clattertrap
-chronicling
+chronicling 1
 chronicon
 chronics
 craddy
