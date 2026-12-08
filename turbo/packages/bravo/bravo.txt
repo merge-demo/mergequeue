@@ -2144,7 +2144,7 @@ ballistically
 barring
 bantayan
 buckshots
-bidstand
+bidstand 1
 bantam
 bantamize
 banteng
