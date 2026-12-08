@@ -11502,7 +11502,7 @@ flareback
 furtively
 furud
 finnan
-flamboyant
+flamboyant 1
 fleshlily
 flotant
 fructuousness
