@@ -628,7 +628,7 @@ circumscript
 coralline
 caenostyly
 caesalpinia
-caenostylic
+caenostylic 1
 commentarial
 caeoma
 chera
