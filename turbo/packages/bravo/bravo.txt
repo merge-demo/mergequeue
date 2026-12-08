@@ -1489,7 +1489,7 @@ belve
 blighter
 balkish
 bodaciously
-beggar
+beggar 1
 boroglycerate
 barras
 beeches
