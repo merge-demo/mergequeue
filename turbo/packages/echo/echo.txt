@@ -5186,7 +5186,7 @@ eluviums
 exitus
 elusive
 endolysin
-eparchy
+eparchy 1
 endurable 1
 eretrian
 ethologies
