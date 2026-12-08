@@ -2052,7 +2052,7 @@ aistopoda
 acharnement
 achatina
 achatinidae
-adjuncts
+adjuncts 1
 architectonic
 absorbing
 ache
