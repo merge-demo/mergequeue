@@ -5677,7 +5677,7 @@ againstand
 albuginitis
 antilens
 amphidromia 1
-amphistomatic
+amphistomatic 1
 aggrace
 amoretti
 ardeid
