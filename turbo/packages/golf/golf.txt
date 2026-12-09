@@ -3211,7 +3211,7 @@ galoping
 giron
 girtonian
 gap
-ghosty
+ghosty 1
 gundelet
 gilgul
 goldenwing
