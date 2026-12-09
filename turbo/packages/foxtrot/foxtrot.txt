@@ -3094,7 +3094,7 @@ fairylike
 fountainheads
 fibrocement
 frenzies
-fustians
+fustians 1
 fieulamort
 formulas
 fertilisable
