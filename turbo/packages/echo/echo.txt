@@ -2331,7 +2331,7 @@ escoted
 epicenity
 epically
 effulge
-enchants
+enchants 1
 epistroma
 electrocardiogram
 enclear
