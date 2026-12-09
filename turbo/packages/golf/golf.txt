@@ -10361,7 +10361,7 @@ garretmaster
 gynic
 gallops
 gonidiospore
-gastrothecal
+gastrothecal 1
 gnashing
 gothonic
 galactosamine
