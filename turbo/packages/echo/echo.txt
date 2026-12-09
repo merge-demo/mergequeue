@@ -6696,7 +6696,7 @@ equines
 espaliers
 evaginable
 emunge
-entertake
+entertake 1
 exstimulate
 exhumed
 eonism
