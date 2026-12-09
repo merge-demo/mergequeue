@@ -1457,7 +1457,7 @@ archaisms
 amortize
 acclimatise
 acclimatising
-aegagrus
+aegagrus 1
 applewood
 aborsive
 algid

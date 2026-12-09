@@ -19697,7 +19697,7 @@ combatable
 chroma
 chrismale
 combatant
-cimbalom
+cimbalom 1
 candlelighter
 combater
 combaters
