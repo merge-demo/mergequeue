@@ -3078,7 +3078,7 @@ glossarist
 garo
 groaned
 geophilid
-galvanoscopic
+galvanoscopic 1
 gainset
 granula
 gymnasisia
