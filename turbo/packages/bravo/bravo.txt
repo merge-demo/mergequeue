@@ -12566,7 +12566,7 @@ bardane
 bonk
 bate
 boterol
-begrudging
+begrudging 1
 brackets
 bagpiping
 bonne
