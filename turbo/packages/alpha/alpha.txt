@@ -11435,7 +11435,7 @@ assigner
 approximant
 adversive
 apostrophi
-admire
+admire 1
 ampul
 admonitory
 anhydremia
