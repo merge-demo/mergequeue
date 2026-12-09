@@ -6865,7 +6865,7 @@ fiery
 flasks
 friability
 flourished
-fossilise
+fossilise 1
 frecked 1
 flioma
 folky
