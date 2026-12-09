@@ -10213,7 +10213,7 @@ flowerful
 flossier
 frighted
 fibrose
-franconian
+franconian 1
 formalisms
 finespun
 formolit
