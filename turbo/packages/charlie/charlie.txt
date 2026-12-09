@@ -3502,7 +3502,7 @@ cheloniid
 capsuliform
 coverup
 capsuling
-clamer
+clamer 1
 capsulizing
 cabman
 capsulogenous
