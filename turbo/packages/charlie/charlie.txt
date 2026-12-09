@@ -20389,7 +20389,7 @@ chaffcutter
 corycavamine
 cybister
 cuiejos
-compact
+compact 1
 coutures
 compactability
 communisteries
