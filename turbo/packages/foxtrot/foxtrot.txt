@@ -4363,7 +4363,7 @@ frankable
 fourflusher
 forewomen
 foresleeve
-finagle
+finagle 1
 feebler
 foraramina
 fylfots
