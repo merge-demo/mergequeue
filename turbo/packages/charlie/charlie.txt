@@ -14280,7 +14280,7 @@ crosspieces
 circumparallelogram
 circumpentagon
 convexed
-circumplanetary
+circumplanetary 1
 chrysazin
 circumplicate
 contrafacture
