@@ -9952,7 +9952,7 @@ flanche
 frantic
 favor
 flowerfence
-frigidly
+frigidly 1
 faradomuscular
 foundation
 forthfigured
