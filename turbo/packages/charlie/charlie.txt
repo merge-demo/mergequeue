@@ -25278,7 +25278,7 @@ conicein
 corklike
 chiromant
 calendars
-corks
+corks 1
 corkscrew
 cosmologists
 cyanotrichite
