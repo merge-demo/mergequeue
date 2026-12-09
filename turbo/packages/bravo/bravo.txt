@@ -3938,7 +3938,7 @@ beautification
 bariums
 batrachospermum
 bondoc
-barbeiro
+barbeiro 1
 beaminess
 brocatel
 barhal
