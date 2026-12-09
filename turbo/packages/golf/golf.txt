@@ -5597,7 +5597,7 @@ gefilte
 grandame
 gownlet
 gliocyte
-glottogonist
+glottogonist 1
 gervais
 glycogenetic
 gurges
