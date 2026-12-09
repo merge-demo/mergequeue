@@ -13958,7 +13958,7 @@ eudeve
 entoire
 extraparliamentary
 ectotrophic
-expressless
+expressless 1
 epimer
 eozoonal
 endokaryogamy
