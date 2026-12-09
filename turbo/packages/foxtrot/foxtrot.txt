@@ -8535,7 +8535,7 @@ formulisation
 focuses
 famulus
 fred
-frenchwise
+frenchwise 1
 fluorographic
 fleered
 formulizing
