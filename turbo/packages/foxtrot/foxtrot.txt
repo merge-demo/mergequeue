@@ -7629,7 +7629,7 @@ filling
 falces
 flatwashes
 fools
-faluns
+faluns 1
 fubby
 fatiscent
 forefield
