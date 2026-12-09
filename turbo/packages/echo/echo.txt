@@ -7139,7 +7139,7 @@ echeneidid
 envolume
 embarment
 epistemonic
-eucaryote
+eucaryote 1
 eglandulose
 extraequilibrium
 enwallow
