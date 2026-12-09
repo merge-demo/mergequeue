@@ -20901,7 +20901,7 @@ asarabacca
 archshepherd
 asarin
 asarite
-anatomizable
+anatomizable 1
 ablastemic
 amoebean
 ascare
