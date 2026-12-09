@@ -9716,7 +9716,7 @@ essay
 epistomata
 embargo
 erethism
-empyrical
+empyrical 1
 envapor
 exegetical
 essayed
