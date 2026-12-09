@@ -26945,7 +26945,7 @@ concatenations
 conflictingly
 counterman
 carles
-countermand
+countermand 1
 countermandable
 craniological
 contemner
