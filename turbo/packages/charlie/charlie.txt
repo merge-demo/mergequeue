@@ -25948,7 +25948,7 @@ collaborativeness
 cinerary
 cortina
 cortinarius
-chaffiness
+chaffiness 1
 cortisol
 cortisols
 cortlandtite
