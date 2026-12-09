@@ -1269,7 +1269,7 @@ antifoggant
 antitropic
 acarpelous
 augitic
-antisceptic
+antisceptic 1
 ais
 acatalectic
 apomicts
