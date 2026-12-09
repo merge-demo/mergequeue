@@ -15749,7 +15749,7 @@ claws
 claxon
 cleaded
 corin
-chandelled
+chandelled 1
 cleam
 confectioneries
 clean
