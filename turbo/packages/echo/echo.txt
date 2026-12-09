@@ -11187,7 +11187,7 @@ evanescing
 expilation
 exostracism
 endover
-electrotonicity
+electrotonicity 1
 experimentalist
 epibolies
 evangeliaries
