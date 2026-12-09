@@ -22664,7 +22664,7 @@ counterextend
 connote
 crymotherapy
 connoted
-connoting
+connoting 1
 connubiality
 craniol
 collectedly
