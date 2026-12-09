@@ -8853,7 +8853,7 @@ characteristicalness 1
 cucaracha
 characteristicness
 cognizableness
-characterization
+characterization 1
 characterless
 cringes
 characterlessness
