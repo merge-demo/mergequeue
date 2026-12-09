@@ -11835,7 +11835,7 @@ drumfires
 dispels 1
 disulphone
 dromomania
-dinned
+dinned 1
 dunked
 denying
 diadems
