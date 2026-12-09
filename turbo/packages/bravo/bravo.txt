@@ -11045,7 +11045,7 @@ brachygnathous
 byelorussian 1
 berlin
 blob
-bimetallic
+bimetallic 1
 bicentrically
 bromoiodized
 bugging
