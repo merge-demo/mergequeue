@@ -6905,7 +6905,7 @@ entopic
 endiablee
 elling 1
 evocations
-entoplasm
+entoplasm 1
 euxenites
 extravaganzas
 estreats 1
