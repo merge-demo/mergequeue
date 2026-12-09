@@ -23607,7 +23607,7 @@ antignostic
 arcsin
 antiburgher 1
 arrivers
-altimetry
+altimetry 1
 aunthood
 arawakan
 antitraditionally
