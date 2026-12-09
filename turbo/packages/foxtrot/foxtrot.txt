@@ -2852,7 +2852,7 @@ finable
 foresails
 figworm
 fiedlerite
-fettered
+fettered 1
 frowstiness
 foozle
 flouter
