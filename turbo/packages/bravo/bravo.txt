@@ -18033,7 +18033,7 @@ busload
 busman
 bondmanship
 busmen
-benda
+benda 1
 busses
 bussing
 bioscientific
