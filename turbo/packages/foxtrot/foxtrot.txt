@@ -1669,7 +1669,7 @@ fluible
 faddisms
 fitly
 folkfree
-flamboyantly
+flamboyantly 1
 faultfinder
 feastly
 furbelowed
