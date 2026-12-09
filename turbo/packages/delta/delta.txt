@@ -4121,7 +4121,7 @@ doggerelled
 delinter
 deliquiate
 deliquium
-demisolde
+demisolde 1
 diphtheritically
 demagnetised
 dianthuses
