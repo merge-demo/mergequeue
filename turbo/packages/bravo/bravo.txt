@@ -9743,7 +9743,7 @@ bisters
 baidak
 bruce
 bossies
-burdocks
+burdocks 1
 basifugal
 buffered
 bistipulate 1
