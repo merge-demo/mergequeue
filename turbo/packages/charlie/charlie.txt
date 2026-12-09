@@ -1246,7 +1246,7 @@ cauliferous
 calenda
 counterfaller
 chlored
-cambrel
+cambrel 1
 cameo
 calendarial
 chusite
