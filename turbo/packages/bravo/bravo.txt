@@ -17789,7 +17789,7 @@ biserrate
 burrheadedness
 bogglebo
 baroneted
-blinkered
+blinkered 1
 backing
 boosters
 bounce
