@@ -8412,7 +8412,7 @@ equals
 epizoon
 edemic
 emblossom
-exulceration
+exulceration 1
 epinasties
 exchange
 electrizer
