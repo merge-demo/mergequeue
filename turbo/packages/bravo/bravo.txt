@@ -8415,7 +8415,7 @@ bilbo
 bandsawed
 bleachyard
 blessed
-bargainwise
+bargainwise 1
 bullshot
 bilder
 barostat
