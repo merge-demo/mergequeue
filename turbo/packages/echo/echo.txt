@@ -3918,7 +3918,7 @@ equationally
 endplates 1
 enanthem
 emmett
-existentialism
+existentialism 1
 explicitly
 emmy
 epilabrum
