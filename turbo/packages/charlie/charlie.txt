@@ -18593,7 +18593,7 @@ connex
 cob
 clanless
 coimplore
-coyn
+coyn 1
 coinable
 coinage
 coinages
