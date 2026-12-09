@@ -16001,7 +16001,7 @@ double
 demos
 dotter
 detrimentality
-doubleheartedness
+doubleheartedness 1
 doddypoll
 doubleyou
 decretive
