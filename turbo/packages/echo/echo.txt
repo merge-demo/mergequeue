@@ -6400,7 +6400,7 @@ ensilver
 ensisternum
 esquiring
 eye
-enterprisingness
+enterprisingness 1
 eyedrop
 euthanasia
 epicly
