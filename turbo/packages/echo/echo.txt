@@ -11224,7 +11224,7 @@ earflower
 endostraca
 emigre
 equinities
-enthronized
+enthronized 1
 earwort
 epidictical
 encrotchet
