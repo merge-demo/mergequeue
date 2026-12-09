@@ -16478,7 +16478,7 @@ assiduities
 atropic
 ants
 antsiest
-accentus
+accentus 1
 antsigne
 alkargen
 antum
