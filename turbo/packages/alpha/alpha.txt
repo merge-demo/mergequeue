@@ -5568,7 +5568,7 @@ afternoons
 afternose
 auburns
 antifreezing
-afterpast
+afterpast 1
 afterplanting
 anhedonia
 absinthium
