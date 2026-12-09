@@ -2201,7 +2201,7 @@ creedbound 1
 campodeoid
 campong
 campongs
-convincing
+convincing 1
 counterclaiming
 cheiropodist
 camponotus
