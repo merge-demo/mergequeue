@@ -15038,7 +15038,7 @@ barramundis
 bemusedly
 brimfull
 basenji
-balefully
+balefully 1
 barelegged
 breechcloths
 biosatellite
