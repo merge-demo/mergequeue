@@ -3482,7 +3482,7 @@ capernaitish
 capsomere
 capstan
 capstans
-capstone
+capstone 1
 capsula
 cons
 capsular
