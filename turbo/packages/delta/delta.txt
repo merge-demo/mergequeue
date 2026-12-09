@@ -9516,7 +9516,7 @@ digitalin
 deputationize
 dispergator
 diathermanous
-duumviral
+duumviral 1
 digitated
 demissly
 doneness
