@@ -677,7 +677,7 @@ aborigines
 abort
 alderfly
 aborted
-antiscorbutic
+antiscorbutic 1
 abortient
 anacardic
 assuring
