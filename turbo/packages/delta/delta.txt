@@ -13825,7 +13825,7 @@ decapod
 digram 1
 dindle
 dampishly
-distain
+distain 1
 distaining
 devolatilized
 denumeration
