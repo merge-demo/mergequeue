@@ -1319,7 +1319,7 @@ bury
 bedbug
 boleite
 bacterioprecipitin
-balearian
+balearian 1
 beltings
 binational
 balanta
