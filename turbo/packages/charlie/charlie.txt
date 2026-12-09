@@ -21748,7 +21748,7 @@ corcir
 cigars
 condo
 condoled
-condolence
+condolence 1
 calyptro
 condolent
 cruiserweight
