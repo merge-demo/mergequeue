@@ -12187,7 +12187,7 @@ ephemera
 execute
 exceptor
 extravagancies
-enquicken
+enquicken 1
 eyewaters
 eras
 epitrichium
