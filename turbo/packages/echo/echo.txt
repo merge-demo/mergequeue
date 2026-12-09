@@ -12107,7 +12107,7 @@ electability 1
 excruciating
 enascent
 eradicator
-entwisting
+entwisting 1
 excud
 ennoblment
 erotizing
