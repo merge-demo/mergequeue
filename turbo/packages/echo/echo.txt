@@ -12508,7 +12508,7 @@ epistemological
 edulcorator
 embezzle
 exit
-encrypted
+encrypted 1
 exite
 eranist
 extinction
