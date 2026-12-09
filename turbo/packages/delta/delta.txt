@@ -1644,7 +1644,7 @@ deallocate
 decurved
 deobstruct
 devotional
-daunter
+daunter 1
 discontinuance
 dicephalus
 darkhaired
