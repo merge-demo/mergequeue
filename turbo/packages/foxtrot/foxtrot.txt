@@ -10360,7 +10360,7 @@ folkmote
 fragrances
 foreboard
 flashcube
-fletcherite
+fletcherite 1
 formatting
 frontierless
 farmyards
