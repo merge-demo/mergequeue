@@ -18339,7 +18339,7 @@ debussing
 detonate
 duodecastyle
 duodecennial 1
-duodecillions
+duodecillions 1
 doxy
 dreng
 dryas
