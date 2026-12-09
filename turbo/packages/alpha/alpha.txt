@@ -2849,7 +2849,7 @@ acronych
 armamentaria 1
 acousticophobia
 acronychal
-acronichally
+acronichally 1
 adelocodonic
 antisepalous
 apicoectomy
