@@ -6081,7 +6081,7 @@ agists
 agit
 afore
 allowancing
-agitability
+agitability 1
 apometabolism
 archilowe
 accouters
