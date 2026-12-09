@@ -16799,7 +16799,7 @@ drawcut
 drawee
 disboscation
 dancetty
-durn
+durn 1
 dissimilarly
 disobeyers
 disconnectedly
