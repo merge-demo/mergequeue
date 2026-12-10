@@ -11605,7 +11605,7 @@ damsite
 denser
 discursative
 discommune
-disburgeon
+disburgeon 1
 dragooner
 divell
 dismemberer
