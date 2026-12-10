@@ -31292,7 +31292,7 @@ curbs
 curbside
 curbstone
 curbstoner
-curcas
+curcas 1
 citric
 curch
 curculio
