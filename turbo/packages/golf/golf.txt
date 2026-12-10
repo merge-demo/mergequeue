@@ -9433,7 +9433,7 @@ goldtit
 guanabano
 glorify
 gobia
-galliot
+galliot 1
 gramashes
 gouramis
 gemmate
