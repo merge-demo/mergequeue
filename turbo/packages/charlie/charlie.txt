@@ -30077,7 +30077,7 @@ crowbar
 curlings
 columbo
 chilomata
-carnivores
+carnivores 1
 conidium
 crowdedly
 circumambiencies
