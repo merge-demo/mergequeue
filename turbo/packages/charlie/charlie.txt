@@ -31320,7 +31320,7 @@ cured
 clarinos
 cureless
 corypha
-curelessness
+curelessness 1
 coadjument
 curers
 clubber
