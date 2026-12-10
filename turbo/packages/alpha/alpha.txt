@@ -1596,7 +1596,7 @@ assisting
 allowableness
 adobos
 accouter
-asperous
+asperous 1
 apotype
 astrologistic
 agrostologist
