@@ -4318,7 +4318,7 @@ enamelist
 enamelless
 eluder
 edibles
-enami
+enami 1
 elephancy
 eleut
 enamorato
