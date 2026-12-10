@@ -3762,7 +3762,7 @@ adherency
 addiment
 aquashow
 adherents
-archetypally
+archetypally 1
 adherers
 antiphonon
 abbozzo
