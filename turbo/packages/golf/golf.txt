@@ -1763,7 +1763,7 @@ gasterosteid 1
 gynandrism
 glossolaly
 gutterblood
-guttee
+guttee 1
 gelatinotype
 grippelike
 ghyll
