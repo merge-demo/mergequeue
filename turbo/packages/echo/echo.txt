@@ -6997,7 +6997,7 @@ embladder
 electrotitration
 enamourment
 epiplectic 1
-explorable
+explorable 1
 effigiating
 estated
 emetines
