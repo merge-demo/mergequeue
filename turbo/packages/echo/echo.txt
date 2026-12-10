@@ -5633,7 +5633,7 @@ enforest
 epacme
 elicitable
 enform 1
-ergometric
+ergometric 1
 enfort
 embarrasses
 epicritic
