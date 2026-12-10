@@ -27015,7 +27015,7 @@ counterpaned
 counterparry
 counterpart
 counterpassant
-counterpendent
+counterpendent 1
 culpa
 chartae
 counterpicture
