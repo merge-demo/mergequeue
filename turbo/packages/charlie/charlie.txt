@@ -8418,7 +8418,7 @@ cuttable
 chamoisite
 cannonball
 chamoline 1
-chamorro
+chamorro 1
 copalcocote
 cunei
 chromotherapist
