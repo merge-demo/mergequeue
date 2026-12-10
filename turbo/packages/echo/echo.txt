@@ -12043,7 +12043,7 @@ excoriations
 exumbrella
 epiclike
 enforcible
-elflike
+elflike 1
 eyestones
 exotoxins
 expurgatorial
