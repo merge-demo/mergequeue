@@ -9281,7 +9281,7 @@ frowsiness
 frances
 figurants
 forcelet
-foulings
+foulings 1
 fairkeeper
 fertil
 flagons
