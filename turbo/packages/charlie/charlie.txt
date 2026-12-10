@@ -10333,7 +10333,7 @@ canariote
 chickwit 1
 chicle
 chicly
-chicness
+chicness 1
 chantries
 chico
 caryocaraceous
