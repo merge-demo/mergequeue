@@ -7473,7 +7473,7 @@ detumescence
 deposal
 detune
 disruptionist
-detuning
+detuning 1
 diastrophic
 dragooned
 dexiotropic
