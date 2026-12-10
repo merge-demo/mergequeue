@@ -11332,7 +11332,7 @@ chloromycetin
 curbed
 chiasmatype
 chloronitrate
-colonizer
+colonizer 1
 chloropalladates
 chloropalladic
 chlorophenol 1
