@@ -1796,7 +1796,7 @@ aluminum
 achlamydeae
 antiopium
 acentrous
-actability
+actability 1
 articulare
 alizarine
 anastalsis
