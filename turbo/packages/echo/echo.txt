@@ -4791,7 +4791,7 @@ escape
 estrogenicity
 embrangle
 extols
-exflagellation
+exflagellation 1
 eequinoctium
 emulously
 enlivens
