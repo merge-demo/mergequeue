@@ -2161,7 +2161,7 @@ ethoxycaffeine
 entrances
 epizoan
 extrabold
-eructate
+eructate 1
 endocyclic
 elbowy
 elbowpiece
