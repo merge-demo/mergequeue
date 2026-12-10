@@ -7100,7 +7100,7 @@ damselfish
 destour
 demonial
 destressed
-decalescent
+decalescent 1
 degras
 dorsocaudal
 desynchronizing
