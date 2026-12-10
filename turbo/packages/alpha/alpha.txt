@@ -5647,7 +5647,7 @@ accrue
 axbreaker
 agacerie
 alloiometry
-approvedly
+approvedly 1
 acoelomatous
 axillary
 agade
