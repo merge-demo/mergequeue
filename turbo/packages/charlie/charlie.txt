@@ -15081,7 +15081,7 @@ clackama
 chinsed
 clacker
 clackety
-coexertion
+coexertion 1
 clacking
 contumacity
 clad
