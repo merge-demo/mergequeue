@@ -24496,7 +24496,7 @@ arithmogram
 als
 antrin
 autourine
-autovalet
+autovalet 1
 autovivisection
 apricots
 aniselike
