@@ -5478,7 +5478,7 @@ deoxidisation
 dissolubility 1
 deadest
 devoiced
-dorsiventrality
+dorsiventrality 1
 doryphoros
 dews
 deoxygenated
