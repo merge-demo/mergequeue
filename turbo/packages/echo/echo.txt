@@ -8758,7 +8758,7 @@ evitate
 entombing
 extrovertedness
 embryotrophic
-equivelocity
+equivelocity 1
 exuberated
 exteriorized
 expatiator
