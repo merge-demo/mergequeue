@@ -1942,7 +1942,7 @@ camenes
 coveters
 confeder
 crotalid
-checkered
+checkered 1
 capitols
 cumulose
 cyprinodont
