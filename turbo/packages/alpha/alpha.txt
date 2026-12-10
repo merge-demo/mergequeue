@@ -11076,7 +11076,7 @@ archegone
 acroblast
 assais
 amorphus
-amort
+amort 1
 amortizable
 algic
 assibilation
