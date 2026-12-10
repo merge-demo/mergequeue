@@ -3291,7 +3291,7 @@ equalise
 emanate
 estruses
 ectopic
-ethnos
+ethnos 1
 exegetically
 eridanid
 enraged
