@@ -9102,7 +9102,7 @@ charsingha
 container
 charta
 curialities
-chartable
+chartable 1
 charter
 charterers
 coraciiform
