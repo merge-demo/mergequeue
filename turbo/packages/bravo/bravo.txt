@@ -8106,7 +8106,7 @@ bidirectional 1
 biophagy
 bendsome
 bhumij
-beliefs
+beliefs 1
 bania
 boltonias
 boathouses
