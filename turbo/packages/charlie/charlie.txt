@@ -24511,7 +24511,7 @@ cupfuls
 clr
 courtliness
 clavis
-copaivic
+copaivic 1
 copaliferous
 copalite
 coparcenar
