@@ -8212,7 +8212,7 @@ dablet
 divers
 damasked
 dissectors
-dulcor
+dulcor 1
 despumation
 diorism
 diadochic
