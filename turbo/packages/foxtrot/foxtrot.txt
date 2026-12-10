@@ -2850,7 +2850,7 @@ feltyfare
 fisty
 finable
 foresails
-figworm
+figworm 1
 fiedlerite
 fettered
 frowstiness
