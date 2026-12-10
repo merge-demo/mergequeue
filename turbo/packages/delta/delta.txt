@@ -1130,7 +1130,7 @@ definitional
 diporpa
 dashmaker 1
 deprocedured
-disoriented
+disoriented 1
 depotentiate
 defilers
 decadarchy
