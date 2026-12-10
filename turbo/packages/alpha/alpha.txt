@@ -13057,7 +13057,7 @@ aluniferous 1
 aeroballistics
 arrowy
 artefacts
-agglomeratic
+agglomeratic 1
 anhedral
 anhelation
 anhelose
