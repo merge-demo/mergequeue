@@ -12937,7 +12937,7 @@ epitonion
 empurple
 enchafe
 enhardy
-evaluator
+evaluator 1
 examines
 enfeeble
 evacuative
