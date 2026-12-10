@@ -6474,7 +6474,7 @@ elementariness
 embowered
 exclusiveness
 evidently
-ephelis
+ephelis 1
 envisaging
 epistropheal
 erythrochroism
