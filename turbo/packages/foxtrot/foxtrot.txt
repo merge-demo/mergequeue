@@ -11222,7 +11222,7 @@ faradise
 fistulae
 fennecs
 foreday
-farsang
+farsang 1
 furzed
 funiculars
 funiform
