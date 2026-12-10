@@ -1314,7 +1314,7 @@ evangelicals
 eclectics
 effectors
 effectress
-encapsulate
+encapsulate 1
 elengeness
 exterior
 effects 1
