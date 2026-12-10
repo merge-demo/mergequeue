@@ -4109,7 +4109,7 @@ fakers
 flatnesses
 foreprovided
 fabulosity
-fylgjur
+fylgjur 1
 foolship
 finnicize
 foresightedness
