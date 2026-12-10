@@ -9197,7 +9197,7 @@ freeborn
 fragmentariness
 forgab
 fragmentist 1
-foundries
+foundries 1
 faucals
 fidalgo
 fuming
