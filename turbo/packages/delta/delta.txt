@@ -7475,7 +7475,7 @@ detune
 disruptionist
 detuning 1
 diastrophic
-dragooned
+dragooned 1
 dexiotropic
 doggishness
 diosma
