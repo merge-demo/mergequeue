@@ -5616,7 +5616,7 @@ gosport
 groundwall
 goldseed
 grisping
-gnomonologically 1
+gnomonologically 2
 guayroto
 graptolithida
 glochid
