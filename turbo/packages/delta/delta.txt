@@ -5974,7 +5974,7 @@ decimation
 deckswabber
 decuples
 dragons
-delictus
+delictus 1
 deed
 dayfly
 durezza
