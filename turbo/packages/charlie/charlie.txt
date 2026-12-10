@@ -11966,7 +11966,7 @@ choristate
 chorister
 coenacting
 congeals
-choristership
+choristership 1
 choristoblastoma
 choristoneura
 childminder
