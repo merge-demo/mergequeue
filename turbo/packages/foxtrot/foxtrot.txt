@@ -1445,7 +1445,7 @@ fanwork
 fall 1
 fiddled
 funis
-fattishness
+fattishness 1
 fother
 frimitts
 freewheel
