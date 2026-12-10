@@ -10982,7 +10982,7 @@ disalliege
 deoxidization
 downbend
 doorframe
-disallow
+disallow 1
 displaying
 dorneck
 desperately
