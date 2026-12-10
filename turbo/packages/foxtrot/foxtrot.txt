@@ -7618,7 +7618,7 @@ flotten
 fungify
 feminised
 fester
-fabular
+fabular 1
 funfest
 foolhardy
 flashlights
