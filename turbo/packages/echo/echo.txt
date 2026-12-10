@@ -1217,7 +1217,7 @@ endogenies
 epimorphosis
 erosionist
 educible
-epimeric
+epimeric 1
 encyclopedically
 eductors
 enterodelous
