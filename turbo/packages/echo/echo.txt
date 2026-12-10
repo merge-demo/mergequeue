@@ -11182,7 +11182,7 @@ econometrist 1
 evanesces
 extrajudicial
 elver 1
-evanescible
+evanescible 1
 evanescing
 expilation
 exostracism
