@@ -982,7 +982,7 @@ calamines
 confiscating
 cuirie
 calamining
-calamint
+calamint 1
 cableway
 carbazin
 cheesed
