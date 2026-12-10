@@ -5293,7 +5293,7 @@ bickered
 begirt 1
 beglerbeglic
 bakalai
-burka
+burka 1
 brahmaic
 biannulate
 becurry
