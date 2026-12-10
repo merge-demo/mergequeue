@@ -2157,7 +2157,7 @@ boxfishes
 bantering
 banteringly 1
 banty
-betangle
+betangle 1
 bribery
 bantu
 bantus
