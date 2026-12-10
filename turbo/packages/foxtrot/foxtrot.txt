@@ -4027,7 +4027,7 @@ forehorse
 fluoaluminic
 felicific
 forwean
-forefaces
+forefaces 1
 fallible
 foredawn
 fissural
