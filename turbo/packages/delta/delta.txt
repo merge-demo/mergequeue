@@ -15176,7 +15176,7 @@ doleance
 delectably
 dolefully
 detainment
-drawlier
+drawlier 1
 desertedness
 deathfulness
 dolefuls
