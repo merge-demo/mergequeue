@@ -15195,7 +15195,7 @@ catamneses
 centipede
 conforms
 cade
-clairseach
+clairseach 1
 caplan
 cloisteral
 cardiemphraxia
