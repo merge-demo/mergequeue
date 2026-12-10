@@ -9297,7 +9297,7 @@ aloid
 ashfall
 arzava
 anamorphous
-astragaloscaphoid
+astragaloscaphoid 1
 acapulco
 ateba
 analyser
