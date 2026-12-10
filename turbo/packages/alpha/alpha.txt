@@ -6392,7 +6392,7 @@ antiochene
 animate 1
 allotypical
 agrypnia
-agrypnotic
+agrypnotic 1
 agroan
 agrobacterium
 aparithmesis
