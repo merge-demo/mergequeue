@@ -5191,7 +5191,7 @@ endurable 1
 eretrian
 ethologies
 equipluve
-equilibrate
+equilibrate 1
 endomitosis
 endomorphy
 exta
