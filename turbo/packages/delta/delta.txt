@@ -15659,7 +15659,7 @@ distemperance
 dopey
 decrements
 doper
-disbarring
+disbarring 1
 dopier
 directed
 dogstone
