@@ -13548,7 +13548,7 @@ cymbalists
 cymballed
 cymbalom
 cimbaloms
-cymbalon
+cymbalon 1
 cymbel
 cymbid
 clochard
