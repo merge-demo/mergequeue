@@ -15925,7 +15925,7 @@ drybeard
 dehydrofroze
 dictate
 digammic
-discoid
+discoid 1
 dotchin
 dote
 dynamitic
