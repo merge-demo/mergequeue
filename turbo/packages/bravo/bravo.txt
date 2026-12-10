@@ -4055,7 +4055,7 @@ baragnosis
 blitzkrieged
 beams
 bean
-boldness
+boldness 1
 begottenness
 bedeafen
 beaner
