@@ -3093,7 +3093,7 @@ elliptoid
 encrease
 extraparietal
 extern
-embarrassment
+embarrassment 1
 educing
 epistolographist 1
 edgewise
