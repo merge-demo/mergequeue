@@ -5037,7 +5037,7 @@ airfield
 antiparagraphe
 assessory
 angiohyalinosis
-aerophobic
+aerophobic 1
 antithermic
 arrode
 aerophotos
