@@ -3461,7 +3461,7 @@ forswearer
 flaccidly 1
 figgiest
 fraternisation
-fecundity
+fecundity 1
 fleeches
 fingerable 2
 foreseason
