@@ -5545,7 +5545,7 @@ glycidol
 gorsier
 gowning
 gad 1
-gamecocks
+gamecocks 1
 guardlike
 globigerinae
 grainering
