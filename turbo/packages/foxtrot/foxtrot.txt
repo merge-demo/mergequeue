@@ -9448,7 +9448,7 @@ fistful
 fulcrate 1
 furculum
 fastwalk
-febricitant
+febricitant 1
 fidele
 fraternities
 fumarates

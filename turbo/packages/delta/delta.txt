@@ -1619,7 +1619,7 @@ doweled
 diadrome
 dicecup
 disenrol
-decl
+decl 1
 dealcoholize
 dinoceratan
 datisca
