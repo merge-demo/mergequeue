@@ -3102,7 +3102,7 @@ boneblack
 barksome
 basale
 berascaling
-bisyllabism
+bisyllabism 1
 bathetic
 basalts
 basaltware
