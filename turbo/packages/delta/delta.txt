@@ -14290,7 +14290,7 @@ ditolyl
 ditremid 1
 disharmonies
 diffusiveness
-despectant
+despectant 1
 downsitting
 ditrichotomous
 delating
