@@ -13299,7 +13299,7 @@ exorcisms
 explosively
 enolization
 explosiveness 1
-equipt
+equipt 1
 electromyograph
 elusively
 encomendero
