@@ -20720,7 +20720,7 @@ complexedness
 complexer
 cuinfo 1
 complexes
-cercis
+cercis 1
 convolvuli
 consonantise
 complexest
