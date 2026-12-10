@@ -8052,7 +8052,7 @@ allower
 acroliths
 alcargen
 almanner
-apodeixis
+apodeixis 1
 advocator
 asteraceae
 aeger
