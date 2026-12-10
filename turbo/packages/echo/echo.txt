@@ -5334,7 +5334,7 @@ epitaphless
 evzones
 endocline
 epicrystalline
-encoring
+encoring 1
 endosteomata
 enwingly
 excarnate
