@@ -15869,7 +15869,7 @@ deadpanning
 dosed
 deiseal
 daucus
-discounts
+discounts 1
 doser
 datura
 dosing
