@@ -5799,7 +5799,7 @@ agate 1
 agates
 autoturning
 antenave
-appal
+appal 1
 aquatinter
 adducent
 amberjack
