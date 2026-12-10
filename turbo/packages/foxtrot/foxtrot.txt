@@ -8809,7 +8809,7 @@ frigorimeter
 fluidible
 flighthead
 flushgate 1
-forespoke
+forespoke 1
 fricandoes 1
 fleeringly
 fossillike
