@@ -1897,7 +1897,7 @@ geal
 garnetwork 1
 garnet
 gynecocratic
-garibaldi
+garibaldi 1
 gnomesque
 gear
 gravewards
