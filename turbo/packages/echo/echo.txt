@@ -4625,7 +4625,7 @@ ermelin
 engaged
 etherealised
 enhydrite
-extratensive
+extratensive 1
 exteriorisation
 endarchies
 elasticizes
