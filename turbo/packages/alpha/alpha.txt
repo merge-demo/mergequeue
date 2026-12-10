@@ -1268,7 +1268,7 @@ ails
 antifoggant
 antitropic
 acarpelous
-augitic
+augitic 1
 antisceptic
 ais
 acatalectic
