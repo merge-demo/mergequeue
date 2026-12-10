@@ -14026,7 +14026,7 @@ extraspectral
 exordize
 enigmatography
 endothecia 1
-epitrophic
+epitrophic 1
 exr
 enthrallingly
 enteroclisis
