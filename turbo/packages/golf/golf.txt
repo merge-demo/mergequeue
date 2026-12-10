@@ -4907,7 +4907,7 @@ gorse
 gossard
 glauberite
 glair
-glaire
+glaire 1
 glosses
 gigger
 growliness
