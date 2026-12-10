@@ -1119,7 +1119,7 @@ gashes
 gurnards
 globalization
 gerip
-glossing
+glossing 1
 ganoidian
 gaillardia
 galanas
