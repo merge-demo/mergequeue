@@ -11083,7 +11083,7 @@ eusthenopteron
 electros 1
 escopet
 espies
-esquiredom
+esquiredom 1
 encage
 entune
 ewery
