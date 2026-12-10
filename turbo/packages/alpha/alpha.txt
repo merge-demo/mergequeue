@@ -15130,7 +15130,7 @@ anoplanthus
 antidromically
 apparance
 antidrug
-astronomical
+astronomical 1
 anemotropic
 applied
 archcheater
