@@ -12793,7 +12793,7 @@ diffusedness
 dismay
 doudle
 disconfirm
-dismayable
+dismayable 1
 dismayfully
 declension
 datagrams
