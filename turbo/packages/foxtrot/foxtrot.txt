@@ -9634,7 +9634,7 @@ farthest
 foresign 1
 freespace
 fecklessly
-feliform
+feliform 1
 fiscalized
 fulcrumage
 flabrum
