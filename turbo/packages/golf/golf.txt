@@ -9085,7 +9085,7 @@ gryllid
 greffotome
 glassworking
 glasser
-genitive
+genitive 1
 gigahertz
 ghast
 grimme
