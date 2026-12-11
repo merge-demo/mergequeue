@@ -2961,7 +2961,7 @@ elides
 electrotropism
 epistoler
 ekronite
-ethenic
+ethenic 1
 entomology
 elidible
 etagere
