@@ -10896,7 +10896,7 @@ eanlings
 epirotulian
 easternize 1
 endosmosis
-enterokinase
+enterokinase 1
 enfin
 encephalocoele
 epibaterium
