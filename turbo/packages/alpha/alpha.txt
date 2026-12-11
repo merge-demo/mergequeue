@@ -5564,7 +5564,7 @@ aftermilk
 arteriovenous
 ascry
 aftermost
-afternoons
+afternoons 1
 afternose
 auburns
 antifreezing
