@@ -6698,7 +6698,7 @@ frequent
 forecontrive
 firesides
 fenner
-flingers
+flingers 1
 flaggily
 faintheartedly
 frontrunner
