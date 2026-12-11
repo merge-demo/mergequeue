@@ -18403,7 +18403,7 @@ aramids
 appendical 1
 aramina
 aproned
-afflictedness
+afflictedness 1
 aficionado
 andromorphous
 araneoidea
