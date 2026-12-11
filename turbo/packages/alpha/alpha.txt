@@ -14572,7 +14572,7 @@ avesta
 aestival
 antireality
 anthropopathically
-anteclassical
+anteclassical 1
 agraffee
 anthropopathism
 anthropophagy
