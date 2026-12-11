@@ -19113,7 +19113,7 @@ abderian 1
 antivenine
 alit
 aristocraticness
-arcticward
+arcticward 1
 allocute
 absorbant
 alkylamino
