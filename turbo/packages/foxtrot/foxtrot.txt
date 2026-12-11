@@ -5652,7 +5652,7 @@ fillers
 furriners 1
 fud
 fibrochondritis
-fulguration
+fulguration 1
 fusillading
 fluidising 1
 fireable
