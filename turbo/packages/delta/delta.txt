@@ -10577,7 +10577,7 @@ diag
 doorman
 diploma
 decasyllabon
-dolorogenic
+dolorogenic 1
 domitable
 dolven
 diplomaing
