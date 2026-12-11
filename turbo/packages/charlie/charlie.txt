@@ -7299,7 +7299,7 @@ cedared
 cephalacanthus
 cosh
 compartner
-cantalite
+cantalite 1
 cephalagra
 computus
 coudee
