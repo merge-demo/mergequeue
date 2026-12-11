@@ -10574,7 +10574,7 @@ apolarity
 aphids
 ascaris
 anotia
-abnegating
+abnegating 1
 absinthiating
 amyelencephalous
 apomictically
