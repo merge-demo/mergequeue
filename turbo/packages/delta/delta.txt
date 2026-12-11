@@ -3498,7 +3498,7 @@ draftswoman
 deform
 diasters
 doughmaker
-deformability
+deformability 1
 disknow
 distomum
 demographical
