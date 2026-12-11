@@ -864,7 +864,7 @@ encorbelment
 emraud
 englobement 1
 eddic
-entourages
+entourages 1
 epistolizer
 eigenfunction
 encomiastical 1
