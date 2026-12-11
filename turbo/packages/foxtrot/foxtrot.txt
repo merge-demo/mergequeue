@@ -8395,7 +8395,7 @@ filcher
 futhark
 fidded 1
 finagles
-fluoroscopes
+fluoroscopes 1
 felidae
 fullerboard 1
 folksy
