@@ -1951,7 +1951,7 @@ garnishments
 gnomonical
 gimbal
 geology 1
-geranic
+geranic 1
 gweduck
 goring
 grubroot
