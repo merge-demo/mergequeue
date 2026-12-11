@@ -13477,7 +13477,7 @@ anormal
 artlessly
 arraignments
 annealer
-anneals
+anneals 1
 annect
 adenohypophysis
 annelidan
