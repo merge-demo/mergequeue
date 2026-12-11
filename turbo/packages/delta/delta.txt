@@ -5892,7 +5892,7 @@ damsel
 diploptera
 dyscrasy
 depressed
-disaccustomed
+disaccustomed 1
 dispender
 danicism
 depressibilities
