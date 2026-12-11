@@ -16431,7 +16431,7 @@ decidement
 derivately
 defogger
 dwaible
-delirate
+delirate 1
 diachyma
 drabbler 1
 datum
