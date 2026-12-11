@@ -9582,7 +9582,7 @@ bandlimits
 bisectors
 bisectrices
 busybodyness
-bullheadedness
+bullheadedness 1
 bisects
 bottleflower
 bosky
