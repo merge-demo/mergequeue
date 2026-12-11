@@ -16390,7 +16390,7 @@ deltal
 doeuvre
 donet
 downwind
-dowp
+dowp 1
 dowse
 defibrillative
 dihydric
