@@ -2271,7 +2271,7 @@ epilating
 extortions
 encephalogram
 elongated
-equally
+equally 1
 extemporization
 eudiometry
 enchantments
