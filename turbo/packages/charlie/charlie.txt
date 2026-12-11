@@ -28961,7 +28961,7 @@ crickey
 cricket
 converso
 cricketers
-cicindelid
+cicindelid 1
 cigaret
 cricketlike
 coercibility
