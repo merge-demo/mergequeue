@@ -2280,7 +2280,7 @@ decayer 1
 depurator
 decennial
 dislikeful
-dingdongs
+dingdongs 1
 decennium
 diagraphical
 domification
