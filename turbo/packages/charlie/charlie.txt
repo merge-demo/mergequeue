@@ -4051,7 +4051,7 @@ covido
 cicada
 catechism
 cardamom
-cicatrise
+cicatrise 1
 cardamon
 centenary
 cardamum
