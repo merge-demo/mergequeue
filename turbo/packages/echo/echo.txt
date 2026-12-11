@@ -1645,7 +1645,7 @@ ectomorphism
 emendandum
 exsecting
 ernst
-enshielding
+enshielding 1
 exanthine
 exhilaration
 eiders
