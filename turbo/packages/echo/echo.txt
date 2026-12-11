@@ -3501,7 +3501,7 @@ extrascientific
 eldress
 earmuffs
 expellee
-endemically
+endemically 1
 erraticism 1
 emblemist
 exon
