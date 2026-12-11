@@ -18221,7 +18221,7 @@ delights
 dentatocostate
 diamagnetometer
 detonatability
-deadlocks
+deadlocks 1
 dermatorrhoea
 decurrent
 dunderfunk
