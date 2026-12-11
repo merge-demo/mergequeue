@@ -4284,7 +4284,7 @@ epicarides
 ejectment
 exaltedness
 electrochemical
-esodic
+esodic 1
 electromobile
 entangle
 exosmoses
