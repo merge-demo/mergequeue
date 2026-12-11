@@ -10109,7 +10109,7 @@ glottid
 gazetteer
 gonystylus
 goldenfleece
-gnomic 1
+gnomic 2
 galactoid
 gnotobiologies
 gaskets
