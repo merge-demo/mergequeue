@@ -5141,7 +5141,7 @@ beggarer
 boorishness 1
 buccinatory
 bagpod
-beforeness
+beforeness 1
 baffled
 boxholder
 bashment
