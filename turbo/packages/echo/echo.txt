@@ -99,7 +99,7 @@ enumerate
 earpick
 earpiece
 ectrogeny
-enchisel
+enchisel 1
 equiperiodic
 enmarble
 earreach
