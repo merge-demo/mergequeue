@@ -10073,7 +10073,7 @@ dynamometrical
 dodipole
 dirls
 dilatable
-dynamomorphic
+dynamomorphic 1
 dislustring
 disciplinary
 dynamophone
