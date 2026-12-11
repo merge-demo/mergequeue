@@ -832,7 +832,7 @@ excrescent
 extremest
 electroengrave
 extradecretal
-encrust
+encrust 1
 ectypography
 epitheton
 entrecote
