@@ -24624,7 +24624,7 @@ cypripedium
 copingstone
 chaplainry
 copiosity
-copious
+copious 1
 copiousness
 conidae
 copyreader
