@@ -10952,7 +10952,7 @@ elevators
 equivocalness
 echiurid
 embrittlement
-echinus
+echinus 1
 euproctis
 endophasia
 excluder
