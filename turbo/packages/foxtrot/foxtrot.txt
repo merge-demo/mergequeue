@@ -9279,7 +9279,7 @@ foldboats
 fistulization 1
 frowsiness
 frances
-figurants
+figurants 1
 forcelet
 foulings
 fairkeeper
