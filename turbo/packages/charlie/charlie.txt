@@ -29225,7 +29225,7 @@ conflictual
 cryptamnesia
 chattingly
 chutneys
-cryptamnesic
+cryptamnesic 1
 cryptanalytically
 cryptanalytics
 cires
