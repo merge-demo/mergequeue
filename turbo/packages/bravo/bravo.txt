@@ -2614,7 +2614,7 @@ bowable
 bears
 brittlely
 barytophyllite
-blawed
+blawed 1
 brushproof
 bridgelike
 bluestocking
