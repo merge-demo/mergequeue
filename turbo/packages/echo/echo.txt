@@ -9274,7 +9274,7 @@ elite
 explosible
 eulogist
 endosmos
-electropism
+electropism 1
 esdras
 errhines
 encyclopedize
