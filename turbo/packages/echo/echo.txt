@@ -1869,7 +1869,7 @@ epistylar
 embolization
 encoffinment
 exarchy
-extramorainic
+extramorainic 1
 equivocatingly
 endaseh
 everting
