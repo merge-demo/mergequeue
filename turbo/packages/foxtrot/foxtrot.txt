@@ -5919,7 +5919,7 @@ fermis
 foeticidal 1
 flybane
 formose
-foveola
+foveola 1
 firker
 freyr
 factitude
