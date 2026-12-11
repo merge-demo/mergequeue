@@ -8356,7 +8356,7 @@ chamaelirium
 chamaepericlymenum
 chamaerops
 choriomata
-compacts
+compacts 1
 chamaesiphonales
 chamar
 chambered
