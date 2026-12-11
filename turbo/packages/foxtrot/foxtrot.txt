@@ -6233,7 +6233,7 @@ flexography
 foreuse
 flugel
 foreleg
-footwears
+footwears 1
 flatlet
 fiji
 factotums
