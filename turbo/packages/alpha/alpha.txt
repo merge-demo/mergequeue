@@ -21122,7 +21122,7 @@ antefurcae
 ascones
 asconoid
 air
-ascophore
+ascophore 1
 alfas
 aclydes
 arkoses
