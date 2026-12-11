@@ -939,7 +939,7 @@ detachers
 directives
 diacoca
 dewed 1
-dures
+dures 1
 darb
 dorsoabdominal
 deserters
