@@ -12565,7 +12565,7 @@ disintegrity
 diagenetic
 disinterest
 disinterestedly
-disinterestedness
+disinterestedness 1
 disinterment
 depilous
 disheaven
