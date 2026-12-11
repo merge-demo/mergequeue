@@ -1107,7 +1107,7 @@ abutilon
 apomorphine
 artilleryship
 abutment
-articulant
+articulant 1
 accusal
 assertible
 acylogen
