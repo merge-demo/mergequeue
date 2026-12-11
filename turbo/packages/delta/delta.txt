@@ -3220,7 +3220,7 @@ dens
 dolichocnemic
 drunkards
 dissheathe
-demoniac
+demoniac 1
 defenceable
 dekle 1
 doftberry
