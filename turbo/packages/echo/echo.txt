@@ -11540,7 +11540,7 @@ electuaries
 extypal
 extraburghal
 elenchus
-encodement
+encodement 1
 epiblastema
 embrittled
 errantness
