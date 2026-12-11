@@ -6691,7 +6691,7 @@ aimak
 abolitionize
 allotypic
 azotin
-autocamp
+autocamp 1
 artocarpad
 armisonous
 autogiros
