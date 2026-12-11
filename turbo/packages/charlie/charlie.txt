@@ -3029,7 +3029,7 @@ cantoral
 cantoria
 cardsharps
 calabooses 1
-crystallographic
+crystallographic 1
 cantoris
 cantors
 cerebrational
