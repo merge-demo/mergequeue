@@ -6402,7 +6402,7 @@ gohila
 gasproof
 guff
 glassworks
-gonotyl
+gonotyl 1
 granulitis
 gracer
 geoponic
