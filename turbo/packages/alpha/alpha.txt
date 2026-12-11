@@ -5238,7 +5238,7 @@ affectivity
 affector
 antagonisation
 accoast
-affeerer
+affeerer 1
 aum
 ankerite
 antichristianly
