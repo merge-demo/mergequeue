@@ -15549,7 +15549,7 @@ diaphragms
 deflocculent
 deathsmen
 donum
-donzel
+donzel 1
 discovering
 doubt 1
 diathermize
