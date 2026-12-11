@@ -2086,7 +2086,7 @@ dendrography 1
 drip
 demonologies
 digressingly
-decaliters
+decaliters 1
 dichopodial
 decalitre
 dunlop
