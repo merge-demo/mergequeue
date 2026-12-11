@@ -8362,7 +8362,7 @@ graminaceae 1
 galvanoglyphy
 glucofrangulin
 gedecktwork
-giftling
+giftling 1
 gheraoes
 geast
 globulysis
