@@ -8452,7 +8452,7 @@ gentisic
 goldbricks
 guardhouse
 glaciarium
-goonch
+goonch 1
 gratuitant 1
 glossograph
 grenatite
