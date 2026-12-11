@@ -1840,7 +1840,7 @@ fiddler
 fastener
 fissiparous
 forgets
-furphy
+furphy 1
 featured
 fluidify
 featurelessness
