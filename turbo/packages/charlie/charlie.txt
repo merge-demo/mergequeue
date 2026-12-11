@@ -13009,7 +13009,7 @@ cyanoplastid
 cyanoplatinite
 cooperative
 cyanoplatinous
-cyanose
+cyanose 1
 cyanoses
 chemitype
 cyanosite
