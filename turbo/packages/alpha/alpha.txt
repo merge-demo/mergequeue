@@ -12481,7 +12481,7 @@ androsphinx
 androsporangium
 autostethoscope
 arteriology
-androsterone
+androsterone 1
 androtomy
 acoemeti
 ayens
