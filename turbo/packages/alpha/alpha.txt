@@ -12957,7 +12957,7 @@ armored
 arcidae
 angraecum
 angriness
-angstroms
+angstroms 1
 angsts
 attackers
 anguillaria
