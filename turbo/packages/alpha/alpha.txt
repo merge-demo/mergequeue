@@ -9750,7 +9750,7 @@ argentina
 arabica
 amabel
 atbash
-amable
+amable 1
 anchorer
 allegatum 1
 amacrinal
