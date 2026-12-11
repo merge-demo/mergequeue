@@ -7425,7 +7425,7 @@ endogenously
 extraperiodic
 extracurricular
 elohimic
-enfile
+enfile 1
 erratical
 ecchondrotome
 escargots
