@@ -3885,7 +3885,7 @@ gaelicization
 glumpy
 glazed
 galloperdix
-gigaherz
+gigaherz 1
 gymnarchidae
 genips
 gighe
