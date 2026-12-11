@@ -9871,7 +9871,7 @@ bestialist
 brotherly
 bitstock
 butene
-beasties
+beasties 1
 besmirches
 bitter 1
 bitterbloom
