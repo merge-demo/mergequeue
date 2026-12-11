@@ -1066,7 +1066,7 @@ circumcisions
 calceolaria 1
 calceolate
 calceus
-challengable
+challengable 1
 costoclavicular
 calchas 1
 calche
