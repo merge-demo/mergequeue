@@ -5797,7 +5797,7 @@ apickaback
 ancestor
 agate 1
 agates
-autoturning
+autoturning 1
 antenave
 appal
 aquatinter
