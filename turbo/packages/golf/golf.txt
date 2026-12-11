@@ -10374,7 +10374,7 @@ grasshook
 gingerwort
 grike 1
 gapingstock
-gullets
+gullets 1
 generators
 giddied
 gasconaded
