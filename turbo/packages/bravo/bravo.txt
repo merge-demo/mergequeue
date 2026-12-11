@@ -4761,7 +4761,7 @@ bedrails
 binnacle
 boltwork
 bedraping
-bedread
+bedread 1
 bedrench
 baldling
 blast
