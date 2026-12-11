@@ -7288,7 +7288,7 @@ clincher
 chromatopathic
 commercer
 constitution
-conicity
+conicity 1
 carnelians
 cryptolunatic
 chloro
