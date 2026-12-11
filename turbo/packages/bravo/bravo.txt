@@ -10030,7 +10030,7 @@ bummock
 blenders
 bairntime
 bandala
-byzantine
+byzantine 1
 byzantinize
 barmecide
 bottlemaking
