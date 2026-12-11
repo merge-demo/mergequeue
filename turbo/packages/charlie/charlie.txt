@@ -2077,7 +2077,7 @@ cecils
 cardinalities
 comdg
 condoles
-crunchier
+crunchier 1
 campanile
 colloquiquiums
 cyclist
