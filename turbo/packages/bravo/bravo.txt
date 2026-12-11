@@ -14940,7 +14940,7 @@ bearing
 balantidium 1
 bolshevize
 breastheight
-baldie
+baldie 1
 bignonia
 begulfing
 breasthook
