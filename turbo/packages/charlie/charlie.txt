@@ -17028,7 +17028,7 @@ crayoned
 cnidoblast
 cnidocil
 cobbed
-coexplosion
+coexplosion 1
 cortisone
 cnidopod
 conoids 1
