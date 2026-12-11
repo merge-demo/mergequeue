@@ -2835,7 +2835,7 @@ farmhand
 fishnet
 feticide
 flossie
-freeways
+freeways 1
 fizzy
 fatigating 1
 fortyfives
