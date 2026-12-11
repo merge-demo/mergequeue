@@ -5602,7 +5602,7 @@ flatuous 1
 fiords
 flickermouse
 flannelmouthed
-flowery
+flowery 1
 furbearer
 froebelist
 fanaticized
