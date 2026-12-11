@@ -4965,7 +4965,7 @@ avulsions
 admonitioner
 antepalatal
 aerolitic
-aerological
+aerological 1
 antepartum
 aeromancer
 anthonomus
