@@ -2415,7 +2415,7 @@ chimneys 1
 caract 1
 culicine
 cancer
-cancerated
+cancerated 1
 coyed
 cannibally
 cambeva
