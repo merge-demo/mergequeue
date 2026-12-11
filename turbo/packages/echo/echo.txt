@@ -12689,7 +12689,7 @@ engramma
 epimorphism
 exareolate
 embus
-exopterygotism
+exopterygotism 1
 epha 1
 epitaxies 1
 englishman
