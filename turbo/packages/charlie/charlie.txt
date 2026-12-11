@@ -7773,7 +7773,7 @@ ceruleous
 ceratophrys
 cerulific
 cerulignol
-cerumen
+cerumen 1
 ceruminal
 costean
 chemoautotrophy
