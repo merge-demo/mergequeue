@@ -5300,7 +5300,7 @@ affinitive
 affirmable
 asiaticism
 affirmably
-aplysia
+aplysia 1
 anchor
 arnica
 assisan
