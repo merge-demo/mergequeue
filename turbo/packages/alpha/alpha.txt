@@ -8806,7 +8806,7 @@ allis
 aristocrat
 airliner
 alliterate
-announceable
+announceable 1
 acescence
 atwind
 alcidae
