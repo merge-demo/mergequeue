@@ -10716,7 +10716,7 @@ gallused
 gears 1
 gracioso
 guywire
-ganglionitis
+ganglionitis 1
 gerbera
 germinated
 gushily
