@@ -4933,7 +4933,7 @@ fchar
 fluidised
 fluoresced
 forsooth
-fourteens
+fourteens 1
 flamen
 flamandization
 firefanged 1
