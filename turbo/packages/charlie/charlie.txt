@@ -30658,7 +30658,7 @@ collenchymatic
 cuda
 chimalakwe
 circumtabular
-chanelled
+chanelled 1
 couteau
 caterwauls
 cudbear
