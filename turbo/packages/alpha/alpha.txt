@@ -7625,7 +7625,7 @@ auxographic
 alcestis
 ammonolyze
 asop
-antisteapsin
+antisteapsin 1
 atrocity
 abrico
 arabite
