@@ -4638,7 +4638,7 @@ gammarid
 gentility
 gunlocks
 gaudy 1
-guerinet
+guerinet 1
 glossitic
 guttersnipish
 gyppers
