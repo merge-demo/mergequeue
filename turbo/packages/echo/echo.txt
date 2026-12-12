@@ -7821,7 +7821,7 @@ endlessness
 embolismic
 expunged
 ebulliency
-eccentrate
+eccentrate 1
 enterography
 epiglottitis
 exsiccator
