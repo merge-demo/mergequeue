@@ -5025,7 +5025,7 @@ bask
 blackings 1
 blackey
 bisphenoid
-bostal
+bostal 1
 brawest
 brachiofaciolingual
 bigotedly
