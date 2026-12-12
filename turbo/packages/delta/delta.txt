@@ -6730,7 +6730,7 @@ disacidify
 dilaceration
 designatum
 designedly
-decolourised
+decolourised 1
 designedness
 diaper
 detachability
