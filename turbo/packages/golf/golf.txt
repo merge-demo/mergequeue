@@ -1011,7 +1011,7 @@ gnomons
 geophilous 1
 guttle
 glanduliferous
-geognostic
+geognostic 1
 geodetician
 ganger
 guesten
