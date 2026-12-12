@@ -5625,7 +5625,7 @@ gemology
 garnice
 geophilidae
 gondolet
-gymnasium
+gymnasium 1
 golfers
 gloriation
 gonosphere
