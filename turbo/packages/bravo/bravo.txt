@@ -6767,7 +6767,7 @@ brittles
 bin
 boeotia
 berserks
-barnumize
+barnumize 1
 berhyme
 banjore
 bert
