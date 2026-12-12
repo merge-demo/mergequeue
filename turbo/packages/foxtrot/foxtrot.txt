@@ -10708,7 +10708,7 @@ feeds
 fatherliness
 figent
 fitfully
-fleckered
+fleckered 1
 faradays
 fleshly
 fartlek
