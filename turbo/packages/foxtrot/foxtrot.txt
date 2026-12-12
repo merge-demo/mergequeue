@@ -1331,7 +1331,7 @@ fishman
 flookan
 flout
 functionality
-fallowness
+fallowness 1
 frictionally
 fragmentized
 feltmonger
