@@ -7267,7 +7267,7 @@ defalk 1
 disarrest
 deterioration 1
 deuce
-data
+data 1
 dear
 dicyan
 diamondlike
