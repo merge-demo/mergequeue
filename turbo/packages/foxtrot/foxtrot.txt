@@ -2577,7 +2577,7 @@ finding
 folate
 finlike
 faddishness
-feinting
+feinting 1
 fumes
 forechase
 friscal
