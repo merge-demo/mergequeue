@@ -9566,7 +9566,7 @@ concurrence
 cascading
 cheddites
 crooked
-cheders
+cheders 1
 chedite
 congratulating
 confidences
