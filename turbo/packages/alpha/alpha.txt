@@ -1230,7 +1230,7 @@ adelite
 acarapis
 asaphic
 acarari
-ardelia
+ardelia 1
 acarian
 ascidiate
 apothece
