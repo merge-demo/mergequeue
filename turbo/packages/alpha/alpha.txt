@@ -24228,7 +24228,7 @@ alcids
 awash
 aminities
 argentite
-automates
+automates 1
 analagous
 agronomist
 aphetism
