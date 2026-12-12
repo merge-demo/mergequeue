@@ -13085,7 +13085,7 @@ ecoclimate
 eschevin
 endarteteria
 encarpuspi
-entosarc
+entosarc 1
 extensionality
 ergology
 euphonizing 1
