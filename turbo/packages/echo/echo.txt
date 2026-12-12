@@ -3011,7 +3011,7 @@ elisor
 elissa
 expeditor
 eyereach
-entailments
+entailments 1
 exergonic
 ebenezer
 elitist
