@@ -1507,7 +1507,7 @@ concave 1
 callers
 calles
 callet
-caramelen
+caramelen 1
 cedulas
 curraghs
 calligrapha
