@@ -27693,7 +27693,7 @@ cycads
 cowhouse
 ciconiae
 chamaesyce
-clockers
+clockers 1
 chincloth
 cowier
 cyanaurate
