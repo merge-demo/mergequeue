@@ -2143,7 +2143,7 @@ brouillon
 ballistically
 barring
 bantayan
-buckshots
+buckshots 1
 bidstand
 bantam
 bantamize
