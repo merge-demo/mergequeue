@@ -16514,7 +16514,7 @@ diakinetic 1
 dodderer
 dithiol
 distrix
-diagrammatic
+diagrammatic 1
 demoralise
 draftings
 diesinker
