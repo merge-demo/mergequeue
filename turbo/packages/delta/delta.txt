@@ -3981,7 +3981,7 @@ delators
 delaware
 deleaded
 dampang
-decides
+decides 1
 disintensify
 duplex 1
 devitalise
