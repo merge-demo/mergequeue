@@ -15821,7 +15821,7 @@ dorsipinal
 diablerie
 dorsocaudad
 dorsocentral
-diminishing
+diminishing 1
 discipular
 dayglow
 disaccredit
