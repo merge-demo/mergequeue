@@ -11705,7 +11705,7 @@ fasciated
 frameless 1
 flaw
 fanfish
-fiancailles
+fiancailles 1
 frowns
 furriered
 ferruled
