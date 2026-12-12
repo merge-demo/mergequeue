@@ -8916,7 +8916,7 @@ fragged
 fossicker
 flueman
 filosus
-funambulist
+funambulist 1
 frustule
 fanmaking
 fourre
