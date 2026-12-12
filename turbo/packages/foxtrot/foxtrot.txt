@@ -5588,7 +5588,7 @@ flybys
 forfault
 folkvangr 1
 flockowner 1
-firefight
+firefight 1
 forgette
 flycatchers
 flicflac
