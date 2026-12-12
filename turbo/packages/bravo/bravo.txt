@@ -9086,7 +9086,7 @@ biosystematy 1
 byssine
 bighted
 biosociological
-bistable
+bistable 1
 budzart
 balanoglossida
 bodysuit
