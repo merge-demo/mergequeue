@@ -3340,7 +3340,7 @@ disregards
 definitions
 dormant
 dilatant
-deliriate
+deliriate 1
 diastem 1
 demitting
 duddery
