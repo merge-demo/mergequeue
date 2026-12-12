@@ -15881,7 +15881,7 @@ cleidocostal
 cleidoic
 chiromance
 cleidomancy
-cleidorrhexis
+cleidorrhexis 1
 chiripa
 cleidotripsy
 cleistocarp
