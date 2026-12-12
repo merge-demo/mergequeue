@@ -7408,7 +7408,7 @@ esotropic
 enworthed
 epistrophe
 echinozoa
-elevate
+elevate 1
 ensilability
 ecphorize
 exhibitor
