@@ -10194,7 +10194,7 @@ despise
 deemed 1
 dinkier
 dinkiest
-departments
+departments 1
 dinking
 defatting
 dinkum
