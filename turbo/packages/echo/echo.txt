@@ -12939,7 +12939,7 @@ enchafe
 enhardy
 evaluator
 examines
-enfeeble
+enfeeble 1
 evacuative
 erythrol
 expectantly
