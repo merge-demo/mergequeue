@@ -16335,7 +16335,7 @@ discontinuable
 dichord 1
 dovetails
 daylight
-deplumate
+deplumate 1
 disarmature
 dumbhead
 downslide
