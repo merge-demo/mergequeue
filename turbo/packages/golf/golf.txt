@@ -10732,7 +10732,7 @@ gussets
 grovels
 gloms
 glimmeringly
-gassers
+gassers 1
 gaddi
 gustard
 guergal
