@@ -9212,7 +9212,7 @@ derelict
 decahedrodra
 dieldrins
 deferred
-dielectric 1
+dielectric 2
 doziest
 disparately
 dismerit
