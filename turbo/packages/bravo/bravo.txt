@@ -13251,7 +13251,7 @@ brutus
 bolti
 barysphere
 buffbar
-bedevil
+bedevil 1
 bogomil
 bosset
 barebacked
