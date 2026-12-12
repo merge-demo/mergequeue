@@ -10289,7 +10289,7 @@ fitten
 forcipes
 finary
 folksongs
-fanged
+fanged 1
 fingerings
 frazed
 fluormeter
