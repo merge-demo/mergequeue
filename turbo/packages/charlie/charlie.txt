@@ -17350,7 +17350,7 @@ crownland
 chemigraph
 coreceiver
 cimline
-coassist
+coassist 1
 coassistant
 cupola
 coassume
