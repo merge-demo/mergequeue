@@ -31663,7 +31663,7 @@ cusecs
 cush
 cushag
 cushats
-crinkliness
+crinkliness 1
 cushaws
 consumed
 cochurchwarden
