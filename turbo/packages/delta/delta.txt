@@ -17901,7 +17901,7 @@ duellist
 diplomata 1
 disgrace
 disburser
-deterministically
+deterministically 1
 durance
 dejectedly
 donate
