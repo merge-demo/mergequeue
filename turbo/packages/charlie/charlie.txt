@@ -10882,7 +10882,7 @@ chipproof
 crucifying
 clocher
 chypre
-cariacine
+cariacine 1
 chiquito
 clavate
 chiral
