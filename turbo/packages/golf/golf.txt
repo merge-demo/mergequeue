@@ -8449,7 +8449,7 @@ gravelroot
 gaussbergite
 gallstones
 gentisic
-goldbricks
+goldbricks 1
 guardhouse
 glaciarium
 goonch
