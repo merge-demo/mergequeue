@@ -4273,7 +4273,7 @@ carest
 clerked
 caret
 caretake
-caretaker
+caretaker 1
 caretakers
 chastisers
 chondrosteous
