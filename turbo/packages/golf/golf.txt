@@ -6661,7 +6661,7 @@ gonidangium
 guttula
 graver 1
 gonepoiesis
-gingivectomy
+gingivectomy 1
 gash
 grandioso
 gopak 1
