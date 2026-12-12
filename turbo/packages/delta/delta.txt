@@ -9255,7 +9255,7 @@ deflectable
 diestock
 diestrous
 drawbridge
-dogears
+dogears 1
 diestrums
 discrepantly
 drupaceae
