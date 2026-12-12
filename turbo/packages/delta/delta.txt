@@ -11387,7 +11387,7 @@ dockyard
 dissuader
 demivotary
 determinoid
-debug
+debug 1
 discloser
 disclosure
 duplicitous
