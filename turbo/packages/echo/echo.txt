@@ -13365,7 +13365,7 @@ ephererist
 ethnopsychological
 enfevers
 exits
-expositorially
+expositorially 1
 expostulating
 elachistaceous
 ecophysiological
