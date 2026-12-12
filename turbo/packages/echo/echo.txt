@@ -12749,7 +12749,7 @@ engold
 earlike
 ecoles
 elsewise
-exortion
+exortion 1
 endodontia
 exosmose
 exosmotic
