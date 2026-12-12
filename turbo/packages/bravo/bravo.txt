@@ -2063,7 +2063,7 @@ bethought 1
 banky
 banknote
 bergamo
-bristly
+bristly 1
 biophysicist
 banknotes
 brasserie
