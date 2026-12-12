@@ -767,7 +767,7 @@ gorget
 geometrically 1
 graywether
 glome
-galvanotherapy
+galvanotherapy 1
 goods
 geomorphic
 gathers
