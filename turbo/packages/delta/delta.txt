@@ -4308,7 +4308,7 @@ decomposes
 dognapped
 dhoney
 deplores
-demagnetizing
+demagnetizing 1
 devilbird
 djins
 devoutness
