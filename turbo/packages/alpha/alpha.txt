@@ -24769,7 +24769,7 @@ aromadendrin
 alternators
 aviculturist
 antistrike
-avidin
+avidin 1
 abacot
 angioasthenia
 aymara 1
