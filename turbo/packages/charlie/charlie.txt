@@ -21560,7 +21560,7 @@ cardsharping
 comblike
 concretor
 climes
-cupuliform
+cupuliform 1
 cubital
 cupromanganese
 concubinary
