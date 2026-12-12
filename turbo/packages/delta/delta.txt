@@ -2235,7 +2235,7 @@ diocesan
 droschken
 derrire
 dosages
-dispensate
+dispensate 1
 drivescrew
 drearies
 drch
