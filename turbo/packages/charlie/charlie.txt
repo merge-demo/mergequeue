@@ -19622,7 +19622,7 @@ columning
 chadless
 cancellous
 cuttling
-columnist
+columnist 1
 columnistic
 coach
 columnists
