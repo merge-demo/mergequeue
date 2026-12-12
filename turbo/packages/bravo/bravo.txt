@@ -13673,7 +13673,7 @@ bourg
 beckoned
 befoolable
 bespawl
-bourgade
+bourgade 1
 beeped
 bonailie
 bourgeoisie
