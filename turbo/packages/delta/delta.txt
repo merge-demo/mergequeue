@@ -9996,7 +9996,7 @@ desophisticate
 deforests
 duim
 dimorphotheca
-devitalize
+devitalize 1
 dogwood
 dactylioglyphtic
 declaiming
