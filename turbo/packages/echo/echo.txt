@@ -1004,7 +1004,7 @@ edana
 explosibility 1
 encapsules
 euthanasic
-enterocinetic
+enterocinetic 1
 epoxide
 endearments
 equisetales
