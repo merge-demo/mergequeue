@@ -2226,7 +2226,7 @@ gossipmongering 1
 galactase
 gastrotome
 grifts
-gefulltefish
+gefulltefish 1
 galley
 gaumy
 galax
