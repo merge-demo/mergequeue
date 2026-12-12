@@ -2722,7 +2722,7 @@ endways
 estadal
 euphrates
 electrostenolytic
-enceint
+enceint 1
 equipotent
 electees
 edentate
