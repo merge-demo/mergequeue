@@ -4198,7 +4198,7 @@ beatuti
 brachydome
 brachet
 blockiness
-bigot
+bigot 1
 bowls
 boudoir
 beaucoup
