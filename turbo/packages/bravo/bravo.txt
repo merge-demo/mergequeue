@@ -6423,7 +6423,7 @@ bergamiol 1
 bumpering
 backcloth
 barangay
-biternate
+biternate 1
 benzothiofuran
 burs
 benzothiophene
