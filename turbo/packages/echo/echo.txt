@@ -3483,7 +3483,7 @@ evenwise
 emblazoned
 emblazoner
 emblazonments
-elastic
+elastic 1
 etherialising
 enfeoffs
 euphemia
