@@ -369,7 +369,7 @@ dayman
 droughtiness
 daymares
 disseizes
-diarists
+diarists 1
 discoloured
 dasher
 daymark
