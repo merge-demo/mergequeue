@@ -5697,7 +5697,7 @@ facilitator
 flyovers 1
 flype
 feodaries
-funiculi
+funiculi 1
 forbode
 forkmen
 federalizing
