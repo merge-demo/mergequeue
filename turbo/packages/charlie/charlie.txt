@@ -31175,7 +31175,7 @@ cuppen
 cupper
 civets
 chemonite
-cuppings
+cuppings 1
 clerklike
 countervengeance
 commulation
