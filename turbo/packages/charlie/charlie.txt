@@ -20540,7 +20540,7 @@ cambalo
 canonlike
 compearant
 crimes
-chotts
+chotts 1
 compeering
 checkerspot
 chromatophorous
