@@ -1512,7 +1512,7 @@ doarium
 deked
 demigorge
 delphinoidea
-downer
+downer 1
 discourager
 deaconesses
 diffracted
