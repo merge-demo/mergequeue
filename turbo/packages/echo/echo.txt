@@ -9392,7 +9392,7 @@ eventail
 embolies 1
 eucleid
 edifyingness
-ebdomade
+ebdomade 1
 extensionalism
 enantiobiosis
 equality
