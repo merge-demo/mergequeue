@@ -6644,7 +6644,7 @@ bunsenite
 berigora
 beryl
 beryllonate
-beseemly
+beseemly 1
 boyg
 berimes
 bradypnoea
