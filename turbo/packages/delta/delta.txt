@@ -12995,7 +12995,7 @@ dispand
 descaling
 diphthongized
 disparageable
-disparagement
+disparagement 1
 disparagements
 documenting
 distinctively
