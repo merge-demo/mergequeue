@@ -14159,7 +14159,7 @@ antennariid
 antennariidae 1
 antennate
 antennifer
-acraturesis
+acraturesis 1
 antennula
 agapae
 antiegoistically
