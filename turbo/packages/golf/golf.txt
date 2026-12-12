@@ -8799,7 +8799,7 @@ generic
 giantesses 1
 greensickness
 greenstone
-gimballing
+gimballing 1
 gange 1
 golems
 greenswarded
