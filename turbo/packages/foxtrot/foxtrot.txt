@@ -7723,7 +7723,7 @@ freeish 1
 fretty
 furs
 forsaken
-forger
+forger 1
 flamelike
 formalizations
 fireshine
