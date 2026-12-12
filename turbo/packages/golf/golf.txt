@@ -9055,7 +9055,7 @@ golem
 granatum
 geomorphogenist
 gorhens
-gastroenterologic
+gastroenterologic 1
 gaper
 germanomania
 givin
