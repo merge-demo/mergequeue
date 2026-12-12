@@ -12924,7 +12924,7 @@ epipsychidion
 egotistical 1
 evenmindedness
 east
-electrolysation
+electrolysation 1
 enhaunt
 eulogiae
 expectancy
