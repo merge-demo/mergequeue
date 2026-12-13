@@ -1115,7 +1115,7 @@ edwina
 enfoldment
 edify
 extempory
-epeisodion
+epeisodion 1
 esterification
 elatrometer
 electrotypes
