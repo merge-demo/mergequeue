@@ -6682,7 +6682,7 @@ glooms
 gallflies 1
 golach
 gimlets
-gayway
+gayway 1
 garce
 guarnieri
 gumboils 1
