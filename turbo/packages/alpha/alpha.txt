@@ -17925,7 +17925,7 @@ autogamous
 achilleas
 appressoria
 appressorial
-anticold
+anticold 1
 anabathmos
 ataxic
 adjustive
