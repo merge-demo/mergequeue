@@ -10778,7 +10778,7 @@ deboist
 drawnly
 dainty
 diluteness
-decreement
+decreement 1
 diseur
 directionalize
 directionally
