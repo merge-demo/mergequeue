@@ -3547,7 +3547,7 @@ abjoint
 adduces
 auricles
 adducible
-apperceptively
+apperceptively 1
 ampelideous
 adducted
 adducting
