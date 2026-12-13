@@ -18442,7 +18442,7 @@ dogey
 duplicators
 duncehood
 dejects
-dysphemize
+dysphemize 1
 diamondbacks
 dismalize
 dactylograph
