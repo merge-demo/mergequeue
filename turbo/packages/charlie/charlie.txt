@@ -3228,7 +3228,7 @@ cohosted
 cumly
 capital
 chevronny
-capitaldom
+capitaldom 1
 capitaled
 capitalisable 1
 capitalised
