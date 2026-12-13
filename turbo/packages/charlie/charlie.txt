@@ -24536,7 +24536,7 @@ countermotion
 clampdown
 cerographist
 copastor
-copastors
+copastors 1
 candlebox
 copatentee
 copatriot
