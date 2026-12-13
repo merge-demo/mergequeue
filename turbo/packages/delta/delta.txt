@@ -7286,7 +7286,7 @@ dentines
 dowage
 dispersonification
 disseized
-diffusivity
+diffusivity 1
 dollies
 diaxone
 desiccative
