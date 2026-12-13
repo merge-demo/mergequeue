@@ -14718,7 +14718,7 @@ armholes
 ageism
 antibacchii
 antibacchius
-anaglyphic
+anaglyphic 1
 adzes
 amphitricha
 antibacterial
