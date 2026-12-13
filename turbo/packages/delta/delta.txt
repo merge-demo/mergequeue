@@ -2393,7 +2393,7 @@ disdain
 deciduously
 dessertspoonful
 dimercuric
-decyl
+decyl 1
 deciles
 decylic
 dorsiparous
