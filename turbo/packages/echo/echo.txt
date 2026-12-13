@@ -10586,7 +10586,7 @@ exhalant
 eucone
 escapology
 electrotechnic
-ecstasis
+ecstasis 1
 expensing
 englobing
 evernioid
