@@ -5293,7 +5293,7 @@ faciation 1
 fangy
 foamed
 frangulinic
-flings
+flings 1
 flailed
 fetishistic
 frightless
