@@ -6223,7 +6223,7 @@ bootlace
 bearleap
 bookism
 bissextus
-battalions
+battalions 1
 biuret
 bosporus
 blastogenesis
