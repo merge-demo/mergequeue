@@ -16587,7 +16587,7 @@ denotations
 disassiduity
 delatinize
 dialuric
-decorations
+decorations 1
 deionization
 dispromise
 dragonesque
