@@ -16414,7 +16414,7 @@ dozed
 dodecahedrons
 dozens
 dishpan
-dimorphous
+dimorphous 1
 deviousness 1
 dozzle
 dozzled
