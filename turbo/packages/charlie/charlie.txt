@@ -9391,7 +9391,7 @@ chawstick
 catering
 citoyen
 clickless
-chazan
+chazan 1
 chazanim
 capette
 chazans
