@@ -1048,7 +1048,7 @@ gigahertzes
 ganglionate
 ganglionated
 gymnoconia
-gore
+gore 1
 gift
 gymnospermism
 gruffish
