@@ -10609,7 +10609,7 @@ deuteric
 detritus 1
 dunnaged
 delisting
-diplonts
+diplonts 1
 diplophase
 difficultness
 deviously
