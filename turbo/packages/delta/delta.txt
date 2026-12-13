@@ -717,7 +717,7 @@ dyspnoeas
 deadmelt
 danceability
 danceable 1
-demoniacs
+demoniacs 1
 danced
 diddled 1
 degasification 1
