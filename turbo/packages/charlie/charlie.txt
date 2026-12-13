@@ -8512,7 +8512,7 @@ chancellorships
 capillaire 1
 calathidium
 chancels
-chancemen
+chancemen 1
 conoscente
 chainbreak
 chancery
