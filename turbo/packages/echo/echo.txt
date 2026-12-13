@@ -1387,7 +1387,7 @@ epeidia 1
 epilaryngeal
 enneandrous
 eubranchipus
-epitympanic
+epitympanic 1
 eugubium
 embellishes
 emissions
