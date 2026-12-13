@@ -6535,7 +6535,7 @@ elemin
 endothelioma
 erenach
 eclectic
-entelechies
+entelechies 1
 electroacoustics
 entomologic
 engorging
