@@ -8792,7 +8792,7 @@ galactoscope
 glaserite
 gatherable
 gentilism 1
-glyceryls
+glyceryls 1
 gravel
 gazpachos
 generic
