@@ -30191,7 +30191,7 @@ cornuses
 christ
 chondroglossus
 cyanemia
-craftily
+craftily 1
 cryptocleidus
 cruciformity
 cruciformly
