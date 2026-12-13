@@ -788,7 +788,7 @@ defs 1
 daidle
 dispurpose
 devolatilize
-dacryocystotomy
+dacryocystotomy 1
 dandles
 discute
 dissections
