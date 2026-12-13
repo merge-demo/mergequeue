@@ -4219,7 +4219,7 @@ gunned
 glycerophosphoric
 grovel 1
 goloka
-gois
+gois 1
 gaetuli
 gyromagnetic
 galvanomagnetism
