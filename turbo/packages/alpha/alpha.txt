@@ -16114,7 +16114,7 @@ autoparasitism
 antiscientific
 ande
 armorica
-auto
+auto 1
 antiscolic
 antiscorbutical
 acrosphacelus
