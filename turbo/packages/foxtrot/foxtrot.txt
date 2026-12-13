@@ -8126,7 +8126,7 @@ formulates
 flexo
 flatcaps
 faithful
-frivolity
+frivolity 1
 featurette
 fuchsias
 fanegadas
