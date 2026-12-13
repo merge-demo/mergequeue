@@ -7457,7 +7457,7 @@ dich
 dermoplasty
 diffide
 djellab
-desmotropism
+desmotropism 1
 drivable
 debating
 doctoral
