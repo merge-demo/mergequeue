@@ -2805,7 +2805,7 @@ elenchize
 ecthlipsis
 eath
 electrocutes
-effeminately
+effeminately 1
 etymol
 epipubic
 exampleless
