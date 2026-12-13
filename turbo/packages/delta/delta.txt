@@ -16234,7 +16234,7 @@ downcastness
 delenda
 disabling 1
 doubter
-downcome
+downcome 1
 dogtail
 downcoming
 deke
