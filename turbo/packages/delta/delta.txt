@@ -12591,7 +12591,7 @@ departing
 definitise
 dephase
 disinvagination
-deepfroze
+deepfroze 1
 debeak
 directs
 distritbutes
