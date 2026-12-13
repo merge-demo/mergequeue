@@ -5052,7 +5052,7 @@ equiradial
 etchant
 euthenasia
 echoes 1
-eldorado
+eldorado 1
 endostylic
 epitheliotoxin
 eleutheria
