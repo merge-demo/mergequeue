@@ -224,7 +224,7 @@ foliolate
 feverroot
 fluorotype
 firelock 1
-filibranch
+filibranch 1
 fermenting
 facultatively
 fixtures
