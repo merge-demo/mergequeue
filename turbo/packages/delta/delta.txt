@@ -555,7 +555,7 @@ dromon
 disbursable
 disfranchiser 1
 damaskeen
-dod
+dod 1
 dynamoneure
 denounces
 diethylmalonylurea
