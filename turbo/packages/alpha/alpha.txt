@@ -23748,7 +23748,7 @@ anagrammatical
 anisuria
 aurums
 alopecurus
-auscultascope
+auscultascope 1
 aldopentose
 andropetalar
 apocope
