@@ -1135,7 +1135,7 @@ fractional
 frothi
 fibrillary
 filiates
-forint
+forint 1
 farthings
 forlornness
 fubs
