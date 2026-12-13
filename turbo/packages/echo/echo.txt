@@ -6588,7 +6588,7 @@ equiponderant
 excluding
 echinorhynchus
 egyptianism
-expulsatory
+expulsatory 1
 eructed
 execrate
 endlichite
