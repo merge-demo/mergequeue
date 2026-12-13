@@ -17640,7 +17640,7 @@ dinners
 dsname
 dsri
 defeminization
-dromornis
+dromornis 1
 dtd
 dielectrical
 dyspneic 1
