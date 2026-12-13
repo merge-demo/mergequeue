@@ -6057,7 +6057,7 @@ fertilize
 frizz 1
 farting
 flavorfulness
-fractionated
+fractionated 1
 fungiform
 fantasie
 fenceful
