@@ -2916,7 +2916,7 @@ dedicant
 dichotic
 downbeat
 desulphuret
-disorientating
+disorientating 1
 dedication
 drafting
 downlinked
