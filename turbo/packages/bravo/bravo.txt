@@ -12161,7 +12161,7 @@ benzenes
 bolled
 bemuzzle
 bisognio
-boarishness
+boarishness 1
 bureaucracies
 biclinium
 beaumontia
