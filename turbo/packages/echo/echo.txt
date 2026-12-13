@@ -11877,7 +11877,7 @@ entrepot
 emits
 echium
 except
-escheatment
+escheatment 1
 eppes
 encolure
 entomologise
