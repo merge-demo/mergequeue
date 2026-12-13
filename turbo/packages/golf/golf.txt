@@ -555,7 +555,7 @@ garde
 goolah
 geranomorphae
 gazometer
-galempong
+galempong 1
 getfd
 gableended
 gallowglass
