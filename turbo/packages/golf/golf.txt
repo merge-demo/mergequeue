@@ -4566,7 +4566,7 @@ grids 1
 girella
 gracefully
 girellidae
-geometricism
+geometricism 1
 gurts
 greenhorns 1
 gluelike
