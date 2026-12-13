@@ -312,7 +312,7 @@ demisheath
 dayanim
 daybeacon
 dealbate
-daybed
+daybed 1
 disembowelment
 disgruntling
 dissuasiveness
