@@ -29179,7 +29179,7 @@ calophyllum
 criophore
 crannogs
 crownband
-cryoscopy
+cryoscopy 1
 colloblast
 candock
 comparator
