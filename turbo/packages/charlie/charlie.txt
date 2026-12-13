@@ -6504,7 +6504,7 @@ cavernlike
 cavernoma 1
 cavernous
 cavernously
-cavernulous
+cavernulous 1
 caves
 cavetti
 calusar
