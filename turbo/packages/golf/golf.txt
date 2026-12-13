@@ -8710,7 +8710,7 @@ gibier
 greedless
 grecism
 guemul
-guttled
+guttled 1
 guttling
 germiniparous
 greekize
