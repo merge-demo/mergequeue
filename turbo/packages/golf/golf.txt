@@ -8445,7 +8445,7 @@ gawsie
 gandul
 gyring
 grapestone
-gravelroot
+gravelroot 1
 gaussbergite
 gallstones
 gentisic
