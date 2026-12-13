@@ -8524,7 +8524,7 @@ frond 1
 flapped
 foreanswer
 forehatchway
-flusterate
+flusterate 1
 figs
 fumaroles
 fortification
