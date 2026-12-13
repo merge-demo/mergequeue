@@ -9661,7 +9661,7 @@ freyalite 1
 frondent
 forfairn
 freibergite
-fulgorous
+fulgorous 1
 fruit
 flipflop 1
 finalize
