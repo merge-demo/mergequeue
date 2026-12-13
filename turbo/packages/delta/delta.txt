@@ -8744,7 +8744,7 @@ downright
 dinting
 defocusses
 diatomist
-dot
+dot 1
 debadge
 diaporesis
 demimonk
