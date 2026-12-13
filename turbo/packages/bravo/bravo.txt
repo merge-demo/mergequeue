@@ -10134,7 +10134,7 @@ bejeweled
 blanketflower
 barysilite
 blackcod
-blackcods
+blackcods 1
 bathochrome
 blues
 blackdamp
