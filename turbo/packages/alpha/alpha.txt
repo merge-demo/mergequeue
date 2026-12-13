@@ -5829,7 +5829,7 @@ agatizing
 agatoid
 arctan
 alarbus
-agaze
+agaze 1
 agedness
 agee
 aerugos
