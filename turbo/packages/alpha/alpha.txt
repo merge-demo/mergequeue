@@ -22444,7 +22444,7 @@ advancers
 astromancer
 astromantic
 astromeda
-apophyges
+apophyges 1
 anthropomorphize
 aliments
 astrometeorology
