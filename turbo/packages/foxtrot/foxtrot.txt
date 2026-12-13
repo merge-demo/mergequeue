@@ -2876,7 +2876,7 @@ formats
 foaled
 flowstone
 farcin
-freighted
+freighted 1
 fackins
 firefighters
 fettucini
