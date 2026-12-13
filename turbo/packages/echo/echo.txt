@@ -6134,7 +6134,7 @@ enlumine
 entheos
 elites
 ergoplasm
-excommunicant
+excommunicant 1
 entozoans 1
 epipleural
 eaved
