@@ -11378,7 +11378,7 @@ alcoholimeter
 alegar
 aposthume
 amphodarch
-ampholytic
+ampholytic 1
 anobiidae
 acroteric
 autochrome
