@@ -608,7 +608,7 @@ billmen
 benzobis
 beclothed
 bedrabble
-bedizen
+bedizen 1
 bacteremic
 bacteriaceae
 bacteriaemia
