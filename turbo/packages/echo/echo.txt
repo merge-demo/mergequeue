@@ -11337,7 +11337,7 @@ exhaustibility
 evaluating
 emergers 1
 extenders
-exigency
+exigency 1
 ethnohistory
 exotropic
 electrodesiccation
