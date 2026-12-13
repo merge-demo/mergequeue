@@ -8344,7 +8344,7 @@ disincline
 depredation
 disvouch
 decalobate
-dromed
+dromed 1
 decigrams
 doricize
 dialycarpous
