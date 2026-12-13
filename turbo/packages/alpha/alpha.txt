@@ -4069,7 +4069,7 @@ aquaplanes
 anestri 1
 admissive
 astriferous
-automan
+automan 1
 abstriction
 astrophotometrical
 amaracus
