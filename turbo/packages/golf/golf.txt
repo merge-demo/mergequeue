@@ -5618,7 +5618,7 @@ goldseed
 grisping
 gnomonologically 1
 guayroto
-graptolithida
+graptolithida 1
 glochid
 geranial
 gemology
