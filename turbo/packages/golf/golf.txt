@@ -6181,7 +6181,7 @@ genovino
 gamesters
 gazetteers
 groveling
-goal
+goal 1
 griffithite
 galactophore
 gawney
