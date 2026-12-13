@@ -24333,7 +24333,7 @@ anomalous
 autopoloist
 animalculae
 ambles
-afflictionless
+afflictionless 1
 antiparalytical
 autoproteolysis
 argillomagnesian
