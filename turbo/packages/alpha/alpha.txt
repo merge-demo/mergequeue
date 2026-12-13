@@ -5281,7 +5281,7 @@ anticlinal
 anapophysial
 ammonifier
 affine
-amidist
+amidist 1
 antiatheistically
 affined
 affinely
