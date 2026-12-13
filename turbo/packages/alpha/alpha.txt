@@ -17961,7 +17961,7 @@ administration
 amphirhine
 amblypod
 aliesterase
-adroitly
+adroitly 1
 alcoholist 1
 accubitus
 anticynic
