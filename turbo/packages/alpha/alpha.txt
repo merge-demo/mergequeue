@@ -6226,7 +6226,7 @@ agonal
 athetize
 aurorae
 azygoses
-ascendency
+ascendency 1
 avirulent
 amazing
 annexer
