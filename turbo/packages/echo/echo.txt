@@ -13397,7 +13397,7 @@ expressage
 edgily
 edacities
 escalates 1
-excitatory
+excitatory 1
 evilmouthed
 eutelegenic
 emaciates
