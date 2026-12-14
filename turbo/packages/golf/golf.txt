@@ -6878,7 +6878,7 @@ garfish
 gregarina
 gumwoods
 gelatinoid
-graticulate
+graticulate 1
 glis 1
 gannet
 glibly
