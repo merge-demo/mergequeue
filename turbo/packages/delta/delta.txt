@@ -12130,7 +12130,7 @@ disfavoured 1
 discursion
 disfeaturement
 dialogised
-dumbwaiter
+dumbwaiter 1
 declensional
 decertifying
 depressible
