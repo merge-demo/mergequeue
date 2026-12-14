@@ -11109,7 +11109,7 @@ equerries
 exploitable
 enol
 emprises
-exsiliency
+exsiliency 1
 euthytatic
 exopt
 eutychian
