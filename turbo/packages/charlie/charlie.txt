@@ -7433,7 +7433,7 @@ cerasus
 cerata
 cerate
 commerced
-checkmates
+checkmates 1
 culilawan
 cerated
 containment
