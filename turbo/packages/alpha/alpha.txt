@@ -23625,7 +23625,7 @@ aked
 allochthonous
 aimed
 auntish
-auntly
+auntly 1
 auntliest
 auntre
 acidemia
