@@ -27032,7 +27032,7 @@ curatage
 conjure
 contoid
 chimneypot
-counterpoints
+counterpoints 1
 contestable
 chronical
 cara
