@@ -9105,7 +9105,7 @@ curialities
 chartable
 charter
 charterers
-coraciiform
+coraciiform 1
 charterhouse
 chartering
 charterism
