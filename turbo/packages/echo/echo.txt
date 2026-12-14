@@ -8106,7 +8106,7 @@ electrophotomicrography
 epicoelia
 encephalothlipsis
 electrovection
-enbibe
+enbibe 1
 embellish
 epiphysary
 episarkine
