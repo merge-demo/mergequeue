@@ -13169,7 +13169,7 @@ confusability 1
 compesce
 cyclases
 ciclatoun
-cyclecar
+cyclecar 1
 coralbells
 cyclecars
 causals
