@@ -4222,7 +4222,7 @@ distaffs
 delphocurarine 1
 decoherer
 dels
-dystomic
+dystomic 1
 djelfa
 dumpy
 disconformities
