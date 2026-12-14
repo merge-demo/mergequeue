@@ -5192,7 +5192,7 @@ flossies
 formularist
 fosterlings
 foliaging
-fanion
+fanion 1
 foxiness
 frontierlike
 frivolers
