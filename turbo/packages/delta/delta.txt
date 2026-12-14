@@ -3098,7 +3098,7 @@ dialecticize
 dinornithic
 defalcating
 dipteral
-dewiness
+dewiness 1
 deaths
 defamation
 duckwife
