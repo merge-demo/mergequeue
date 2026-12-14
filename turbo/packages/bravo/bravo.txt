@@ -13463,7 +13463,7 @@ beer
 bleeding 1
 beforesaid
 bottleman
-bulse
+bulse 1
 benzin
 bepun
 bracteate
