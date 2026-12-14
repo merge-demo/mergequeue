@@ -15395,7 +15395,7 @@ antilacrosser
 afterrider
 antiserumsera
 antileague
-abdicable
+abdicable 1
 antilegomena
 androgonidium
 abrosia
