@@ -5877,7 +5877,7 @@ caudaite
 catenate
 crooisite
 catenating
-chinoidin
+chinoidin 1
 catenation
 catenative
 capomo
