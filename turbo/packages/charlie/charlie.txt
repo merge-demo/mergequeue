@@ -13410,7 +13410,7 @@ cif
 countergage
 camerawork 1
 cotans
-cig
+cig 1
 cigarette
 cystenchyma
 cigarfish
