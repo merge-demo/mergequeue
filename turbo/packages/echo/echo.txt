@@ -11594,7 +11594,7 @@ end 1
 elderbush 1
 exciding
 empires
-ewes
+ewes 1
 engraphia
 emphatically
 eucalypt
