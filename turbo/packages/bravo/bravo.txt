@@ -7680,7 +7680,7 @@ barged 1
 boatbuilder
 bountiousness
 baronry
-bezzle
+bezzle 1
 bestead
 blackmailing
 brachydactylous
