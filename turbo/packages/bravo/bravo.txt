@@ -11620,7 +11620,7 @@ brosy
 boarwood
 boas
 boaster
-boastfully
+boastfully 1
 boastfulness
 baits
 bacchus
