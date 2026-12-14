@@ -19552,7 +19552,7 @@ cementin
 chlorazide
 capabilities
 columbaria
-columbaries
+columbaries 1
 clours
 cypraeiform
 columbate

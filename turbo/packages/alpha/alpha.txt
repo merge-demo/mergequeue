@@ -2800,7 +2800,7 @@ aspirated
 ashthroat
 acrolein
 amylenes
-awaits
+awaits 1
 antireactionary
 acroleins
 acrolithan
