@@ -13355,7 +13355,7 @@ encrownment
 enrichers
 emprent
 esthesiometry
-exsanguinity
+exsanguinity 1
 everydeal
 elytral
 erose
