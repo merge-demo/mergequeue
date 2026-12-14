@@ -253,7 +253,7 @@ equisegmented
 easylike
 eastabout
 eerisome
-enseam
+enseam 1
 easted 1
 expiry
 expressivism
