@@ -4148,7 +4148,7 @@ expungement
 erythrodermia
 especially
 externum
-encl
+encl 1
 encaustes
 exporter
 elaeosia
