@@ -12439,7 +12439,7 @@ disoccupying
 dishwatery
 disidentify
 dentally
-deracinate
+deracinate 1
 doubtably
 dertrum
 damageableness
