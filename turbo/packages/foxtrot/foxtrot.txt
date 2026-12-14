@@ -8038,7 +8038,7 @@ foresteep
 flockmaster 1
 feyest
 flowerist
-frontward
+frontward 1
 fellahs
 flash
 fluidises
