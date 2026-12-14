@@ -1143,7 +1143,7 @@ cordaitaceae
 castrum
 countermark
 calcography
-culturology
+culturology 1
 calcsinter
 cranioclasis
 calcspars
