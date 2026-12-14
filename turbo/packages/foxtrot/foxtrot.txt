@@ -5596,7 +5596,7 @@ flintiness
 flaglike
 flicker
 fixity 1
-frapler
+frapler 1
 floatable 1
 flatuous 1
 fiords
