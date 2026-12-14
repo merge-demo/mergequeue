@@ -4333,7 +4333,7 @@ demagogues
 demal
 diode 1
 dysacousia
-demanded
+demanded 1
 dissyllabized
 dilos
 descrier
