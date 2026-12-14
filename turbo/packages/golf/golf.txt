@@ -4239,7 +4239,7 @@ gratitude
 gadaea
 grumph
 gunsling
-guimpes
+guimpes 1
 gasteralgia
 garrisoning
 gilty
