@@ -1282,7 +1282,7 @@ ganges
 glike
 granch
 giddying
-gable 1
+gable 2
 ginkgo
 gestation
 garefowl
