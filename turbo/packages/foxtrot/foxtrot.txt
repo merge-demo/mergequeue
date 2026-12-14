@@ -1869,7 +1869,7 @@ febrific
 feloid 1
 febrile
 forrue
-farthermore
+farthermore 1
 fruiterers 1
 federacies
 febriphobia
