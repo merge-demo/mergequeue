@@ -17785,7 +17785,7 @@ braiders
 burrhead
 burrheaded
 bedcovers
-biserrate
+biserrate 1
 burrheadedness
 bogglebo
 baroneted
