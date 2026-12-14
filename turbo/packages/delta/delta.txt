@@ -3252,7 +3252,7 @@ defensively
 datiscetin
 drakefly
 dudder
-deferrable
+deferrable 1
 deferrer
 disturbative
 densen

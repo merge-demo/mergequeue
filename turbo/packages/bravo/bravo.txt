@@ -10398,7 +10398,7 @@ bagmen
 baidya 1
 bullfinch
 blankness
-berskin
+berskin 1
 blanks
 byrewoman
 boltmaking
