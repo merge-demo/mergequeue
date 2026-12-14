@@ -25404,7 +25404,7 @@ coulombic
 consummate
 commensalism
 corny
-cornic
+cornic 1
 cornice
 cuarta
 choragus
