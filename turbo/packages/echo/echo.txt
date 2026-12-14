@@ -10719,7 +10719,7 @@ enfavor
 eaver
 erasable
 enwraps
-exhumate
+exhumate 1
 exedra
 elicitory
 etherializing
