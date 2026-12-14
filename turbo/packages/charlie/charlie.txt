@@ -15828,7 +15828,7 @@ clearstoried
 crispest 1
 cascara
 commis
-cleat
+cleat 1
 cleated
 cleats
 cyclonologist
