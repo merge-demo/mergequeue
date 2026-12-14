@@ -5209,7 +5209,7 @@ guiler 1
 gripsacks
 grana
 groundsheet
-gale 1
+gale 2
 gleed 1
 greasiness
 gramophone
