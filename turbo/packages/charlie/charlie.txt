@@ -10149,7 +10149,7 @@ counterexamples
 chevrolet
 chevrolets
 chlorodized
-chevron
+chevron 1
 chiropatagium
 charioteer
 chevronwise
