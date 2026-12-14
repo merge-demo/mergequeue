@@ -9548,7 +9548,7 @@ diglots
 disenchantment
 diglottist
 duumvir
-diallists
+diallists 1
 disgruntled
 dischargers
 dignifiedly
