@@ -9142,7 +9142,7 @@ abhorring
 alky
 aristogenetic
 antroversion
-anemometric
+anemometric 1
 antacid
 alluvious
 assortative
