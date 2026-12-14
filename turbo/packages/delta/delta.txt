@@ -2305,7 +2305,7 @@ duckhunting 1
 decentralize
 dewatering
 decentralizing
-daphne
+daphne 1
 defensory
 decream
 dishwash
