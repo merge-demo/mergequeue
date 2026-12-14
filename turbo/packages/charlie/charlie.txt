@@ -9395,7 +9395,7 @@ chazan
 chazanim
 capette
 chazans
-chazanut
+chazanut 1
 chazy
 circularwise
 curtly
