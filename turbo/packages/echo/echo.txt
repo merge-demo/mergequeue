@@ -10949,7 +10949,7 @@ eupotamic
 enterocentesis
 encoignure
 elevators
-equivocalness
+equivocalness 1
 echiurid
 embrittlement
 echinus
