@@ -5036,7 +5036,7 @@ foments
 fumatory 1
 forekeel
 faithbreaker
-fragrance
+fragrance 1
 faconne
 fulmarus 1
 flapdock
