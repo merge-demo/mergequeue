@@ -11109,7 +11109,7 @@ aouellimiden
 amovable
 acronarcotic
 abatic
-amove
+amove 1
 achakzai
 amylolytic
 autochthones
