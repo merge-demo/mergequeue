@@ -11258,7 +11258,7 @@ eschewal
 ermanaric
 exterrestrial
 evaporability
-emanating
+emanating 1
 enwrapped 1
 ectoplasy
 extraversive
