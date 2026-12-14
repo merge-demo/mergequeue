@@ -7765,7 +7765,7 @@ detailism 1
 diglyph
 devisor
 decrier
-dowie
+dowie 1
 devitalizes
 drawler
 dribblers
