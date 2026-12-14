@@ -5572,7 +5572,7 @@ dependence
 desensitizes
 dependingly 1
 drouthiness
-dallack
+dallack 1
 dispersed
 dramatizable
 dolphin
