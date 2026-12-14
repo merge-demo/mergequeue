@@ -22572,7 +22572,7 @@ conking
 conn
 connaraceous
 connate
-connately
+connately 1
 connateness
 crinate
 colonizability
