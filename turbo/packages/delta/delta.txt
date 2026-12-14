@@ -14806,7 +14806,7 @@ doctor
 doctorally
 dumontite
 defensive
-deservingly
+deservingly 1
 doctorfishes
 decomponible
 demagogic
