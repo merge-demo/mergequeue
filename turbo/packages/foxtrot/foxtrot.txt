@@ -5844,7 +5844,7 @@ flidge
 farine
 fowling
 ficaries
-factorially
+factorially 1
 floatsmen
 felsobanyite
 fluff
