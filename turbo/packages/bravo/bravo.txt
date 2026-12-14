@@ -8685,7 +8685,7 @@ brachycephalies
 bottomry
 backlashed
 brule
-barhopping
+barhopping 1
 boteroll
 bimetals
 bolsters
