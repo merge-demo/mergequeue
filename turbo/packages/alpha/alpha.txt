@@ -24284,7 +24284,7 @@ autonegation
 acclaimed
 arethusa
 autonomasy
-afeard
+afeard 1
 airmen
 alliteral
 alters
