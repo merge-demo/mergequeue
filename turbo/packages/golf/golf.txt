@@ -7018,7 +7018,7 @@ goops
 gamelote
 gladioli
 greenboard
-gentil
+gentil 1
 gumshoes
 gastronomes
 glazier
