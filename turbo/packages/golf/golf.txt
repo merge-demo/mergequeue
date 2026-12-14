@@ -2848,7 +2848,7 @@ gyrate
 gustavus
 guardsman
 gipser 1
-glyptician
+glyptician 1
 grasschat
 gasser
 gasmetophytic
