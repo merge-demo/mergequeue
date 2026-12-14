@@ -3268,7 +3268,7 @@ army
 azimin
 ambassadeur
 algebraize
-acutance
+acutance 1
 anankes
 amidulin
 amyloids
