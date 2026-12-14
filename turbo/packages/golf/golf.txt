@@ -6865,7 +6865,7 @@ geaster
 glidewort
 gardinol
 galeas
-genitival
+genitival 1
 geed
 gaposises
 goniatitic
