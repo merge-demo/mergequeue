@@ -5601,7 +5601,7 @@ floatable 1
 flatuous 1
 fiords
 flickermouse
-flannelmouthed
+flannelmouthed 1
 flowery
 furbearer
 froebelist
