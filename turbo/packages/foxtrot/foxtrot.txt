@@ -2426,7 +2426,7 @@ ferling
 flemishes
 furls
 fortnightly
-fermail
+fermail 1
 fobbed
 festivities
 flavius
