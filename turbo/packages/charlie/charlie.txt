@@ -23751,7 +23751,7 @@ cera
 contraoctave
 caste
 cacophonist
-coyote
+coyote 1
 crimped
 contraplete
 cataphoretically
