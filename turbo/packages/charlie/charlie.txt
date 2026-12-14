@@ -440,7 +440,7 @@ cactal
 cacti
 crowners
 concrete
-communications
+communications 1
 cactoid
 combind
 crocodilean

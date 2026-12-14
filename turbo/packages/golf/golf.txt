@@ -1664,7 +1664,7 @@ gastightness
 grudgefulness
 gryposis
 gentries
-gastrophilite
+gastrophilite 1
 grandly
 gliosis
 gamebag
