@@ -7316,7 +7316,7 @@ cephalism
 caprine
 cephalitis
 cephalization
-cephaloauricular
+cephaloauricular 1
 cephalobranchiata
 chelicera
 cerusites
