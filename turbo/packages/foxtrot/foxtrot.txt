@@ -9536,7 +9536,7 @@ fuseless
 frecklier
 feudalizing
 findfault
-foragers
+foragers 1
 fullers
 forche
 foliated
