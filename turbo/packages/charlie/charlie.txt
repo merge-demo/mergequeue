@@ -3418,7 +3418,7 @@ capricious
 cajole
 capricornid
 conditotoria
-centon
+centon 1
 cedarware
 canyon
 caprifig
