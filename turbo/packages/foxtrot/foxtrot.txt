@@ -8550,7 +8550,7 @@ frownful
 fornaxid
 fainters
 foraminule
-featherer
+featherer 1
 frogtongue
 futurities
 fasciation
