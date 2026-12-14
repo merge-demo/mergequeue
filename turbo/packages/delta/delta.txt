@@ -3986,7 +3986,7 @@ disintensify
 duplex 1
 devitalise
 deputized
-distune
+distune 1
 delectating
 damnously
 delectus
