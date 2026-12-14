@@ -8694,7 +8694,7 @@ favellidium 1
 fortifiers
 falconiformes
 flaxwench
-fuzziness
+fuzziness 1
 frumpish
 fosset
 fid
