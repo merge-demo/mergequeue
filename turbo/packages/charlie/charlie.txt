@@ -1307,7 +1307,7 @@ calibrates
 cloison
 cryological
 catchwater
-calibrating
+calibrating 1
 calibre
 causative
 cyanohydrin
