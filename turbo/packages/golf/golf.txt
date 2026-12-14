@@ -2061,7 +2061,7 @@ gyrocompasses 1
 glottology
 guilefully
 gawgaw
-goldenseal
+goldenseal 1
 gillian
 gonopore
 governments
