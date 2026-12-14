@@ -14623,7 +14623,7 @@ arrogative 1
 acuminous
 ascidians
 antipolemist
-amenorrhoeic
+amenorrhoeic 1
 anththeridia
 andragogy
 achar
