@@ -4471,7 +4471,7 @@ gipsydom
 gugu
 galtonian
 gypsyfy
-ganoblast
+ganoblast 1
 gunshot
 generically 1
 guacimo
