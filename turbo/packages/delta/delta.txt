@@ -16392,7 +16392,7 @@ donet
 downwind
 dowp
 dowse
-defibrillative
+defibrillative 1
 dihydric
 drolled
 disarranger
