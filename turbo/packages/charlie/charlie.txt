@@ -22115,7 +22115,7 @@ clochette
 conformator
 conformed
 conformer
-coercibleness
+coercibleness 1
 cumbered
 curvate
 cotraitor
