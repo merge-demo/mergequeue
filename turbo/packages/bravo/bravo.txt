@@ -17734,7 +17734,7 @@ beknit
 burnfire
 bashaws
 buckeens
-burnish
+burnish 1
 burnishable
 brachiorrhachidian
 burnisher
