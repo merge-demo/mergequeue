@@ -4815,7 +4815,7 @@ deviative
 daily 1
 discide
 discharge
-demolition
+demolition 1
 demolitionist
 dictyosiphonaceous
 dishonest
