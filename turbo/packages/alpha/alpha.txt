@@ -6117,7 +6117,7 @@ agitators
 apteral
 autoclaving
 ablock
-agamospore
+agamospore 1
 agitatrix
 agitprops
 aglance
