@@ -1080,7 +1080,7 @@ embase
 endothelial
 embeddable
 epistolic
-echinology
+echinology 1
 elective
 edification
 exfigure
