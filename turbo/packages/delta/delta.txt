@@ -14491,7 +14491,7 @@ decolonised 1
 dewfalls
 divided
 dividends
-dividendus
+dividendus 1
 divident
 dromograph
 dividivis
