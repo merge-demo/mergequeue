@@ -5437,7 +5437,7 @@ deodorization
 displumes
 dodecafid
 deodorize
-duplexes
+duplexes 1
 deodorized
 disquiparation
 deodorizes
