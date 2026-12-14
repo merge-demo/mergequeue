@@ -1628,7 +1628,7 @@ gaminess
 greenhouses 1
 gastrocnemii
 groten
-gaffed
+gaffed 1
 granulometric
 goldarned
 gryphon
