@@ -12578,7 +12578,7 @@ crom
 citolers
 chronometers
 chronometric
-chronometrically
+chronometrically 1
 chronon
 choppily
 chronons
