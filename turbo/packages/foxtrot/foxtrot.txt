@@ -1710,7 +1710,7 @@ falsies
 fearingly
 ferineness
 fearless
-fondlike
+fondlike 1
 frangible
 fractable
 ferrament
