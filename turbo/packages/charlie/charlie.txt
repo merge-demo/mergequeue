@@ -25041,7 +25041,7 @@ circumstantiates
 cordoned
 cordoning
 cordonnet
-chere
+chere 1
 cordons
 craftmanship
 courteously
