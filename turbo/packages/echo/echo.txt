@@ -5913,7 +5913,7 @@ epicentre
 endsweep
 enharden
 eurytopicity
-exoenzymic
+exoenzymic 1
 embuskin
 ephemeron
 exclave
