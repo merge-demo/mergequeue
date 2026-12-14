@@ -23779,7 +23779,7 @@ asouth
 aerohydroplane
 amorphozoa
 asplenioid
-aposporic
+aposporic 1
 ararauna
 arpenteur
 abannition
