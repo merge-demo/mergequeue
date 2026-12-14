@@ -855,7 +855,7 @@ archegoniate
 agha
 accurse
 absconsa
-abscound
+abscound 1
 aphakia
 arbitrarily
 aftercoming
