@@ -22442,7 +22442,7 @@ antiluetin
 astrologize
 advancers
 astromancer
-astromantic
+astromantic 1
 astromeda
 apophyges
 anthropomorphize
