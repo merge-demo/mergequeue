@@ -13493,7 +13493,7 @@ disquietedness 1
 demoid
 dippable
 diatomite
-deappetizing
+deappetizing 1
 disruptive
 disruptor
 dada
