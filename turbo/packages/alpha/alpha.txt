@@ -21123,7 +21123,7 @@ ascones
 asconoid
 air
 ascophore
-alfas
+alfas 1
 aclydes
 arkoses
 anax
