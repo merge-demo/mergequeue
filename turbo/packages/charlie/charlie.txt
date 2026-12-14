@@ -20545,7 +20545,7 @@ compeering
 checkerspot
 chromatophorous
 compellable
-cheirognomy
+cheirognomy 1
 compelled
 carpogenic
 crumpling
