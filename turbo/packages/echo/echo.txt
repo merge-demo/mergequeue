@@ -1733,7 +1733,7 @@ exert
 ecdemic
 eyelet
 empaled
-ecstatic
+ecstatic 1
 exaggerates
 engining
 effeminized
