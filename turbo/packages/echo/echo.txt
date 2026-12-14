@@ -9663,7 +9663,7 @@ enters
 eustatic
 ensearcher
 espingole
-execrative
+execrative 1
 equaling
 editchar
 espino
