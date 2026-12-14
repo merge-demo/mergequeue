@@ -3799,7 +3799,7 @@ bakeout
 bauhinias
 baul
 beshear
-barrington
+barrington 1
 boreas
 burgeoning
 baulked
