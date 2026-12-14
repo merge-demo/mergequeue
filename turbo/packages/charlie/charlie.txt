@@ -28506,7 +28506,7 @@ creatureling
 creatures
 coruscant
 carapo
-creatureship
+creatureship 1
 conversibility
 coxcombess 1
 creaturize
