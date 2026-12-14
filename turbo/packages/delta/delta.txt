@@ -3432,7 +3432,7 @@ draconid
 deflore
 dubash
 disgarland
-damnosa
+damnosa 1
 deflowered
 deflowerer
 dumpcart
