@@ -10895,7 +10895,7 @@ diapir
 dispondaic
 dazzlement
 dannock
-disaccomodate
+disaccomodate 1
 dromons 1
 dobsonflies
 droplike
