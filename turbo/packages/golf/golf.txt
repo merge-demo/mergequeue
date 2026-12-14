@@ -8637,7 +8637,7 @@ genethliacs
 gentlemanly
 grapnel
 geopony
-gossipping
+gossipping 1
 gerb
 grappled
 greekist
