@@ -10802,7 +10802,7 @@ dapples
 deposable
 deificatory
 direful
-direfully
+direfully 1
 disadvantage
 dirempt
 direness
