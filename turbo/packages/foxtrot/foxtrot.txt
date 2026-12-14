@@ -9225,7 +9225,7 @@ fiz
 floccus
 flaite
 ficin
-feminate
+feminate 1
 fissioning
 flopped
 flagellum
