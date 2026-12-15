@@ -15508,7 +15508,7 @@ decomposite 1
 decrew
 doni
 deliquesced
-disaffection
+disaffection 1
 disintegrationist
 duckies
 derobe
