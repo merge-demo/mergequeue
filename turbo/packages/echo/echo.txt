@@ -5106,7 +5106,7 @@ elfins
 evanishment
 endoconidia
 edificate
-epiplanktonic
+epiplanktonic 1
 encrustment
 ember
 elaeoblast
