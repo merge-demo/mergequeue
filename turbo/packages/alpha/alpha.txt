@@ -3895,7 +3895,7 @@ adjectional
 antireductive
 anastatica
 anteverts
-autoactivation
+autoactivation 1
 adjectives
 acetine
 anagogy
