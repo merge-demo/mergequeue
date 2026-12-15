@@ -6037,7 +6037,7 @@ botaniser
 bemurmure
 bemurmuring
 bittier
-bemuses
+bemuses 1
 bol
 ballmine
 belswagger
