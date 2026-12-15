@@ -12596,7 +12596,7 @@ emeus
 entorganism
 elephantidae
 epiphysitis
-equiaxial
+equiaxial 1
 epexegeses
 exodic
 equipped
