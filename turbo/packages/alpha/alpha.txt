@@ -19694,7 +19694,7 @@ aerobacteriological
 alfarga
 aristate
 ascesis
-alertness
+alertness 1
 aristeia
 acetanilide
 aristocracy
