@@ -11008,7 +11008,7 @@ emolliate
 emption
 eclectism 1
 eurite
-exorbitation
+exorbitation 1
 ethered
 echinostomatidae
 elemol
