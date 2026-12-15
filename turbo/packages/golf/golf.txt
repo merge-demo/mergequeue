@@ -3968,7 +3968,7 @@ gastrological
 gems
 giggliest
 geds
-genospecies
+genospecies 1
 gynecocratical
 guano
 guardage
