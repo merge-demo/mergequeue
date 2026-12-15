@@ -25131,7 +25131,7 @@ asterial
 antiascetic 1
 affirmers
 amphotericin
-afflux
+afflux 1
 advective
 archarios
 anthidium
