@@ -342,7 +342,7 @@ festoon
 fricandelle
 fructification
 francisc 1
-fearsomely
+fearsomely 1
 forkful
 fixers
 failingness
