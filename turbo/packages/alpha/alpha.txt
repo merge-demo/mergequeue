@@ -10742,7 +10742,7 @@ anthropoid
 araru
 abrazo
 aethalium
-amins
+amins 1
 anacrusis
 amyotonia
 appendicious
