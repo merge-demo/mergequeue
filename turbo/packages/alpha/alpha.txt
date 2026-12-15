@@ -6865,7 +6865,7 @@ antiagglutinative
 antu
 albacora
 adularias
-airn
+airn 1
 autoskeleton
 annalize
 anthropomorphical
