@@ -6985,7 +6985,7 @@ besmouch
 bloodying
 bacteritic
 besmudge
-batful
+batful 1
 burliness
 beamless
 bronzite
