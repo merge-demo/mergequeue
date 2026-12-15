@@ -2352,7 +2352,7 @@ dielike
 databases
 dissociant
 decadally
-devocalising
+devocalising 1
 decessit
 daikon
 doctorfish
