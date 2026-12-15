@@ -8613,7 +8613,7 @@ donatio
 diapophysis
 decigramme
 dystaxia
-diapsida
+diapsida 1
 dyskinetic
 deathin
 dyarchy
