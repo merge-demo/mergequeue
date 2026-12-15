@@ -228,7 +228,7 @@ gaudsman 1
 goldcup 1
 glagolitsa
 greys
-gooks
+gooks 1
 gravelstone
 gags
 gonoecium
