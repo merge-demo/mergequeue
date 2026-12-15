@@ -9881,7 +9881,7 @@ equivalency
 encodes
 enodally 1
 encave
-electrotelethermometer
+electrotelethermometer 1
 editorial
 eugenicist 1
 esthiomene
