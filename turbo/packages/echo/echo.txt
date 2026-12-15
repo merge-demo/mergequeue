@@ -2477,7 +2477,7 @@ empanelment
 electrohemostasis
 endearing
 eburnation
-ebony
+ebony 1
 epicleses
 enterochromaffin
 endexines
