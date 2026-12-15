@@ -14228,7 +14228,7 @@ canhoop
 circumintestinal
 circumjacence
 correspondential
-circumjacency
+circumjacency 1
 circumjovial
 circumlitio
 circumlittoral
