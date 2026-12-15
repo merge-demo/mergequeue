@@ -5142,7 +5142,7 @@ glaucophanite
 goldcrest
 gymnosperm
 gimpiest
-gobbets
+gobbets 1
 gundogs
 guerdon
 gammick
