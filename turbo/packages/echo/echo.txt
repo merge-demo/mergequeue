@@ -9600,7 +9600,7 @@ enterohemorrhage
 esophagalgia
 esophagean
 elasticity
-esophago
+esophago 1
 esophagogastroscopy
 esophagometer
 emotionalized 1
