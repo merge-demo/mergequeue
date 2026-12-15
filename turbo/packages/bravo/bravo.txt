@@ -4182,7 +4182,7 @@ beatifies
 bigbloom
 batholite
 bouchees 1
-beatitude
+beatitude 1
 bandel
 bestially
 boxroom
