@@ -3916,7 +3916,7 @@ electrogalvanize
 emmetropy
 equationally
 endplates 1
-enanthem
+enanthem 1
 emmett
 existentialism
 explicitly
