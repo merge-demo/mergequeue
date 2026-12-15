@@ -1102,7 +1102,7 @@ amatrice
 anythingarianism
 automat
 alablaster
-asymptotic
+asymptotic 1
 abutilon
 apomorphine
 artilleryship
