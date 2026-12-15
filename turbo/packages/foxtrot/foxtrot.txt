@@ -3473,7 +3473,7 @@ fighting
 formboard
 figo
 foraminifer
-favillae
+favillae 1
 fumaroid
 figshell
 flankard
