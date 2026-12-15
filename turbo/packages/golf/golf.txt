@@ -5453,7 +5453,7 @@ galvanocontractility
 grotesques 1
 girsle
 gonfanon
-gallah
+gallah 1
 gluing
 gladful
 goethite
