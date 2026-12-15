@@ -10522,7 +10522,7 @@ gratiola 1
 gibs
 gulix
 grallic
-galeorchis
+galeorchis 1
 gilly
 gashest
 gadsbodikins

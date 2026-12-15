@@ -23678,7 +23678,7 @@ countableness
 contracyclical
 contractable
 contractant
-contractedly
+contractedly 1
 contractedness
 carbolise
 contractility
