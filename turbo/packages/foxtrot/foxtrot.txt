@@ -6255,7 +6255,7 @@ flamefish
 fluidified
 fluoarsenate
 ferromagnet
-fedoras
+fedoras 1
 flatfooting
 fustigation
 fearing
