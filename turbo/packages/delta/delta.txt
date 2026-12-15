@@ -1009,7 +1009,7 @@ daneball
 disruptions
 deformeter
 dumbed 1
-digest
+digest 1
 descrying
 daffling
 dolorimetric
