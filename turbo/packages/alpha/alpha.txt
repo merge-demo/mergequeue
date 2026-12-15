@@ -596,7 +596,7 @@ anatomical
 amynodont 1
 abococket
 abode
-aryballus
+aryballus 1
 auricularly
 archbishoprics
 autoeducation
