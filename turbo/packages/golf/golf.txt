@@ -6533,7 +6533,7 @@ gymnasia 1
 groundage
 groundably
 gospelmonger
-gallivat
+gallivat 1
 glycogenosis
 ghis
 gunster
