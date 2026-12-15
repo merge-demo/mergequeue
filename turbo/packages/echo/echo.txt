@@ -7019,7 +7019,7 @@ exchequers
 enterocoela
 exocoetus
 eyeglass
-eggfruit
+eggfruit 1
 enpia
 equalist
 elastomer
