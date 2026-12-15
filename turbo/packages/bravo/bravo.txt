@@ -6578,7 +6578,7 @@ beetlers
 bacharach
 bukh
 bodyplate
-beant
+beant 1
 bereaves
 boninesses
 boastings
