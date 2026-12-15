@@ -228,7 +228,7 @@ decemlocular 1
 dripless
 drukpa
 daftberry
-dusty
+dusty 1
 denticate
 dojos
 dorstenia
