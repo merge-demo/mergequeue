@@ -5411,7 +5411,7 @@ denudating
 disordained
 discanter
 deltidial
-dissolves
+dissolves 1
 diplomatics
 disc
 dermolysis
