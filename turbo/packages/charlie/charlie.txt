@@ -21468,7 +21468,7 @@ calybite
 conclusum
 caseful 1
 chapellage
-concoagulate
+concoagulate 1
 congestions
 cannibality
 cachexia
