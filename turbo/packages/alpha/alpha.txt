@@ -7430,7 +7430,7 @@ amvis
 apteryx
 autobahn
 albiness
-affere
+affere 1
 adipose
 argyroneta
 albinic
