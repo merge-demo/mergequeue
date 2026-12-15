@@ -25908,7 +25908,7 @@ corsets
 chopboat
 corsy
 corsican
-chyak
+chyak 1
 chokered
 circumscribes
 corsite
