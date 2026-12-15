@@ -14542,7 +14542,7 @@ cosmologic
 choppy
 cassette
 cistercianism
-cisternae
+cisternae 1
 cisternal
 cornier
 compotier
