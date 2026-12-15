@@ -11856,7 +11856,7 @@ evanescent
 eucre
 econometric
 epiphytically
-everwhich
+everwhich 1
 eparchate
 enfranchisement
 embowing
