@@ -7600,7 +7600,7 @@ freezable
 fervors
 forril
 festino
-fatalize
+fatalize 1
 fossula
 flippance
 ferroglass
