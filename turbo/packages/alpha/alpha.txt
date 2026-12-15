@@ -5342,7 +5342,7 @@ afflicter
 afflicting
 afflictingly
 abranchian
-ambulante
+ambulante 1
 archoplasm
 agranulocytosis
 acceder
