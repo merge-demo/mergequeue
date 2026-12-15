@@ -22161,7 +22161,7 @@ allokurtic
 astheny
 achroacyte
 ambitionless
-abjudge
+abjudge 1
 argute
 acromegalies
 antebrachium
