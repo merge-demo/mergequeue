@@ -10822,7 +10822,7 @@ eupatrids
 eluent
 escapees
 electrocuting
-execrates
+execrates 1
 etherealising
 eupepticity
 eelfish
