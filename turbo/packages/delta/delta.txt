@@ -6691,7 +6691,7 @@ dubonnets
 decalcification
 desiderable
 diascopy
-deadhead
+deadhead 1
 desiderata
 debagged
 digamists
