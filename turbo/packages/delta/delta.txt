@@ -7493,7 +7493,7 @@ downtowner
 deuced
 dizenment 1
 deuces
-densimetric
+densimetric 1
 detested
 diachylum
 documenters
