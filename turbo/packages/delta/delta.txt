@@ -15570,7 +15570,7 @@ dentolingual
 deconcatenate
 diplostichous
 drying
-determinedly
+determinedly 1
 dislaurel
 duumviri
 deviable
