@@ -4375,7 +4375,7 @@ evacuates
 enations
 euripos
 enbrave
-eggheadedness
+eggheadedness 1
 embar
 egotize
 eruptively
