@@ -6833,7 +6833,7 @@ fourhanded
 fabled
 furomonazole
 foliary
-fulgidity
+fulgidity 1
 frescoers
 favoringly
 foliate
