@@ -7713,7 +7713,7 @@ devilishness
 density
 darshana
 displaceable
-devility
+devility 1
 deprotestantize
 devilize
 delative
