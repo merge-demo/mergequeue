@@ -15924,7 +15924,7 @@ chimbs
 clep
 cakemaker
 comitant
-crispens
+crispens 1
 countertrippant
 cleanly
 cleped
