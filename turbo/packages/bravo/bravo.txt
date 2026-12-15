@@ -12621,7 +12621,7 @@ bronchocele
 blackguards
 beatniks
 bagels
-baguets
+baguets 1
 beleaguerment
 bodeful
 bulged
