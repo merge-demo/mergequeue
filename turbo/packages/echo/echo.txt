@@ -10305,7 +10305,7 @@ energising 1
 expendable
 equipostile
 epifocal
-exosmic
+exosmic 1
 extemporise
 exaggerative
 eupomatiaceae
