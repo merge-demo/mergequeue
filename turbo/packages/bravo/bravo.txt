@@ -12902,7 +12902,7 @@ babassus
 burdenable
 birle
 bungmaker
-babka
+babka 1
 bump
 bursectomy
 brachigerous
