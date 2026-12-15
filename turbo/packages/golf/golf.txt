@@ -8069,7 +8069,7 @@ guttulae
 geminiflorous 1
 gruffness 1
 gravels
-gasify
+gasify 1
 glenoidal
 granitiform
 geomancer
