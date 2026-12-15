@@ -15729,7 +15729,7 @@ disyntheme 1
 disorientate
 dater
 drubbly
-dicyanine
+dicyanine 1
 dogshore
 dorm
 donec
