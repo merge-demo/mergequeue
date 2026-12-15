@@ -2410,7 +2410,7 @@ decimalism
 dueling
 distinguishingly 1
 dorize
-decimalization
+decimalization 1
 displeases
 decimalizes
 dehiscent
