@@ -19957,7 +19957,7 @@ commandingly
 commandingness
 commandite
 commandless
-cruentate
+cruentate 1
 cyp 1
 coruler
 crepidoma
