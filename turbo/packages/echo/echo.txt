@@ -9878,7 +9878,7 @@ excludingly
 eden
 enstatite
 equivalency
-encodes
+encodes 1
 enodally 1
 encave
 electrotelethermometer
