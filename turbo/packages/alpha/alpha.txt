@@ -9238,7 +9238,7 @@ alnaschar
 aposiopestic
 astracism
 awest 1
-alethic
+alethic 1
 authenticating
 alnicoes
 alnilam
