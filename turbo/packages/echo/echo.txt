@@ -8861,7 +8861,7 @@ ecuelling
 epitheloid 1
 enkernel
 ecospecifically
-expressivity
+expressivity 1
 esthesiometer
 eremuri
 ethnoflora
