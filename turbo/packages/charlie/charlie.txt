@@ -23760,7 +23760,7 @@ cherogril
 carbure
 carbonometry
 contrapolarization
-cytopenia
+cytopenia 1
 contrapose
 contraposed
 clinospore
