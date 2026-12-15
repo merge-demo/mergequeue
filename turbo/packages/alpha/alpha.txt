@@ -16662,7 +16662,7 @@ aperea
 aperient
 aperients
 autonomies
-aperiodically
+aperiodically 1
 ambulanced
 average
 aperiodicity
