@@ -21390,7 +21390,7 @@ auriculate
 asyngamy
 antiabrin
 analyzing
-asyntactic
+asyntactic 1
 anglophilism
 adesmy
 alkalization
