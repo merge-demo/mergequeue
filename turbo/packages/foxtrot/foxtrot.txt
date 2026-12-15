@@ -7865,7 +7865,7 @@ foreran
 fascination
 foretalking
 funiculate
-forereckon
+forereckon 1
 foredates
 forerun
 fname
