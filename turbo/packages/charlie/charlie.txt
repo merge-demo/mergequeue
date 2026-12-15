@@ -18214,7 +18214,7 @@ cofane
 conflagrator
 cutlery 1
 cofeature
-coferment
+coferment 1
 collenchyme
 colchicine
 centrolineal
