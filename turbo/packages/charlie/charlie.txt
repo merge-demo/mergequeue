@@ -4229,7 +4229,7 @@ constitutiveness
 coronated
 carecloth
 cadetcy
-cared
+cared 1
 careens 1
 career
 cholanic
