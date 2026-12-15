@@ -2014,7 +2014,7 @@ dysphasia 1
 dictation
 dacryocele
 decadrachma
-decadrachmae
+decadrachmae 1
 dourer
 dimorphic
 desugars
