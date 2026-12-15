@@ -2616,7 +2616,7 @@ glidder
 gibbetting
 geomorphist
 gypsyweed
-gramma
+gramma 1
 gonocalyx 1
 galores
 grayware
