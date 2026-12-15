@@ -5364,7 +5364,7 @@ biweekly 1
 berglet
 ballogan
 begrown
-begrudge
+begrudge 1
 boggishness
 branchiopodous
 biographical
