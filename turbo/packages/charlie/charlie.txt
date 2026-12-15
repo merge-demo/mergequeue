@@ -19244,7 +19244,7 @@ crista
 ceviches
 colodyspepsia
 cuidado
-closefitting
+closefitting 1
 conjugably
 colog
 choel
