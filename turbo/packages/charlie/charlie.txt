@@ -26032,7 +26032,7 @@ cosegment
 chimesmaster
 coseiest
 coadjutive
-coseism
+coseism 1
 coseismal
 cradletime 1
 citied
