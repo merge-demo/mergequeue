@@ -10254,7 +10254,7 @@ defunctive
 dioctahedral
 dextroses
 dioctophyme
-deave
+deave 1
 defaulting
 diodontidae
 dioecy
