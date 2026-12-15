@@ -8197,7 +8197,7 @@ algophilist
 albuminolysis
 acetonylacetone
 algophobia
-algor
+algor 1
 alienor 1
 adynamias
 absorptive
