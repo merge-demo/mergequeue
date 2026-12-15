@@ -11021,7 +11021,7 @@ autosled
 arbitre
 amoraim
 antidivorce
-amoral
+amoral 1
 arresters
 amoralist
 australians
