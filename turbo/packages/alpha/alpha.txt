@@ -22459,7 +22459,7 @@ astrometric
 astronaut
 apollinian
 asmodeus
-astronavigator
+astronavigator 1
 anodynic
 astronomy
 analgen
