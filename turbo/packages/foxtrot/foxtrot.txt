@@ -2370,7 +2370,7 @@ feres
 fatherlands
 floatstone
 flytings
-fegs
+fegs 1
 frolicky
 favoritism
 ferforth
