@@ -6383,7 +6383,7 @@ derog
 demeanour
 doronicum
 despond
-derogate
+derogate 1
 denuclearization
 derogates
 diglyceride
