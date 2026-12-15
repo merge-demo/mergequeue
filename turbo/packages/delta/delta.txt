@@ -3502,7 +3502,7 @@ deformability
 disknow
 distomum
 demographical
-deformable
+deformable 1
 darkey
 deformation
 dreadfuls
