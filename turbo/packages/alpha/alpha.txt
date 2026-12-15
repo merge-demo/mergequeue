@@ -7634,7 +7634,7 @@ asylum 1
 arrhythmical
 alchemy
 angiomata
-alchemic
+alchemic 1
 antiviral
 alchemies
 actinozoal
