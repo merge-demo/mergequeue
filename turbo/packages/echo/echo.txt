@@ -3330,7 +3330,7 @@ enteralgia
 epicnemial
 elaeodendron
 executions
-euphroe
+euphroe 1
 equiangular
 emphemeralness 1
 expensefully
