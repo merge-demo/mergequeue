@@ -5099,7 +5099,7 @@ beflannel
 baralipton
 bureaucrat
 beflap 1
-beclamour
+beclamour 1
 beflea
 bream
 brainier
