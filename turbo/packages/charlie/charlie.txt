@@ -14489,7 +14489,7 @@ checkrail
 cephaloplegic
 ciseaux
 courante
-cising
+cising 1
 cisium
 cisjurane
 cisleithan
