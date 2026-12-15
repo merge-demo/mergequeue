@@ -5135,7 +5135,7 @@ budworm
 before
 biotic
 boomorah
-blende
+blende 1
 broadside
 beggarer
 boorishness 1
