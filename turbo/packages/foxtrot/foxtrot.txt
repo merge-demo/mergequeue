@@ -11569,7 +11569,7 @@ fingerspin 1
 feedback
 fain
 friskful
-flytier
+flytier 1
 fulmar
 futhermore
 finnickiest
