@@ -12501,7 +12501,7 @@ chromoscopy
 capacitances
 coobah
 chromosomally
-celoscope
+celoscope 1
 cornercap
 collophore
 chromospheric
