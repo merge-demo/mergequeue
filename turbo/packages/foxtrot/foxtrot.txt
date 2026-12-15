@@ -10939,7 +10939,7 @@ flexure
 field 1
 fetal
 floorage
-francs
+francs 1
 firedamp
 fulminurate
 fulness
