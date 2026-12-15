@@ -17052,7 +17052,7 @@ coimplicant
 catechetically
 confervalike
 checkup 1
-coacher
+coacher 1
 counterdistinction
 conventually
 coaches
