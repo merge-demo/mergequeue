@@ -7544,7 +7544,7 @@ albuminoid
 abstract
 aurifying
 albuminometer
-acrostolium 1
+acrostolium 2
 alepot
 alloplasm
 alodiaries
