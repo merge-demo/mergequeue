@@ -19052,7 +19052,7 @@ adhering
 airmailed
 archon
 archonship
-abhorrence
+abhorrence 1
 arosaguntacook
 archonships
 appropriators
