@@ -6314,7 +6314,7 @@ euchred
 expiatory
 ensphered
 eyespot
-enseal
+enseal 1
 estancias
 extrovertish
 enseated
