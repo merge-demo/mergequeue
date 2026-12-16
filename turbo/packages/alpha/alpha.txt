@@ -4782,7 +4782,7 @@ aftermath
 adenochondroma
 asterionella
 acarology
-autopathic
+autopathic 1
 anaretic
 antihum 1
 aorists
