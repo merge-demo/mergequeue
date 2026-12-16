@@ -8334,7 +8334,7 @@ cohered
 chalons
 coronograph
 chalot
-chaloupe
+chaloupe 1
 cowpunch
 chaluka
 catacrotic

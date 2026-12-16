@@ -22993,7 +22993,7 @@ apocynaceae
 admirative
 awls
 amoebocyte
-affectless
+affectless 1
 aphonics
 atrociously
 abysmally
