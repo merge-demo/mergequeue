@@ -3462,7 +3462,7 @@ bovine
 basts
 banuyo
 basural
-bovarism
+bovarism 1
 basuto
 bancos
 buphaga
