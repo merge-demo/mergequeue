@@ -981,7 +981,7 @@ brassards
 betook
 brooming
 bronchoscopically
-banishment
+banishment 1
 bindle
 bahoe
 biotype
