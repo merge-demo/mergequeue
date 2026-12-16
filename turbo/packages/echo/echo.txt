@@ -2119,7 +2119,7 @@ elastivity
 eleusine
 exuberancy
 externat
-epipubes
+epipubes 1
 equiangle
 elastomers
 elastose
