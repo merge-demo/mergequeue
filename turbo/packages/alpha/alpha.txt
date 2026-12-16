@@ -3259,7 +3259,7 @@ armagnacs
 acupuncturing
 antivenomous
 acupuncturist
-acus
+acus 1
 atrabile
 anisotropism
 atresy
