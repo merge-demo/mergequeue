@@ -8965,7 +8965,7 @@ charioting
 chariotman
 collegiately
 chondri
-chaplaincy
+chaplaincy 1
 chalchihuitl
 cryptal
 countersignature
