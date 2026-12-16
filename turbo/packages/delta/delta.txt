@@ -11048,7 +11048,7 @@ drakonite
 disapprovals
 demagog
 disapproves
-delousing
+delousing 1
 disillusioned
 doppelkummel
 demonetisation
