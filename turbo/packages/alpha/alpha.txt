@@ -14836,7 +14836,7 @@ amperes
 antichlorine
 aminoplastic
 avowers
-antichloristic
+antichloristic 1
 adactylism
 antichlorotic
 abscissae
