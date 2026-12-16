@@ -6824,7 +6824,7 @@ florula 1
 fragmentizer 1
 foretold
 fasces
-fructifier
+fructifier 1
 foliaged 1
 fustigator
 fussify
