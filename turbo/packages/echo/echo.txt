@@ -13718,7 +13718,7 @@ equiaxe
 ergocalciferol
 externs
 endothelioblastoma
-exhaustedness
+exhaustedness 1
 eclats
 elocular
 ecologies
