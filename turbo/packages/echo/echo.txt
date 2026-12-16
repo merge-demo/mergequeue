@@ -772,7 +772,7 @@ ecoute
 exscinding
 eurypylous
 ecphonema
-emotes
+emotes 1
 echinal
 euomphalid
 egger
