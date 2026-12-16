@@ -19564,7 +19564,7 @@ cobblestones
 cankerous
 cos
 columbiferous
-costula
+costula 1
 chronanagram
 columbiformes
 condemned
