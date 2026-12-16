@@ -4550,7 +4550,7 @@ dibranchiate
 demilitarized
 dentaliidae
 disselboom
-demiliterate
+demiliterate 1
 deflectional
 despotical
 demilustre
