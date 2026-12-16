@@ -24804,7 +24804,7 @@ avions
 aftergood
 affair
 adieux
-avirulence
+avirulence 1
 automaton
 algolagny
 anxious
