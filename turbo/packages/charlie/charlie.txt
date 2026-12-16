@@ -28777,7 +28777,7 @@ circulator 1
 crescentader
 cleaving
 crescented
-clocked
+clocked 1
 compensate
 coacervated
 crescentiform
