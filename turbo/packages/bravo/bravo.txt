@@ -17745,7 +17745,7 @@ brontometer
 burnishing
 bellies
 bede 1
-baneberries
+baneberries 1
 bejumbled
 burnoosed
 burnoused
