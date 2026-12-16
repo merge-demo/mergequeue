@@ -14393,7 +14393,7 @@ divast
 dip
 divebomb
 dogmatists
-divellent
+divellent 1
 dypnone
 downstage
 dorsoapical
