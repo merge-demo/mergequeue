@@ -17872,7 +17872,7 @@ desubstantialize
 dialogist
 dunst
 dezincing
-dudism
+dudism 1
 diaconicum 1
 deft
 defilement
