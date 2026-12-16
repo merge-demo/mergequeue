@@ -2008,7 +2008,7 @@ bronchoscopy
 brachydactyl
 byplace
 bulbous
-bombard
+bombard 1
 ballocks
 basilicas
 bangkok
