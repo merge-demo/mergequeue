@@ -45,7 +45,7 @@ edging
 eardropper
 euchromosome
 earflap
-expender
+expender 1
 enzyms
 excites
 eugregarinida
