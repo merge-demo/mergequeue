@@ -10362,7 +10362,7 @@ gynic
 gallops
 gonidiospore
 gastrothecal 1
-gnashing
+gnashing 1
 gothonic
 galactosamine
 gardenly
