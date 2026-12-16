@@ -18200,7 +18200,7 @@ collectiveness
 coexerted
 cheeked
 coexerts
-coexistence
+coexistence 1
 coexisting
 coexpand
 coexperiencer
