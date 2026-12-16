@@ -8625,7 +8625,7 @@ aspiringness 1
 aegean
 anta
 allegiance
-allegiancy
+allegiancy 1
 apodeipna
 apoharmine
 aqueduct
