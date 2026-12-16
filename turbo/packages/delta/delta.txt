@@ -2261,7 +2261,7 @@ demnition
 decemcostate
 dyewoods
 decemfoliate
-decempedal
+decempedal 1
 dousers
 dominiums
 decemplex
