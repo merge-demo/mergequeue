@@ -6082,7 +6082,7 @@ bhd
 benzalacetone
 barricader
 bend
-bub
+bub 1
 bendee
 bullwhips
 beamier
