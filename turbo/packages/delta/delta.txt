@@ -18271,7 +18271,7 @@ distream
 dorsimedian
 dunitic
 disputant
-deanery
+deanery 1
 diagrammeter
 dinaric
 dogged 1
