@@ -2017,7 +2017,7 @@ decadrachma
 decadrachmae
 dourer
 dimorphic
-desugars
+desugars 1
 decaedron
 decaffeinate
 depicted
