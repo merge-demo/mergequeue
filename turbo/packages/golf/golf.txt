@@ -10037,7 +10037,7 @@ geomancies
 gambang
 gangliac
 gleans
-geometrised
+geometrised 1
 gazebos
 glaistig
 gammation
