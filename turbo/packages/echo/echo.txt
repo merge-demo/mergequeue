@@ -7707,7 +7707,7 @@ explainingly
 epeirogeny
 equilibration
 ecostate
-expendability
+expendability 1
 extrapopular
 epidemiologic
 emulsified
