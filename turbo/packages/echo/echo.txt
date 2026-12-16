@@ -9268,7 +9268,7 @@ errants
 espinette
 erratas
 erratic
-erratically
+erratically 1
 enantiomorphic
 elite
 explosible
