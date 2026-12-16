@@ -11147,7 +11147,7 @@ egocerus
 expatriation
 embroiderer
 exiguousness
-engroove
+engroove 1
 ensiform
 extractibility
 ectatic
