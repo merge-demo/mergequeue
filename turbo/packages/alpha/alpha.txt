@@ -5586,7 +5586,7 @@ acetylcholinic
 almagests
 appalachia
 aftershocks
-aftersound
+aftersound 1
 anterevolutional
 afterspring
 anatron
