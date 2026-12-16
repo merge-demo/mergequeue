@@ -12713,7 +12713,7 @@ chukchi
 chukka
 centerboards
 chukkar
-chukker
+chukker 1
 chulha
 concionary
 chamaesaura
