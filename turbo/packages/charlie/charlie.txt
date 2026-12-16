@@ -4151,7 +4151,7 @@ chronologists
 cardiogram
 cardiographer
 coinsurer
-cardiographic
+cardiographic 1
 cardiographies
 cardiohepatic
 cardioid
