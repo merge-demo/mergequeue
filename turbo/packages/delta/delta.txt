@@ -5551,7 +5551,7 @@ demicolumn
 diffusionism
 dihydrogen
 disproven
-depascent
+depascent 1
 debilitation
 disrepute
 depatriate
