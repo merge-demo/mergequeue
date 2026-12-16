@@ -8292,7 +8292,7 @@ fraps
 foxglove
 ferrule
 fosterage
-faultiness
+faultiness 1
 fishling
 futilize
 freestyler
