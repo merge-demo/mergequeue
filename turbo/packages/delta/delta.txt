@@ -5768,7 +5768,7 @@ deponing
 distributee 1
 doodler
 dewormed
-depopulation
+depopulation 1
 denitrize
 dowve
 disimitation
