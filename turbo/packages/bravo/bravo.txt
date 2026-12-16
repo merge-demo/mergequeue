@@ -15532,7 +15532,7 @@ bakery
 bibliopegistic
 bringers
 bringeth
-brushiness
+brushiness 1
 botanophilist
 brynhild
 burn
