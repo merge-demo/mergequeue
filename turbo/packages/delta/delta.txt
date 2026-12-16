@@ -3255,7 +3255,7 @@ dudder
 deferrable
 deferrer
 disturbative
-densen
+densen 1
 decentralized
 deferrized
 disauthenticate
