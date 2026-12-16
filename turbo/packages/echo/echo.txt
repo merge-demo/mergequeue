@@ -3974,7 +3974,7 @@ enfamish
 ecumene
 emparchment
 exaltative
-enruin
+enruin 1
 expiations 1
 embarrassingly
 edictum
