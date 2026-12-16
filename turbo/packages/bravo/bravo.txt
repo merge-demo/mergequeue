@@ -142,7 +142,7 @@ bacin
 byronize
 bourne
 banister
-basidiocarp
+basidiocarp 1
 biocoenosis
 beeheaded
 beachcomb
