@@ -3944,7 +3944,7 @@ delayable
 depersonalised
 demes 1
 delayer
-delayful
+delayful 1
 dooli
 decanate
 devitalisation
