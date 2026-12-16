@@ -4763,7 +4763,7 @@ gaullist
 gotta
 gomeril
 galleta
-genarch
+genarch 1
 glar
 gypsy
 givingness
