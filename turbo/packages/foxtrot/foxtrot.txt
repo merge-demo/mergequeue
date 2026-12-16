@@ -4345,7 +4345,7 @@ firns
 freespac
 fleshings
 formicivora
-fawned
+fawned 1
 ficiform
 fermi
 fieriest
