@@ -6783,7 +6783,7 @@ feretory
 fourling
 ferryman
 farfal
-foreigns
+foreigns 1
 furriness
 formaldoxime
 forethink
