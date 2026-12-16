@@ -4241,7 +4241,7 @@ eumeristic
 elixate
 expendible
 expressways
-equidiagonal
+equidiagonal 1
 enwrapment
 escutcheons
 experiment
