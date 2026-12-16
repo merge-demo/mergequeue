@@ -14195,7 +14195,7 @@ endlong
 epicycles
 elong
 extraliminal
-equidistance
+equidistance 1
 exuscitate
 enlists
 effecters
