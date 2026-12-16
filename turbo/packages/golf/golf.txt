@@ -962,7 +962,7 @@ gamophagy
 glomeruli 1
 gunarchy
 graptolite
-glist
+glist 1
 genomic
 gamostele
 glottogony
