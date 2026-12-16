@@ -19698,7 +19698,7 @@ alertness
 aristeia
 acetanilide
 aristocracy
-aristocraticalness
+aristocraticalness 1
 allometric
 alphyn
 aggregates
