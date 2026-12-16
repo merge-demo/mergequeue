@@ -20750,7 +20750,7 @@ augmenting
 acquitment
 altitonant
 agaroid
-artifactually
+artifactually 1
 ascents
 artifex
 activates
