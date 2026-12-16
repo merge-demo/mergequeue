@@ -18732,7 +18732,7 @@ conquistador
 colatitude
 colazione
 colberter
-colbertine
+colbertine 1
 colascioni
 corinthianism
 carabini
