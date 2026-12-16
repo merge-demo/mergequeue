@@ -5607,7 +5607,7 @@ achromatium
 afterthought
 afterthoughts
 afterthrift
-apastron
+apastron 1
 armil
 anchoritically
 apii
