@@ -842,7 +842,7 @@ carburation
 capitulatory
 cainite
 charbroils
-cainitic
+cainitic 1
 cayos
 caique
 chromogram
