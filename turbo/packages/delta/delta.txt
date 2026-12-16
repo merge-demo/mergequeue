@@ -8289,7 +8289,7 @@ dracontian
 dispossess
 droob
 dissimile
-disinvigorate
+disinvigorate 1
 defocus
 dermatopathia
 disfavouring
