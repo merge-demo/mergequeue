@@ -16207,7 +16207,7 @@ cathedratical
 counterreligion
 cline
 clines
-caudexes
+caudexes 1
 clinger
 crankness
 clingfishes
