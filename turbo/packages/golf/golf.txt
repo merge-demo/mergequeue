@@ -6096,7 +6096,7 @@ gnathostomata
 gastrocnemial 1
 gypsography
 gph
-gnats
+gnats 1
 glutaeous
 gorbit
 guttie
