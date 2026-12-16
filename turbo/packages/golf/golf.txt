@@ -3915,7 +3915,7 @@ glarily
 galeoid
 gravidae
 goral
-goslet
+goslet 1
 glossem
 geminated
 glens
