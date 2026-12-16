@@ -12013,7 +12013,7 @@ enforceability
 enamelled
 exclusivistic
 exclusivity
-effluents
+effluents 1
 excogitated
 emigrator
 excogitator
