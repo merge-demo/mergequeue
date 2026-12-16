@@ -16477,7 +16477,7 @@ brushful
 barbouillage
 bluenoser
 bloodshotten
-bendys
+bendys 1
 brewster
 beggable
 besmell
