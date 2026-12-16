@@ -27293,7 +27293,7 @@ countryside
 countryward 1
 cutworms
 countrywoman
-clap
+clap 1
 countrywomen
 chymification
 countship
