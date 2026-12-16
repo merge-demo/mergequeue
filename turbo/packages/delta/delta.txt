@@ -2134,7 +2134,7 @@ decanes
 diabolify
 dogmeat
 decangular
-daedalus
+daedalus 1
 dikdik
 decently
 decanonize
