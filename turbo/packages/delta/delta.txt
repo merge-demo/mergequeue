@@ -10146,7 +10146,7 @@ diverticulate
 diploblastic
 defogging
 downy 1
-deuteranomal
+deuteranomal 1
 dasypaedes
 doater
 dinged

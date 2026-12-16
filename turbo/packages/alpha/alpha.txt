@@ -14277,7 +14277,7 @@ asepticize
 argilliferous
 aptitudinal
 anterosuperior
-antesternal
+antesternal 1
 antesuperior
 arboretums
 aviators 1
