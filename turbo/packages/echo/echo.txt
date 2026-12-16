@@ -10553,7 +10553,7 @@ elevates
 excursionary
 egged
 ethylenic
-ephectic
+ephectic 1
 eckehart
 ethmose
 ethrog
