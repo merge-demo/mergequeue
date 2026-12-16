@@ -4764,7 +4764,7 @@ demodectic
 disarticulate
 disenamour
 deemstership
-detachably
+detachably 1
 deaved
 diadochokinetic
 dromophobia
