@@ -1401,7 +1401,7 @@ acceptress 1
 accepts
 attractants
 apellous
-accessary
+accessary 1
 accessaries
 anesthesiometer
 accessarily
