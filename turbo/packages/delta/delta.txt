@@ -1553,7 +1553,7 @@ drail
 deadlier
 deaden
 docked
-diadelphian
+diadelphian 1
 drippings
 dices
 deputising
