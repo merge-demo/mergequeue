@@ -3485,7 +3485,7 @@ emblazoner
 emblazonments
 elastic
 etherialising
-enfeoffs
+enfeoffs 1
 euphemia
 expansible
 euchologies
