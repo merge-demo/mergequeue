@@ -18600,7 +18600,7 @@ coinages
 coincide
 corpulently
 cobbler
-coincidently
+coincidently 1
 choicy
 caners
 civilizers
