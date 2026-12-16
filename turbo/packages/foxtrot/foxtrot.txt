@@ -3353,7 +3353,7 @@ format
 fluctisonant
 flatfoot
 fructescent
-fattener
+fattener 1
 fibromatous
 fossores
 foveolate
