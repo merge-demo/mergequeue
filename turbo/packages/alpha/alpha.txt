@@ -11698,7 +11698,7 @@ ambidexter
 althing
 arrage
 assuror
-anaemotropy
+anaemotropy 1
 adrad
 anaeretic
 ambulacrum
