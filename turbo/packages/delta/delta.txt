@@ -3749,7 +3749,7 @@ developers
 disour
 dehorns
 decaudate
-doughlike
+doughlike 1
 depolarized
 dehorted
 damaskine
