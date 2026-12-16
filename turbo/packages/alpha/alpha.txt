@@ -4766,7 +4766,7 @@ aranein
 albuminimetry
 allogamy 1
 attemperation
-aequor
+aequor 1
 altitudes
 aequorins
 aerate
