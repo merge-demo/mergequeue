@@ -3921,7 +3921,7 @@ ferrogoslarite
 frostproof
 frolicsomely
 fustianize
-fang
+fang 1
 formalised
 filopodia
 fidley
