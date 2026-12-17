@@ -17555,7 +17555,7 @@ colloid
 coccaceous
 coccal
 conducible
-coccerin
+coccerin 1
 corr 1
 coccic
 coccidae
