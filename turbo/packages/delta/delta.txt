@@ -16191,7 +16191,7 @@ deerskins
 dewy 1
 dizens
 deallocates
-defats
+defats 1
 doweress
 daydreamlike
 dent
