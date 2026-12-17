@@ -10934,7 +10934,7 @@ amniomancy
 acephalan
 amnionata
 acclamation
-absolution
+absolution 1
 amosite
 armsful
 antipyretic
