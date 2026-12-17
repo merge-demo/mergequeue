@@ -8324,7 +8324,7 @@ dialectal
 declaim
 draftier
 darkishness
-damoclean 1
+damoclean 2
 ditrigonally
 dresses
 dockmaster
