@@ -3644,7 +3644,7 @@ embrectomy
 elaidic
 emergency
 epiphloedic
-embrica
+embrica 1
 embryectomy
 earlet
 endogonidium
