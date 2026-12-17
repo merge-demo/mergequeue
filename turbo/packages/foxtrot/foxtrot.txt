@@ -7849,7 +7849,7 @@ forepossessed
 formulate 1
 filler
 furison
-foreshots
+foreshots 1
 facings
 flenses
 franger
