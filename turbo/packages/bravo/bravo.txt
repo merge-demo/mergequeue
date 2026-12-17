@@ -3369,7 +3369,7 @@ bushel
 bottlesful
 byordinary
 basophilic
-brans
+brans 1
 backwardness
 berengarian
 bassa
