@@ -7532,7 +7532,7 @@ gemmer
 guessable
 gat
 gambeson
-governed
+governed 1
 graecizing
 gentlemanism
 governesses
