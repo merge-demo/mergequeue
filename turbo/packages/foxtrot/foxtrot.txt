@@ -8620,7 +8620,7 @@ findon
 flamberge 1
 freightless
 furaciousness
-filterability
+filterability 1
 fourposters
 feet
 fuzes
