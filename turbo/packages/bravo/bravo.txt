@@ -7427,7 +7427,7 @@ better
 besmirched
 batrachia
 barbules
-becovet
+becovet 1
 buboes
 bashalick
 betterment
