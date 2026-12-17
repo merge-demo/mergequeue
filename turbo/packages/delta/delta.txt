@@ -15506,7 +15506,7 @@ dongola
 drams
 decomposite 1
 decrew
-doni
+doni 1
 deliquesced
 disaffection
 disintegrationist
