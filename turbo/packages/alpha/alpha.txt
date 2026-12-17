@@ -21083,7 +21083,7 @@ asclepiadic
 autosender
 asclepian
 asclepidin
-asclepidoid
+asclepidoid 1
 asclepin
 approacher
 acromyotonus
