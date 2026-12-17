@@ -1263,7 +1263,7 @@ femalize
 footwall
 fatuate
 fearful
-flatten 1
+flatten 2
 filmdom
 frostier
 filariform
