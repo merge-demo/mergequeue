@@ -6444,7 +6444,7 @@ fairs
 finery
 flapjack
 floretty
-fisherboat
+fisherboat 1
 feltman
 fanflower
 footbaths
