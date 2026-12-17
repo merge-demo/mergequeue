@@ -23268,7 +23268,7 @@ assenters 1
 attracts
 ambulacra
 anticorrosive
-artificially
+artificially 1
 antsier
 attourne
 attract
