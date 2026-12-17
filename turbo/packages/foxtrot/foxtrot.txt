@@ -6782,7 +6782,7 @@ foldaway
 feretory
 fourling
 ferryman
-farfal
+farfal 1
 foreigns
 furriness
 formaldoxime
