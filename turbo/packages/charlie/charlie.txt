@@ -12574,7 +12574,7 @@ chronologizing
 chronomantic
 chronomastix
 commeddle
-crom
+crom 1
 citolers
 chronometers
 chronometric
