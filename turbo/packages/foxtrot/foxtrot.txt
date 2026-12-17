@@ -9257,7 +9257,7 @@ fleuret
 fashionize
 flang
 fourchet
-friesic
+friesic 1
 fayalites
 freckling
 fungate
