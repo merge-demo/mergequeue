@@ -7811,7 +7811,7 @@ daylighted
 diplospondylic
 dispending
 devolving
-dramatisable
+dramatisable 1
 devon
 devons
 desirability 1
