@@ -5738,7 +5738,7 @@ gallicize
 gummoses
 gantline
 gallant 1
-gaskins
+gaskins 1
 guanyl
 gyrolite
 gurus
