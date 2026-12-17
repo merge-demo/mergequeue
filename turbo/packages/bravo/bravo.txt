@@ -13103,7 +13103,7 @@ bacterioscopist
 basichromatinic
 brusher
 bromisation
-bastinaded
+bastinaded 1
 blowzier
 brahui
 benchmen
