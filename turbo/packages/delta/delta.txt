@@ -10868,7 +10868,7 @@ diathermometer
 doddart
 debaters
 deconcentrate
-deluding
+deluding 1
 disjuncts
 desalting
 disculpate
