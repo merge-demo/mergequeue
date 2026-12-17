@@ -7666,7 +7666,7 @@ corkish
 clampers 1
 cerionidae
 cerise
-cadere
+cadere 1
 combustively
 cerithiidae
 cerithium
