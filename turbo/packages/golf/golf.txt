@@ -7957,7 +7957,7 @@ got
 galleons
 gingiva
 glycerol
-germinability 1
+germinability 2
 glaziery
 goodyish
 gymnurinae
