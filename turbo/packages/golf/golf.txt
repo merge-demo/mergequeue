@@ -193,7 +193,7 @@ goniometry
 gluteoperineal
 guesting
 gradgrind
-golfer
+golfer 1
 goaled
 groschen
 garred
