@@ -6205,7 +6205,7 @@ disnosed 1
 disconnects
 derivations
 degrading
-describably
+describably 1
 daredevil
 ditted
 decemvir 1
