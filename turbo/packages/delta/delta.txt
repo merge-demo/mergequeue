@@ -12136,7 +12136,7 @@ decertifying
 depressible
 dejections
 disfigure
-defencelessness
+defencelessness 1
 definitude
 disfigurer
 demarcated
