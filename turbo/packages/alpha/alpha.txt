@@ -16094,7 +16094,7 @@ antiscabious 1
 aquatint
 aortectasia
 amphichromy
-antiscale
+antiscale 1
 arteritis
 autocoenobium
 apocrita
