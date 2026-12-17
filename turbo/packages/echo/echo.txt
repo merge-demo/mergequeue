@@ -7638,7 +7638,7 @@ eccentricities
 elapse 1
 eoliths
 enterohelcosis
-epicortical
+epicortical 1
 enterostomy
 esere
 educed
