@@ -5295,7 +5295,7 @@ aggerate
 aphototropic
 affinities
 affinition 1
-apostrophe
+apostrophe 1
 affinitive
 affirmable
 asiaticism
