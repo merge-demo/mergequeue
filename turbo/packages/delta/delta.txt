@@ -197,7 +197,7 @@ decontamination
 daemony 1
 deforesting
 debitumenize
-duplify
+duplify 1
 dealfish
 daemons
 daemonurgist
