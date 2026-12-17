@@ -6165,7 +6165,7 @@ gallification
 grammar
 gowiddie
 goblinry
-generalizing
+generalizing 1
 gyre 1
 grommet
 gadfly
