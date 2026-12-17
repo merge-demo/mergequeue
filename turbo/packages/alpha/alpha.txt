@@ -6109,7 +6109,7 @@ availment
 apogeny
 agitatorial
 aromaticness
-astrosphere
+astrosphere 1
 albuminoidal
 antifeudalism
 awn
