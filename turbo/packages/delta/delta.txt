@@ -9431,7 +9431,7 @@ deglut
 destructively
 digamma
 demilegato
-digammated
+digammated 1
 dodgier 1
 disworkmanship
 dibatag
