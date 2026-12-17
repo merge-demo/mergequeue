@@ -15483,7 +15483,7 @@ coapostate
 crocker
 confraternization
 claro
-claroes
+claroes 1
 circumlocutional
 collegian
 claromontane
