@@ -4915,7 +4915,7 @@ forged
 fixate 1
 fossilist
 finisher
-floreat
+floreat 1
 fustianish
 flauntiest
 forbidal
