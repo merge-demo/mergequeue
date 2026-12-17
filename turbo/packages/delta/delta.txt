@@ -7565,7 +7565,7 @@ drubber
 ducktail
 druidesses
 desegmented
-discs
+discs 1
 deuterotype
 deuterozooid
 dental
