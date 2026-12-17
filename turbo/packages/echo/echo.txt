@@ -9824,7 +9824,7 @@ extincteur 1
 econometrician
 eatables
 entrance
-enanthema
+enanthema 1
 estats
 eternise
 elenchtical
