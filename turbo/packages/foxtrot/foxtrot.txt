@@ -2393,7 +2393,7 @@ freakpot
 fantods
 fervidor
 formicivorous
-fatuities
+fatuities 1
 flaxweed
 filtrable
 fingernail

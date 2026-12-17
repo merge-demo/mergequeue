@@ -11731,7 +11731,7 @@ esc
 eveque
 episcopise
 ensurer
-easier
+easier 1
 entoptoscopy
 examinee 1
 emoted 1
