@@ -5224,7 +5224,7 @@ date
 denominations
 desired
 dine
-depolarisation
+depolarisation 1
 dusun
 deafer
 denotatively
