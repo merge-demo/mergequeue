@@ -6788,7 +6788,7 @@ escribing
 eutrophies
 exostema
 elaphine
-enrooted
+enrooted 1
 entoil
 eggler
 entom
