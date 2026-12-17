@@ -2748,7 +2748,7 @@ daemonurgy
 darbies
 decortication
 dematerialization
-decorticator
+decorticator 1
 dolichocephalous
 decorticosis
 disoperation
