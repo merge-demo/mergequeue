@@ -24175,7 +24175,7 @@ alcantara
 appledrone
 autoimmunize
 autoindexing
-autoinfusion
+autoinfusion 1
 angel
 autoinoculable
 antiritualism
