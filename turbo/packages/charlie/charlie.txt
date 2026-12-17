@@ -3848,7 +3848,7 @@ cenobe
 chapeaux
 complaisantness
 carbondale
-coinsure
+coinsure 1
 contemplates
 cincha
 carbonemia
