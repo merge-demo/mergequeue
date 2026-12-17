@@ -4788,7 +4788,7 @@ antihum 1
 aorists
 aeriality
 angiasthenia
-acmaea
+acmaea 1
 aerials
 aeric
 alligate
