@@ -4458,7 +4458,7 @@ demetricize
 draughtmanship
 deceits
 diceplay
-dpt
+dpt 1
 damns
 duress
 demy
