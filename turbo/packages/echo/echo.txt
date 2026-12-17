@@ -14028,7 +14028,7 @@ enigmatography
 endothecia 1
 epitrophic
 exr
-enthrallingly
+enthrallingly 1
 enteroclisis
 extractorship
 extrasterile
