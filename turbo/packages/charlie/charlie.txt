@@ -217,7 +217,7 @@ cabs
 comprend
 cabstands
 celebrators
-cabureiba
+cabureiba 1
 concubinage
 chelydra
 cacaesthesia
