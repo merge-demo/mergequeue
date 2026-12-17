@@ -8465,7 +8465,7 @@ demioctagonal
 dispatchers
 diametral
 diametric
-diamide
+diamide 1
 diamides
 desolate
 decerebrating
