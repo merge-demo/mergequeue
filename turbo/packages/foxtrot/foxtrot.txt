@@ -7455,7 +7455,7 @@ forcipation
 flutelike 1
 forcipressure
 frigidoreceptor
-foy
+foy 1
 fossick
 fiftypenny
 feminine
