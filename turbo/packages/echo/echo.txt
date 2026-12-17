@@ -1001,7 +1001,7 @@ earthwork
 endothermic
 edaphosaurus
 edana
-explosibility 1
+explosibility 2
 encapsules
 euthanasic
 enterocinetic
