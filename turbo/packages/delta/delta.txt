@@ -10623,7 +10623,7 @@ decarbonize
 dustcoat
 diploplaculate
 drawbacks
-degarnish
+degarnish 1
 dolomize
 doon
 discoveries
