@@ -16304,7 +16304,7 @@ demigod
 downshifted
 deheathenize
 disvalue
-dephlegmatize
+dephlegmatize 1
 dibbler
 dragonism
 dainteth
