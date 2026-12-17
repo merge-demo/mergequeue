@@ -26254,7 +26254,7 @@ contemn
 citydom
 colorlessly
 costage
-costally
+costally 1
 costander
 costanoan
 costar
