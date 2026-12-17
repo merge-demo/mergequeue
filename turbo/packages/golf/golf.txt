@@ -8844,7 +8844,7 @@ glaciologic
 grazed
 grossularia
 grossest
-gelsemia
+gelsemia 1
 gauntleting
 germain
 guttler
