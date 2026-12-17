@@ -6156,7 +6156,7 @@ gns
 geese
 gatefolds
 globical
-generical
+generical 1
 glavered
 gardy
 grumpish
