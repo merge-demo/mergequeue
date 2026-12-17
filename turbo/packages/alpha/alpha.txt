@@ -18632,7 +18632,7 @@ arch
 anteriorness
 arolium
 antiarrhythmic
-acutish
+acutish 1
 archaeocyathidae
 automate
 agropyron
