@@ -139,7 +139,7 @@ bedimpled
 bedash
 boolian
 bacin
-byronize
+byronize 1
 bourne
 banister
 basidiocarp

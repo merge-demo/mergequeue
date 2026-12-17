@@ -3734,7 +3734,7 @@ gyse
 gemological 1
 galvanoplastics
 granaries
-guttur
+guttur 1
 guayacan
 graduations
 gurdy
