@@ -28932,7 +28932,7 @@ celtium
 cacodaemon
 cellager
 colloquialism
-cribbed
+cribbed 1
 cribbing
 compensating
 cribbiting
