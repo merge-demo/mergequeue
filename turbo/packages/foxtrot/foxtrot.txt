@@ -6986,7 +6986,7 @@ fonding
 fondle 1
 frayings
 fondled
-fondles
+fondles 1
 fainter
 fumant
 flouncey
