@@ -3230,7 +3230,7 @@ encephalotomy
 eyesore
 entrench
 episcleral
-extralateral
+extralateral 1
 emancipates
 esophagospasm
 embuia
