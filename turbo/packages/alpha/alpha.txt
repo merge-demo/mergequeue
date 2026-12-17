@@ -19074,7 +19074,7 @@ archphilosopher
 autocatharsis
 announcer
 archpilferer
-adornment
+adornment 1
 aneurismatic
 accentuating
 adulteration
