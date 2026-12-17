@@ -1074,7 +1074,7 @@ ensanguining
 edhs
 esculic
 exostotic
-edible
+edible 1
 expeditive
 embase
 endothelial
