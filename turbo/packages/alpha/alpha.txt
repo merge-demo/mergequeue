@@ -4182,7 +4182,7 @@ adoperate
 ammonals
 anticrotalic
 adjag
-apoapsis
+apoapsis 1
 armorers
 acetoxyls
 anabaptistically
