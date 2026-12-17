@@ -9417,7 +9417,7 @@ fliers
 foodstuff
 foreteeth
 flouriness 1
-frolicly
+frolicly 1
 forlore
 frescoer
 fulsomeness
