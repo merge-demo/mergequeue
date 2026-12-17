@@ -14556,7 +14556,7 @@ candiru
 chackling
 cylindrite
 cysticercosis
-cysticerus
+cysticerus 1
 cysticolous
 cystid
 cohogs
