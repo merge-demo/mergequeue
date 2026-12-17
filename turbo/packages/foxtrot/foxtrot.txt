@@ -9577,7 +9577,7 @@ floreta
 frontopontine
 fizzed
 friableness 1
-fusteric
+fusteric 1
 frizzing
 fraternality
 fivestones 1
