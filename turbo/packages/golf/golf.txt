@@ -1000,7 +1000,7 @@ ganga 1
 gangamopteris 1
 gangava
 groundward
-gynobase
+gynobase 1
 ghassanid
 gotraja
 gilse
