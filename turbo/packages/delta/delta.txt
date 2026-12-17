@@ -8626,7 +8626,7 @@ disjunctor
 disbelieve
 davis
 dinge
-debugging
+debugging 1
 dialyses
 diary
 diaglyph

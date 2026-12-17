@@ -8591,7 +8591,7 @@ growths
 gastrocnemius
 glabriety
 griqua
-gravity
+gravity 1
 germinal
 gradually
 gawsy
