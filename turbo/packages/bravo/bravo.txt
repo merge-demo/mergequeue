@@ -524,7 +524,7 @@ blastophoric
 bombsights 1
 butomaceous
 backstroke
-beckoners
+beckoners 1
 bicentennial
 backstromite
 boart

@@ -2425,7 +2425,7 @@ ambiguous
 anthrapyridine
 analysts
 antilipase
-aphrite
+aphrite 1
 apantesis
 accus
 anabaptistical
