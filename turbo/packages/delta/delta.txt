@@ -13266,7 +13266,7 @@ domines
 downshore
 deleerit
 db
-dolichohieric
+dolichohieric 1
 deutomerite
 daphnoid
 dementate
