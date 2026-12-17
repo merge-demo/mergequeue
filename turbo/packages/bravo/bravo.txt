@@ -6371,7 +6371,7 @@ benzoglyoxaline 1
 binominal
 bastioned 1
 benzohydrol
-benzoylated
+benzoylated 1
 becuna
 benzene
 benzoylation
