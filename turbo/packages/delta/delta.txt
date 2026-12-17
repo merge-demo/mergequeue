@@ -11866,7 +11866,7 @@ doux
 deathblow
 doliidae
 dehypnotized
-decreing
+decreing 1
 dingled
 dragoonade
 daguerreotypic
