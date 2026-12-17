@@ -4357,7 +4357,7 @@ frankify
 flimmer
 feerie 1
 fetography
-fatigueless
+fatigueless 1
 frustrates
 frankable
 fourflusher
