@@ -11989,7 +11989,7 @@ acron
 ampelite
 admixes
 aleukemic
-anaphroditic
+anaphroditic 1
 anlaces
 ajee
 anaplasty
