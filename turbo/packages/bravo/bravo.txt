@@ -11586,7 +11586,7 @@ bushwhackers 1
 becomma
 badgeman
 baggageman
-boa
+boa 1
 brushite
 budgeted
 bemadden
