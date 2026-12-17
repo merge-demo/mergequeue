@@ -12992,7 +12992,7 @@ disoxygenation
 debacchate
 distater
 dispand
-descaling
+descaling 1
 diphthongized
 disparageable
 disparagement
