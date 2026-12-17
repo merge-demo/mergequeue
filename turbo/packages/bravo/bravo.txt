@@ -6865,7 +6865,7 @@ beseemliness
 benignancies
 beseems
 beseen
-burglariously
+burglariously 1
 bullfrogs
 bajan
 bishopful
