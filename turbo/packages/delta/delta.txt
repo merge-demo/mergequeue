@@ -12086,7 +12086,7 @@ disreputed
 drapers
 dp
 deutoscolex
-deescalates
+deescalates 1
 dorbie
 delusion
 dognaps
