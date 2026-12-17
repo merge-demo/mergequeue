@@ -12033,7 +12033,7 @@ clansman
 casula
 carpophalangeal
 calcydon
-chose
+chose 1
 chophouses
 coursed
 choses
