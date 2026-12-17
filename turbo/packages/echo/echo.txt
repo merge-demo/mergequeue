@@ -6394,7 +6394,7 @@ engineering
 enlargers
 ensiling
 ensilist
-exceptions
+exceptions 1
 encephalomata
 ensilver
 ensisternum
