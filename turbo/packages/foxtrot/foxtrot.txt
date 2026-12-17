@@ -4082,7 +4082,7 @@ formants
 foppishness
 finitude
 flushable
-fluking
+fluking 1
 follying
 frijoles
 frontage
