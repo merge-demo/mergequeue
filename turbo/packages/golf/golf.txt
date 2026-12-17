@@ -3033,7 +3033,7 @@ garnetz
 gossipper
 giant
 getups
-gnash
+gnash 1
 glaciologists
 graphiter
 glyoxalin
