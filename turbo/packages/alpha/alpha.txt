@@ -24802,7 +24802,7 @@ avilement
 avocation
 avions
 aftergood
-affair
+affair 1
 adieux
 avirulence
 automaton
