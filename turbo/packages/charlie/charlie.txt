@@ -4220,7 +4220,7 @@ coloboma
 cheefuller
 cardsharp
 chlorites
-cavaliered
+cavaliered 1
 chinatown
 care
 citeable
