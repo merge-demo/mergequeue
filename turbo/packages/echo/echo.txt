@@ -868,7 +868,7 @@ entourages
 epistolizer
 eigenfunction
 encomiastical 1
-endophyte
+endophyte 1
 entailed
 ectomorph
 ectoparasite
