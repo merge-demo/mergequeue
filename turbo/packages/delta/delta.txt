@@ -15933,7 +15933,7 @@ distasting
 deprivers
 doted
 doters
-dotes
+dotes 1
 dispreads
 disbudded
 decadist
