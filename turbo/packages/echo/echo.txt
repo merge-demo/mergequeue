@@ -8698,7 +8698,7 @@ euphemizing
 epilepsy 1
 ejecta
 equipotential
-exconjugant
+exconjugant 1
 epulotic
 equiprobably
 eldfather
