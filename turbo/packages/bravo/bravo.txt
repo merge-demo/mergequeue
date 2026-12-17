@@ -3772,7 +3772,7 @@ bioenvironmental 1
 betatrons
 batwomen
 brevipennate
-beetlestock
+beetlestock 1
 batz
 beldamship
 bestubble
