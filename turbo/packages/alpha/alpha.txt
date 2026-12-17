@@ -19054,7 +19054,7 @@ archon
 archonship
 abhorrence
 arosaguntacook
-archonships
+archonships 1
 appropriators
 archontia
 archoplasmic
