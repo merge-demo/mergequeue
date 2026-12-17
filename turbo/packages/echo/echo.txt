@@ -9809,7 +9809,7 @@ ebracteolate
 enhanced
 erythrophore
 estaminet 1
-emittance
+emittance 1
 exergue
 emunctories
 exprobrate
