@@ -7863,7 +7863,7 @@ diffluent
 dogbodies
 dew
 degentilize
-diatoric
+diatoric 1
 depress
 defrayals
 dogtrots
