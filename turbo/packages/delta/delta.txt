@@ -16357,7 +16357,7 @@ duplation
 defilade
 defrost
 devirginator
-downstrokes
+downstrokes 1
 downtake
 duodecane
 drastically
