@@ -3393,7 +3393,7 @@ bandstands 1
 bombycine
 basiophthalmous
 bassy
-bufferrer
+bufferrer 1
 balneation
 bureau
 bassia
