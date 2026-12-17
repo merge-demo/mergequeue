@@ -2293,7 +2293,7 @@ espressos
 exurbias 1
 endocrania
 expert
-essene
+essene 1
 entheal
 euphuism
 endosteum
