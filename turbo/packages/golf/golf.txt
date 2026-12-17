@@ -7022,7 +7022,7 @@ gentil 1
 gumshoes
 gastronomes
 glazier
-glamorizes
+glamorizes 1
 grillade
 gestural
 governmentalize
