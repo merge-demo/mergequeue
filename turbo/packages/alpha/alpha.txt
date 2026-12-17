@@ -11370,7 +11370,7 @@ antipeptone
 anticodon
 alloquy
 anticreeper
-amphitrichate
+amphitrichate 1
 amphitropous
 anargyros
 amphiumidae
