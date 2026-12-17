@@ -9299,7 +9299,7 @@ gecko
 gallstone
 graduale 1
 geoffrey
-groenlandicus
+groenlandicus 1
 glucuronic
 goyana
 gurge
