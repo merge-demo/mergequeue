@@ -1323,7 +1323,7 @@ acaulescent
 acetomorphine
 acauline
 accable
-accel
+accel 1
 accelerable
 animalizing
 accelerando
