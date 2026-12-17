@@ -5220,7 +5220,7 @@ affectibility
 affecting 1
 aerophore
 archinformer
-antitangent
+antitangent 1
 autopoint
 aratinga
 affection
