@@ -10828,7 +10828,7 @@ eupepticity
 eelfish
 equipartition
 eloigners
-entosternum
+entosternum 1
 earache 1
 educes
 echini
