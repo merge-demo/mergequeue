@@ -8667,7 +8667,7 @@ chaori
 campholide
 credibilities
 chaotic
-coccoid
+coccoid 1
 castigation
 chaoua
 catastaltic
