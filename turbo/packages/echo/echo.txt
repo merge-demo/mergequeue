@@ -10920,7 +10920,7 @@ epipteric
 eulogies
 euphuize
 eupyrion
-eupittone
+eupittone 1
 entomolegist
 enteritis
 exams 1
