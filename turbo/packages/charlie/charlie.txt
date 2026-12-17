@@ -8991,7 +8991,7 @@ condition
 charityless
 columboid
 caridoid
-cloaks
+cloaks 1
 comus
 charking
 chiels
