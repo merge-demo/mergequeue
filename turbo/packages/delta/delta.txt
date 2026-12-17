@@ -12893,7 +12893,7 @@ drawls
 dryope
 disnaturalization
 deviator
-dermaptera
+dermaptera 1
 disnew 1
 drachmae
 drawspan
