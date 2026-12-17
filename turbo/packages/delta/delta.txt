@@ -9029,7 +9029,7 @@ dermatoplast
 dicoumarol 1
 distantness
 dicranaceous
-dextrinous
+dextrinous 1
 decatholicize
 dicrotal
 dicrotous
