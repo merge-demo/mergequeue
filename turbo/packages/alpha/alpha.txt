@@ -15974,7 +15974,7 @@ ascensor
 andantes
 antiquarianize 1
 anachronism
-antiquaries
+antiquaries 1
 americas
 amylase
 arach
