@@ -8920,7 +8920,7 @@ ergostat
 eddie
 entelam
 experimentally
-ergoted
+ergoted 1
 encephalomalaxis
 ergotism
 ergotizing
