@@ -6402,7 +6402,7 @@ fronture
 furry 1
 formalization
 frogspawn
-fafnir
+fafnir 1
 fecundatory
 formularization
 flathead
