@@ -14859,7 +14859,7 @@ chess
 cytopathic
 cosmine
 complected
-cheapies
+cheapies 1
 cajolingly 1
 cytopathogenic
 cytopathogenicity
