@@ -5418,7 +5418,7 @@ aflat
 agons
 argans
 anacreon
-ameerate
+ameerate 1
 annat
 appaume
 aqueomercurial
