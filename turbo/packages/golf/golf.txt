@@ -473,7 +473,7 @@ gearset 1
 gymnical
 gleewoman
 goosefishes
-guardedly
+guardedly 1
 gymnospore 1
 gyrostabilizer
 genyoplasty
