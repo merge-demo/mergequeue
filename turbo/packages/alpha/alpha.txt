@@ -6436,7 +6436,7 @@ antiresonance
 amorado
 attempering
 alnascharism
-antefixa
+antefixa 1
 agrotype
 aurochloride
 anerly
