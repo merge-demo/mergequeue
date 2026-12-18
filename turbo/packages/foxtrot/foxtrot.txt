@@ -2362,7 +2362,7 @@ flunked
 funerary
 floorward 1
 favel
-femineity
+femineity 1
 frightener
 futchell
 fanhouse
