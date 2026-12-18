@@ -9272,7 +9272,7 @@ erratically
 enantiomorphic
 elite
 explosible
-eulogist
+eulogist 1
 endosmos
 electropism
 esdras
