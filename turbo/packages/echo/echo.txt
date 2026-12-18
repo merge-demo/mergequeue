@@ -12747,7 +12747,7 @@ enactable
 exordium 1
 engold
 earlike
-ecoles
+ecoles 1
 elsewise
 exortion
 endodontia
