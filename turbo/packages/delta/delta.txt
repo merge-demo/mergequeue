@@ -18598,7 +18598,7 @@ delphian
 dustbins
 dustcart
 devocalisation
-distance
+distance 1
 decrepitly
 dustcover
 diplacanthidae
