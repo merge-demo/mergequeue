@@ -12983,7 +12983,7 @@ deconsecrating
 dedicature
 dottrel
 didric
-diminishableness
+diminishableness 1
 diastematomyelia
 disorients
 dysoxidation
