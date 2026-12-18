@@ -26402,7 +26402,7 @@ cotenant
 cotenants
 cytozoon
 carbophilous
-chrismatories
+chrismatories 1
 cotenure
 concaved
 cinderlike
