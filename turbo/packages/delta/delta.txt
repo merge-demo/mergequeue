@@ -11886,7 +11886,7 @@ defrosters
 dramm
 demibrigade
 dhunchi
-decalescence
+decalescence 1
 discuses
 disease
 dentalisation
