@@ -18358,7 +18358,7 @@ conformers
 cogmen
 chenevixite
 cognac
-curdier
+curdier 1
 crookeries
 corallic
 centime
