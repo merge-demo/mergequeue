@@ -6463,7 +6463,7 @@ coastguardsman
 cavalrymen
 carbazide
 coryl
-cavate
+cavate 1
 conynge
 cancelability
 churning
