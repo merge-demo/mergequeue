@@ -19730,7 +19730,7 @@ combinations
 corallike
 cells
 combinative
-counterrotating
+counterrotating 1
 combinator
 combinatory
 combinatorial
