@@ -9758,7 +9758,7 @@ epitomisation 1
 equisonance
 everyplace
 eddo
-euhedral
+euhedral 1
 ectogenesis
 enrobing 1
 eucharist
