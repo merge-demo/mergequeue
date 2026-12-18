@@ -1320,7 +1320,7 @@ exterior
 effects 1
 enlarge
 edified
-effectuated
+effectuated 1
 encastage
 effectuating
 effervesced
