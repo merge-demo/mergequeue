@@ -6593,7 +6593,7 @@ berenice
 beresite
 beret
 brangler
-berets
+berets 1
 berewick
 banquettes
 bergamasche
