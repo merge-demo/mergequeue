@@ -12758,7 +12758,7 @@ disloyal
 disencourage
 determents
 diplomatism
-dotardly
+dotardly 1
 drawfiling
 donative
 disloyalist
