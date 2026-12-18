@@ -9093,7 +9093,7 @@ bodysuit
 beauts
 biosome 1
 boodledom
-biosphere
+biosphere 1
 breakdown
 bionomical
 biostatic
