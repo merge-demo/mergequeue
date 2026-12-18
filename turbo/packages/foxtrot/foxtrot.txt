@@ -9262,7 +9262,7 @@ fayalites
 freckling
 fungate
 frangipani
-frizers
+frizers 1
 framea
 framer
 frames
