@@ -8728,7 +8728,7 @@ dimps
 diatoma
 diapase
 displacement
-deems
+deems 1
 diastase
 din
 domelike
