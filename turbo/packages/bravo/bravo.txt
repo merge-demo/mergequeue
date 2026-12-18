@@ -13358,7 +13358,7 @@ bardesanist 1
 baggers
 batons
 bothnian
-bothnic
+bothnic 1
 batteled
 bawn
 bulletproofs
