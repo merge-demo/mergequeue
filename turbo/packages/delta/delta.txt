@@ -1017,7 +1017,7 @@ definement
 darkies
 drupel
 darkish
-drillmasters
+drillmasters 1
 draughtsmen
 driven
 displanted
