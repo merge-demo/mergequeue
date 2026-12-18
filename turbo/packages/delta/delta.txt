@@ -3720,7 +3720,7 @@ dehydrogenisation
 daddling
 delustrant
 deprivation
-dehisce
+dehisce 1
 dasymeter
 dichromism
 deglutinate
