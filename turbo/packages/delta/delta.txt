@@ -2188,7 +2188,7 @@ diphyozooid
 decoloration
 dollying
 decarburise
-defalcator
+defalcator 1
 decarburising
 diakonika
 despiritualize
