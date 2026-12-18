@@ -13654,7 +13654,7 @@ dissyllable
 dialecticism
 dignitarial
 distractedness
-dolce
+dolce 1
 def 1
 dissimilars
 dentaries
