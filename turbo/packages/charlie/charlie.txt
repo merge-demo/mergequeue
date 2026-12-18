@@ -28370,7 +28370,7 @@ crawberry
 crawdad
 crawdads
 crawfishing
-crawfoots
+crawfoots 1
 corviform
 crawl
 cashdrawer
