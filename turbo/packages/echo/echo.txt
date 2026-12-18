@@ -6941,7 +6941,7 @@ extranormal
 elicitate
 embrocado
 entraining
-entrainment
+entrainment 1
 entrains
 emissaryship
 entrancedly
