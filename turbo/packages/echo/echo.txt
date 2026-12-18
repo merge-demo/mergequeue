@@ -12230,7 +12230,7 @@ euphoria
 expounding
 exegesis
 exasperative
-elegists
+elegists 1
 extemporizer
 exegetics
 exing
