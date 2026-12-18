@@ -10047,7 +10047,7 @@ greasing 1
 granitoidal
 geostatics
 gisler
-guerdoner
+guerdoner 1
 greatheart
 grandnephew
 gospelers
