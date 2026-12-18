@@ -6521,7 +6521,7 @@ foldskirt
 fortifying
 flexuousness 1
 fulminant
-floggingly
+floggingly 1
 floodboard
 fierabras
 flytail

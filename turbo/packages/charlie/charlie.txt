@@ -26208,7 +26208,7 @@ chrysididae
 cascrome
 catalecta
 copolymerizations
-cantharidism
+cantharidism 1
 calabazilla
 cancriform
 clinchingness
