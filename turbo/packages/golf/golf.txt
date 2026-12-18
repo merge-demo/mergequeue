@@ -3390,7 +3390,7 @@ gondolier
 gnatling
 gorkun
 galbe
-glaciable
+glaciable 1
 gipsyweed 1
 gyroscopic
 gainor
