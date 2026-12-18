@@ -28691,7 +28691,7 @@ coplanar
 cannophori
 crenelee
 crenellated
-counterirritant
+counterirritant 1
 culets
 copeck
 cryochore
