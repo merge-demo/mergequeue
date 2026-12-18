@@ -3112,7 +3112,7 @@ georgemas
 gurgles
 georgics
 glycosyl 1
-gnathal
+gnathal 1
 greenskeeper
 gridding
 goosetongue
