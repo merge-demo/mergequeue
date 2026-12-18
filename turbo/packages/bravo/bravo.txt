@@ -2061,7 +2061,7 @@ beshivers
 bidactyl
 bethought 1
 banky
-banknote
+banknote 1
 bergamo
 bristly
 biophysicist
