@@ -1618,7 +1618,7 @@ doe
 doweled
 diadrome
 dicecup
-disenrol
+disenrol 1
 decl
 dealcoholize
 dinoceratan
