@@ -14478,7 +14478,7 @@ delly
 deckhouse
 degauss
 diphyzooid
-devitaminize
+devitaminize 1
 drouk
 decemviri
 duumvirate
