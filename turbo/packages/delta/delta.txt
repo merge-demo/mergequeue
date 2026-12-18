@@ -10223,7 +10223,7 @@ dayshine
 destry
 dinotherian
 dins
-defenestrate
+defenestrate 1
 dinted
 dintless
 ducal 1
