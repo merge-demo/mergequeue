@@ -16059,7 +16059,7 @@ antirenter
 aldehol
 aphlaston
 acinacious
-astelic
+astelic 1
 autotheist
 adviceful
 antirepublicanism
