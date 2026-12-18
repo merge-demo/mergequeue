@@ -7013,7 +7013,7 @@ eundem
 emote
 eudemian
 entrapping
-entrustment
+entrustment 1
 eurygaea
 exchequers
 enterocoela
