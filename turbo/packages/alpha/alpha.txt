@@ -12594,7 +12594,7 @@ alulae
 archpatriarch
 argent
 arvo 1
-anencephalus
+anencephalus 1
 anorexigenic
 anenst
 antifame
