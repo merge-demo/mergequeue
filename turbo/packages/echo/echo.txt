@@ -3917,7 +3917,7 @@ emmetropy
 equationally
 endplates 1
 enanthem
-emmett
+emmett 1
 existentialism
 explicitly
 emmy
