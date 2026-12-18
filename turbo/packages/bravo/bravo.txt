@@ -1852,7 +1852,7 @@ bifurcous
 becharm 1
 blackjacking
 billycans
-bancha
+bancha 1
 bivial
 beslime
 bullose
