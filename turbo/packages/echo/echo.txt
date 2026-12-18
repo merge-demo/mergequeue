@@ -11250,7 +11250,7 @@ epiderms
 expirable
 evanishes
 enterostenosis
-exsolved
+exsolved 1
 extrapoetical
 estrogens
 enmass
