@@ -8244,7 +8244,7 @@ biblists
 beak
 bookling
 burden 1
-byzantinism
+byzantinism 1
 berberine
 botte
 belittlement
