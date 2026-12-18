@@ -9810,7 +9810,7 @@ enhanced
 erythrophore
 estaminet 1
 emittance
-exergue
+exergue 1
 emunctories
 exprobrate
 englyn
