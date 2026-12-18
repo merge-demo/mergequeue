@@ -10600,7 +10600,7 @@ covings
 corybantic
 cosmopolis
 camise
-campanology
+campanology 1
 colleterium
 chilomastix
 chylopericardium
