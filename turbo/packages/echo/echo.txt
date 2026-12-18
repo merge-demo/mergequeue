@@ -4242,7 +4242,7 @@ elixate
 expendible
 expressways
 equidiagonal
-enwrapment
+enwrapment 1
 escutcheons
 experiment
 endometrium
