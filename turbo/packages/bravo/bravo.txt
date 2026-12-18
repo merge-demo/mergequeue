@@ -6409,7 +6409,7 @@ barbaresque
 byrlaw 1
 benzosulphimide
 bouquetin
-barricaders
+barricaders 1
 botanises
 bedlamer
 behoot
