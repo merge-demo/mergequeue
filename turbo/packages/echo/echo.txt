@@ -4864,7 +4864,7 @@ encroachments
 exsect
 epitaxic
 encrustation
-elepaio
+elepaio 1
 excitoglandular
 empoisons
 ebulliometer
