@@ -451,7 +451,7 @@ disseats
 daysides
 deprevation
 daysmen
-dayspring
+dayspring 1
 daswen
 disdainful
 daytimes
