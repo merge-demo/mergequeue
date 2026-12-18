@@ -2583,7 +2583,7 @@ declivent
 derive
 dreamlike
 declivity
-ducklingship
+ducklingship 1
 deanthropomorphize
 dangled
 detoured
