@@ -7961,7 +7961,7 @@ germinability 1
 glaziery
 goodyish
 gymnurinae
-guesdist
+guesdist 1
 gymnospermy
 glumness
 glycerogel
