@@ -6041,7 +6041,7 @@ expire
 epiglottises
 enkindles
 edginess 1
-epiphytotic
+epiphytotic 1
 entrepreneuses
 epistolical
 epistles
