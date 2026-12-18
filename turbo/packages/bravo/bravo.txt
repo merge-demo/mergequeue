@@ -7954,7 +7954,7 @@ bichloride
 borazons
 bioxalate
 bichos
-bichromatize
+bichromatize 1
 basilweed
 bedebt
 bowstaff
