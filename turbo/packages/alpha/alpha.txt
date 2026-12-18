@@ -23770,7 +23770,7 @@ auspex
 approvability
 associational
 acetifier
-avowance
+avowance 1
 alto
 auspice
 alacrity
