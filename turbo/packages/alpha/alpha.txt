@@ -11826,7 +11826,7 @@ anticephalalgic
 analgias
 akeki
 aerobium
-analgic
+analgic 1
 antimalarial
 anticeremonialism
 altocumulus
