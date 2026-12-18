@@ -5709,7 +5709,7 @@ catatonic
 coeloglossum
 countersignal
 catawampous
-catawamptiously
+catawamptiously 1
 cenogenetically
 catberry
 catbirds
