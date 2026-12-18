@@ -4284,7 +4284,7 @@ careworn
 concorporation
 carex
 cottages
-carfare
+carfare 1
 carfares
 carfloat
 crenic 1
