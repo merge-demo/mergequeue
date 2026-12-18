@@ -22547,7 +22547,7 @@ conjunctures
 conjuration
 conjurations
 cesar 1
-conjurement
+conjurement 1
 canel
 championlike
 conjures
