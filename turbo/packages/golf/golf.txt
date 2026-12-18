@@ -8180,7 +8180,7 @@ grapefruit
 goos 1
 gazers
 grapelike
-gazingstock
+gazingstock 1
 grapery
 goaded
 gied
