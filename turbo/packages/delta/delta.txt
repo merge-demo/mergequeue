@@ -3036,7 +3036,7 @@ disrealize
 diluent
 deerfly
 deerfood
-deservings
+deservings 1
 dragonfish
 disestablishment
 diphthongs
