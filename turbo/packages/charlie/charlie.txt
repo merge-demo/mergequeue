@@ -12804,7 +12804,7 @@ chronological
 camellias
 church
 courageousness 1
-churchcraft
+churchcraft 1
 churches
 chondrocranium
 churchful
