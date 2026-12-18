@@ -6396,7 +6396,7 @@ ferinely
 fluoroform
 fricasseing
 fluoboric
-forefoot
+forefoot 1
 feuder
 fronture
 furry 1
