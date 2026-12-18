@@ -27694,7 +27694,7 @@ cowhouse
 ciconiae
 chamaesyce
 clockers 1
-chincloth
+chincloth 1
 cowier
 cyanaurate
 copalms
