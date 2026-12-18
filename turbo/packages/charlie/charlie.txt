@@ -11212,7 +11212,7 @@ crisps
 chlorhexidine
 coemperor
 chlorhydric
-chloriamb
+chloriamb 1
 chloriambus
 chlorid
 chloridate
