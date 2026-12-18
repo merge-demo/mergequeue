@@ -2911,7 +2911,7 @@ cantankerous
 copatain
 chapelries
 capsizable
-cantankerously
+cantankerously 1
 counteractive
 chonicrite
 colourableness
