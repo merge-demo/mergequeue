@@ -11992,7 +11992,7 @@ coronene
 choroidoretinitis
 choroids
 commonplace
-chorology
+chorology 1
 cylloses
 coheres
 choromanic
