@@ -13250,7 +13250,7 @@ bosselation
 brutus
 bolti
 barysphere
-buffbar
+buffbar 1
 bedevil
 bogomil
 bosset
