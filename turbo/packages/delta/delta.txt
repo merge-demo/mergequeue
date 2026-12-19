@@ -17821,7 +17821,7 @@ drumlin
 dragging
 duckmeat
 duckpin
-desalinate
+desalinate 1
 diabolarch
 dower
 dermatological
