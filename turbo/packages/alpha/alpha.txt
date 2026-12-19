@@ -1025,7 +1025,7 @@ abstrusest
 avulsing
 antiwit
 appetent
-abstrusity
+abstrusity 1
 adlai
 abstrusities
 angiocarpy
