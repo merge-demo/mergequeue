@@ -12806,7 +12806,7 @@ church
 courageousness 1
 churchcraft
 churches
-chondrocranium
+chondrocranium 1
 churchful
 clatters
 cursus
