@@ -2702,7 +2702,7 @@ evovae
 evertile
 electiveness
 enchodontid
-exogastritis
+exogastritis 1
 electrotype
 entosphenoid
 electrotypy
