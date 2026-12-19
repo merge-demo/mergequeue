@@ -11328,7 +11328,7 @@ categorem
 coopted
 capman
 casuarina
-chloromycetin
+chloromycetin 1
 curbed
 chiasmatype
 chloronitrate
