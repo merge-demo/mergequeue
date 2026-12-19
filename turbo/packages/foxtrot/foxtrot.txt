@@ -5523,7 +5523,7 @@ faroelite
 fleshliness
 faceteness
 fw
-flacker
+flacker 1
 feminization
 fleshmonger
 fcy
