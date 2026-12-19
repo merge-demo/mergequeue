@@ -1874,7 +1874,7 @@ deboite
 defet 1
 docimasies
 douc
-decoy
+decoy 1
 daleswoman
 debonair
 debonairness
