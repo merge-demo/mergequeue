@@ -15402,7 +15402,7 @@ clapt 1
 chicane
 cautio
 cabins
-claptraps
+claptraps 1
 culbuter
 claque
 cte
