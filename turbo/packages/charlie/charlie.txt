@@ -6705,7 +6705,7 @@ ceinture
 ceyx
 ceja
 configural 1
-clovery
+clovery 1
 charcia
 cutidure
 celadonite
