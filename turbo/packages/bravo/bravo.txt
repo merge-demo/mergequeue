@@ -9975,7 +9975,7 @@ bismuthyl
 binodous
 brahmic
 barrenness
-bivector
+bivector 1
 biventer
 backseat
 bayonetting
