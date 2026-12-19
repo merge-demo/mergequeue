@@ -12570,7 +12570,7 @@ disinterment
 depilous
 disheaven
 dimyary
-depersonize
+depersonize 1
 disinters
 doctrinization
 deodorants
