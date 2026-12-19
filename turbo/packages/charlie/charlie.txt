@@ -91,7 +91,7 @@ cabble
 cabbled
 cornbird
 cabbler
-chars
+chars 1
 cabdriving
 corydora
 cabecudo
