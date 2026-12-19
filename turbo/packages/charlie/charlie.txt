@@ -31567,7 +31567,7 @@ cauliflower
 cortine
 curtainless
 curtainwise
-coir
+coir 1
 ceriman
 cleistogene
 cornstarch
