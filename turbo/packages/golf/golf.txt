@@ -5547,7 +5547,7 @@ gowning
 gad 1
 gamecocks
 guardlike
-globigerinae
+globigerinae 1
 grainering
 guggle
 guarnerius
