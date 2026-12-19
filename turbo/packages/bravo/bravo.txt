@@ -6756,7 +6756,7 @@ bridgebuilding
 berrier
 berries
 bitterbur
-beaut
+beaut 1
 backspierer
 buhls
 barytosulphate
