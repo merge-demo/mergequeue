@@ -6439,7 +6439,7 @@ encroachment
 extensionless
 embroideries
 elvira
-ensorceled
+ensorceled 1
 encephalometer
 earfuls
 encheck
