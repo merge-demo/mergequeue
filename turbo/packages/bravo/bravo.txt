@@ -10592,7 +10592,7 @@ blawn
 bronchiole
 brigittine
 bajulate
-beardlessness
+beardlessness 1
 blaze 1
 blazers
 bursts
