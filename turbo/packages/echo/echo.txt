@@ -13572,7 +13572,7 @@ extradotal
 epochs
 expectative
 empetraceae
-exposedness
+exposedness 1
 energies
 ebeneous
 exsudate
