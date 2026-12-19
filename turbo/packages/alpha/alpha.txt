@@ -21481,7 +21481,7 @@ alabastra
 aspergillus
 asperifoliae
 asperity
-anthrol
+anthrol 1
 armipotent
 attrib
 associationist
