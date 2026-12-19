@@ -7981,7 +7981,7 @@ bicipital
 bewilderedness
 borsht
 bitemporal
-byname
+byname 1
 bobsleigh 1
 bick
 bicycler
