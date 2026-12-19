@@ -15443,7 +15443,7 @@ accentor
 avaricious
 antilogic
 antilogistic
-amastia
+amastia 1
 antilope
 asperulous
 argentino
