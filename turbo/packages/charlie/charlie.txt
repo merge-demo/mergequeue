@@ -4289,7 +4289,7 @@ carfares
 carfloat
 crenic 1
 coater
-carfuffle
+carfuffle 1
 capiteaux
 camauros
 carfuffling
