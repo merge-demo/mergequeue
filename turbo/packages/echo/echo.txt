@@ -4451,7 +4451,7 @@ eczematous
 eureka 1
 encash
 enlightenments
-enquires
+enquires 1
 epiphyllum
 expiable
 ensober
