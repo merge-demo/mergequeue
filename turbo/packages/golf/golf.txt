@@ -8595,7 +8595,7 @@ gravity
 germinal
 gradually
 gawsy
-gravitic
+gravitic 1
 gurgeons
 griped
 guarri
