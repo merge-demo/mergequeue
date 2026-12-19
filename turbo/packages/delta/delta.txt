@@ -1409,7 +1409,7 @@ desipient
 diligentia 1
 disintegrable
 dulcid
-dechoralize
+dechoralize 1
 deportation
 dawdling
 dibbed
