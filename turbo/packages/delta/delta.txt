@@ -10202,7 +10202,7 @@ duroc
 dormitory
 decillionth
 dishcross
-doblons
+doblons 1
 diphthong
 defibrination
 dismemberments
