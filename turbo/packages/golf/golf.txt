@@ -2992,7 +2992,7 @@ geomancy 1
 garnered
 glosser
 gushingness
-gauchest
+gauchest 1
 gravipause 1
 glorias
 groped
