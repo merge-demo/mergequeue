@@ -12890,7 +12890,7 @@ autoinductive
 ammoniticone
 aeroscopically
 angle
-arenarious
+arenarious 1
 annalism
 agentive
 angled
