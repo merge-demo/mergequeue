@@ -3072,7 +3072,7 @@ globigerine
 gleanable
 gali
 gubat
-ghouls
+ghouls 1
 gibbol
 glossarist
 garo
