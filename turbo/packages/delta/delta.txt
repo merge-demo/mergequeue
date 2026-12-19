@@ -9141,7 +9141,7 @@ diffractometer
 diffund 1
 descend
 dunnage
-druggiest
+druggiest 1
 divorceuse
 dy
 dido
