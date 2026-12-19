@@ -4045,7 +4045,7 @@ finis
 fissipalmation
 fadelessly
 foredoor
-finish
+finish 1
 flatling
 fletchings
 fungoid
