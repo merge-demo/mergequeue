@@ -5379,7 +5379,7 @@ agglutinable
 apneustic
 affriended
 applying
-aggrandizable
+aggrandizable 1
 affrightful
 affydavy
 acid
