@@ -1517,7 +1517,7 @@ fastens
 fermentatory
 fetchingly
 fanaticism
-froise
+froise 1
 foresend
 faulx
 flugelman
