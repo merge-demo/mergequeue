@@ -16607,7 +16607,7 @@ beefish
 bubals
 bumblekite
 belling
-bubastid
+bubastid 1
 backorder
 blightingly
 belligerencies
