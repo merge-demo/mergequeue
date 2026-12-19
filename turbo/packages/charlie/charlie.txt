@@ -18194,7 +18194,7 @@ coevalness
 carboline
 coevolution
 coimplicate
-calumniousness
+calumniousness 1
 cryochoric
 collectiveness
 coexerted
