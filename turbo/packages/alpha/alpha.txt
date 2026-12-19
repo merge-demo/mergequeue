@@ -2427,7 +2427,7 @@ analysts
 antilipase
 aphrite
 apantesis
-accus
+accus 1
 anabaptistical
 ackees
 apprehensibility
