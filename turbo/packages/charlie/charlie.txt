@@ -9653,7 +9653,7 @@ cheesebox
 cheeseburgers
 crees
 clyfaker
-cheesecloth
+cheesecloth 1
 cheesecloths
 crosiers
 cheesecutter
