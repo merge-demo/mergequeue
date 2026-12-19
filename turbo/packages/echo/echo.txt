@@ -1931,7 +1931,7 @@ explore 1
 enjoin
 epiphylaxis
 eluants
-eyeleted
+eyeleted 1
 echinulate
 estoppal
 eurypterid
