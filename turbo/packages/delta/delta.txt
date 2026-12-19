@@ -12715,7 +12715,7 @@ domicilement
 durns
 developable
 dyslysin
-disoxidate
+disoxidate 1
 dyester
 duco
 diazotizing
