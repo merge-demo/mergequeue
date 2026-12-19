@@ -17407,7 +17407,7 @@ diamagnetically
 diffraction 1
 didascaly
 direction
-disjoinable
+disjoinable 1
 dropsies
 distomatidae
 dropwise
