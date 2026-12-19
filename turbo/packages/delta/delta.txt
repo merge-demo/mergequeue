@@ -11730,7 +11730,7 @@ discrepancies
 dimatis
 dedendum
 deactivates
-discrepancries
+discrepancries 1
 deterger
 disbrain
 determinating
