@@ -2090,7 +2090,7 @@ foreseeability
 floriculture
 felicitator
 fudger
-frightened
+frightened 1
 fertilizer
 foredefine
 fainty
