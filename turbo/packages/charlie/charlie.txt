@@ -10835,7 +10835,7 @@ chiolite
 chionablepsia
 chionaspis
 chionodoxa
-candlepower
+candlepower 1
 cuittikin
 circumcising
 chiopin
