@@ -9811,7 +9811,7 @@ erythrophore
 estaminet 1
 emittance
 exergue
-emunctories
+emunctories 1
 exprobrate
 englyn
 estampage
