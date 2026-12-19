@@ -9030,7 +9030,7 @@ dicoumarol 1
 distantness
 dicranaceous
 dextrinous
-decatholicize
+decatholicize 1
 dicrotal
 dicrotous
 desponsate
