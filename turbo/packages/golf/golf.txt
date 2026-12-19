@@ -8215,7 +8215,7 @@ gooseneck
 graphemically
 gris 1
 gasconading
-genevois
+genevois 1
 graphically
 glorioso
 graphiological
