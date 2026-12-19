@@ -1953,7 +1953,7 @@ gimbal
 geology 1
 geranic
 gweduck
-goring
+goring 1
 grubroot
 glut
 gravelling
