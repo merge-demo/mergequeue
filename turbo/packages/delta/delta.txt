@@ -5697,7 +5697,7 @@ danton
 depletive 1
 disparities
 dishearteningly
-delthyrium
+delthyrium 1
 deploy
 desipramine
 despotic
