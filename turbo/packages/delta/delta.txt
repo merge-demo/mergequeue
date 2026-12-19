@@ -12047,7 +12047,7 @@ denizened 1
 demerits
 disentitled
 deceptitious
-didelphine
+didelphine 1
 disjune
 diurnals
 disentitlement
