@@ -7469,7 +7469,7 @@ bipyramidal 1
 betumbled
 barbera
 blitheful
-balconied
+balconied 1
 biomicroscope
 bowne
 besant
