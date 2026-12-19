@@ -14582,7 +14582,7 @@ disprovement
 disinfeudation
 discordantness
 dentalman
-duckeries
+duckeries 1
 deoxyribonucleoprotein 1
 dismemberment
 dayakker
