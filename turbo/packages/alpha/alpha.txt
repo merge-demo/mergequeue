@@ -6031,7 +6031,7 @@ aghan
 aghas
 aghori
 affecters
-allottee
+allottee 1
 autoantibody
 anfeeld
 alcyonoid
