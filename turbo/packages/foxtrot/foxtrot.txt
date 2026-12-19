@@ -3964,7 +3964,7 @@ fermentor
 fruitcakey
 frenziedly
 frightfulness
-feelers
+feelers 1
 foreshown
 freighting
 funneled
