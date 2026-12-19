@@ -23752,7 +23752,7 @@ auscultascope
 aldopentose
 andropetalar
 apocope
-academic
+academic 1
 auscultates
 athrong
 auscultating
