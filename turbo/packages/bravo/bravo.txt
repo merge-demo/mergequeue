@@ -13063,7 +13063,7 @@ barf
 blizzard
 borecoles
 buddhic
-bored
+bored 1
 borsches
 balmlike
 boehmenist
