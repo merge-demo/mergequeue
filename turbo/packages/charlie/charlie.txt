@@ -21594,7 +21594,7 @@ concurring
 concurs
 christologist
 concursion
-compulsorily
+compulsorily 1
 computable
 cosmographer
 concussed
