@@ -11366,7 +11366,7 @@ disobey
 disciplinarily
 distrouser
 disciplinatory
-datchas
+datchas 1
 disciples
 discipling
 disciplining
