@@ -8856,7 +8856,7 @@ cognizableness
 characterization
 characterless
 cringes
-characterlessness
+characterlessness 1
 characterology
 coffle
 crosshead
