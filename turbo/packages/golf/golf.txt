@@ -3857,7 +3857,7 @@ geometer
 greensick
 gastroptosis
 glossophorous 1
-gonococcic
+gonococcic 1
 gigelira
 gaolerness
 gold
