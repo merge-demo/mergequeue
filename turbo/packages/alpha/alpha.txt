@@ -21622,7 +21622,7 @@ aphronia
 annexes
 applicability
 aspredo
-antirickets
+antirickets 1
 agilities
 akasha
 asprout
