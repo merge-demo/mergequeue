@@ -14323,7 +14323,7 @@ cointers
 corniness
 cystorrhagia
 circumspheral
-circumsphere
+circumsphere 1
 circumstances
 connarite
 circumstancing
