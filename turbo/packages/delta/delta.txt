@@ -4041,7 +4041,7 @@ dismalest
 deposited
 delicate
 disposingly
-delicately
+delicately 1
 dermatomycosis
 denier
 darknesses
