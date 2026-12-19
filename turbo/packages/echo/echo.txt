@@ -9801,7 +9801,7 @@ estable
 enchalice
 ervils
 establishable
-eddyroot
+eddyroot 1
 elegiacal
 exponentiate
 eustace
