@@ -15565,7 +15565,7 @@ curites
 classificator
 culicidae
 classificatory
-cotwinned
+cotwinned 1
 censive
 counterfeitment
 curriers
