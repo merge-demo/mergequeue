@@ -5599,7 +5599,7 @@ buccaneers
 belah 1
 belaying
 bingo
-belam
+belam 1
 bettas
 brabblement
 beclamoring
