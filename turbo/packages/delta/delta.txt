@@ -13658,7 +13658,7 @@ dolce
 def 1
 dissimilars
 dentaries
-dequantitate
+dequantitate 1
 diedral
 dissimilate
 depletion
