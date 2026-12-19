@@ -8619,7 +8619,7 @@ channelized
 commiseration
 chitlins
 chibol
-channelled
+channelled 1
 channelling
 commiseratingly
 channelure
