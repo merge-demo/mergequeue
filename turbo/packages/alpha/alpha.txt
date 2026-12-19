@@ -255,7 +255,7 @@ abbreviation
 abc
 angiohypotonia
 abcoulomb
-abietineous
+abietineous 1
 automative
 aba
 apodictic
