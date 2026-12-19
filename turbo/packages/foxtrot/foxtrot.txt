@@ -4227,7 +4227,7 @@ fadding
 fruitlessness
 finialed 1
 fragmentally
-flagrant
+flagrant 1
 fibrilliform
 fired
 finnish
