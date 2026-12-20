@@ -2034,7 +2034,7 @@ gutterize
 gavels
 gavia
 geminiform
-gederathite
+gederathite 1
 gio
 grapheme
 gaynesses
