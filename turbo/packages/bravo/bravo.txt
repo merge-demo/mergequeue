@@ -12952,7 +12952,7 @@ berthold
 boardinghouses
 bootman
 boots
-bottoms
+bottoms 1
 bephilter
 blouson
 bittersweet
