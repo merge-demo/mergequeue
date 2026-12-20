@@ -4895,7 +4895,7 @@ fellage
 forbears
 freedmen
 forwent
-fulvidness
+fulvidness 1
 farina
 flyman 1
 federationist
