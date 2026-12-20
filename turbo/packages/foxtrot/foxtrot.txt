@@ -10715,7 +10715,7 @@ fartlek
 fortran
 flunkeyistic
 forelaid
-fecundating
+fecundating 1
 foreganger
 fil
 fellmongering
