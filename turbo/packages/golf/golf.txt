@@ -4413,7 +4413,7 @@ gorgoneum
 guestling 1
 gutted
 guze
-ghaut
+ghaut 1
 gluer
 graces
 griffinage
