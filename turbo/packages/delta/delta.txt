@@ -5615,7 +5615,7 @@ deporter
 desaturation
 depetalize
 disorganiser
-disprivilege
+disprivilege 1
 detainingly
 depravingly 1
 dorsumbonal
