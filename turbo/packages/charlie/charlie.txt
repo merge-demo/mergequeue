@@ -6966,7 +6966,7 @@ capablest
 colubrid
 cenomanian
 calciphobic
-cenosity
+cenosity 1
 championless
 contorsive
 craighle
