@@ -8455,7 +8455,7 @@ dermochrome
 dorbug
 diambic
 devex
-diamegnetism
+diamegnetism 1
 diazepam
 diamesogamous
 delabialized
