@@ -13384,7 +13384,7 @@ anisostomous
 amlacra
 amphitheatral
 anisotrope
-anisotropically
+anisotropically 1
 anencephalotrophia
 anystidae
 aloin
