@@ -10322,7 +10322,7 @@ frondlet
 frondose
 focometer 1
 frustrated
-fikey
+fikey 1
 friendless
 foxinesses
 fosterers 1
