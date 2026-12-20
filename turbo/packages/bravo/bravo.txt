@@ -3857,7 +3857,7 @@ benzoate
 bristlemouth
 birthbed
 butterers
-barnacles
+barnacles 1
 bullpouts
 babus
 bawdrics
