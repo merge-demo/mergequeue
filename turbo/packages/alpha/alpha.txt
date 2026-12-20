@@ -22452,7 +22452,7 @@ aforenamed
 apprend
 asterina
 allegorization
-astrometry
+astrometry 1
 agric
 animalising
 astrometric
