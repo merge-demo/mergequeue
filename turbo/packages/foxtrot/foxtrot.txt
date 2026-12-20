@@ -6578,7 +6578,7 @@ fluorhydric
 fortuitist
 flyboats
 falconiform
-foaling
+foaling 1
 friary
 flunkeyism
 feltness
