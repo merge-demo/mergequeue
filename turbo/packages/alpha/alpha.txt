@@ -20709,7 +20709,7 @@ acrobatholithic
 asterion
 archenia
 anthesteriac
-allelomorph
+allelomorph 1
 associate
 alder
 anglophobe
