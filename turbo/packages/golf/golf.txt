@@ -4168,7 +4168,7 @@ graphemic
 gastroarthritis
 goodly
 guaranin
-galenoid
+galenoid 1
 gemmule
 gainful
 geographical
