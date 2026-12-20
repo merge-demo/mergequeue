@@ -4615,7 +4615,7 @@ deproceduring
 doughfoot
 drabbest
 deponer
-deaconship
+deaconship 1
 disfranchised
 deaness
 divaricating
