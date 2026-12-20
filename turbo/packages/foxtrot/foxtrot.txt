@@ -2321,7 +2321,7 @@ fixities
 fixatifs
 frize
 flagitious
-felis
+felis 1
 feminizes 1
 friday
 forbysen
