@@ -7961,7 +7961,7 @@ agglutinates
 alerta
 anorak
 annually
-adp
+adp 1
 alerters
 autotropically
 amygdules
