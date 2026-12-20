@@ -5042,7 +5042,7 @@ biogeography
 bibracteolate
 bewith
 befeather
-befooled
+befooled 1
 beeswax
 bodger
 biloculine
