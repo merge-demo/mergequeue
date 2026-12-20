@@ -3177,7 +3177,7 @@ geotropy
 guardant
 glossolabiolaryngeal
 gametoid
-garridge
+garridge 1
 ganglial
 gooier
 gie
