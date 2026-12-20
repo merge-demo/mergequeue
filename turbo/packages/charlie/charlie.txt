@@ -28972,7 +28972,7 @@ cheilotomy
 cyanic
 cricoid
 cricoids
-clawers
+clawers 1
 couper
 cricopharyngeal
 cricothyreotomy
