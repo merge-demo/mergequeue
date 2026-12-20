@@ -5679,7 +5679,7 @@ antilens
 amphidromia 1
 amphistomatic
 aggrace
-amoretti
+amoretti 1
 ardeid
 agal
 agalactic
