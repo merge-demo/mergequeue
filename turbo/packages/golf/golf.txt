@@ -1509,7 +1509,7 @@ granulomatous
 grein 1
 geotonic
 grouse
-galoped
+galoped 1
 gavelage
 guiro
 giftwrap
