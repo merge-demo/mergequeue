@@ -963,7 +963,7 @@ glomeruli 1
 gunarchy
 graptolite
 glist
-genomic
+genomic 1
 gamostele
 glottogony
 genetically
