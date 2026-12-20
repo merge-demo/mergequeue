@@ -8407,7 +8407,7 @@ enchains
 enstamp 1
 extents
 epizoic
-ensigncy
+ensigncy 1
 equals
 epizoon
 edemic
