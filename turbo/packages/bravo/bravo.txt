@@ -3047,7 +3047,7 @@ barflies
 borts
 buccinum
 branglement
-bopping
+bopping 1
 burgesses
 bartizans
 beigel
