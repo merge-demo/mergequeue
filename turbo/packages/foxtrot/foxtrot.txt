@@ -1732,7 +1732,7 @@ flourless
 foodservices
 faviform
 feasibly
-fashionmonger
+fashionmonger 1
 flighted
 fascio
 floats
