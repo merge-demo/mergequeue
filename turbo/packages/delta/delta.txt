@@ -13463,7 +13463,7 @@ dishabited
 disrest
 disillusionment
 disguiseless
-despotism
+despotism 1
 droyl
 disrobement
 disrober
