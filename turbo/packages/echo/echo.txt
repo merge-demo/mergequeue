@@ -6447,7 +6447,7 @@ environments
 exercisable
 ensorcellment
 ensorrow
-encumberment
+encumberment 1
 endometriosis
 epuloid
 embolismus
