@@ -8948,7 +8948,7 @@ extrasensuous
 emotiomotor
 extrovertive
 echoers
-enables
+enables 1
 enzymatic
 expatiators
 erring
