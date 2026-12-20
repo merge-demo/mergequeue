@@ -6493,7 +6493,7 @@ giglio
 gapeworms
 gurry
 glycols
-grit
+grit 1
 guirlande
 graduatical
 ghazel
