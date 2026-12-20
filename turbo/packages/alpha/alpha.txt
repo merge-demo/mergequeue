@@ -19097,7 +19097,7 @@ arulo
 archpolitician
 archprelate
 archprelatic
-abelian
+abelian 1
 adjudicator
 askingly
 approvals
