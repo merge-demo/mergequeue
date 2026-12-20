@@ -2803,7 +2803,7 @@ elves
 emergently
 elenchize
 ecthlipsis
-eath
+eath 1
 electrocutes
 effeminately
 etymol
