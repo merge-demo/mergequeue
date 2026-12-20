@@ -12764,7 +12764,7 @@ donative
 disloyalist
 decliner 1
 disloyally
-disloyalty
+disloyalty 1
 decrepity
 downcomer
 doored
