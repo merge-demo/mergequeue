@@ -10879,7 +10879,7 @@ esclandre 1
 exsolve
 emmetropia
 eutectic
-embryoplastic
+embryoplastic 1
 esthetic
 enchaser
 electrothanasia
