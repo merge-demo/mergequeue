@@ -16842,7 +16842,7 @@ banging
 brachycephaly
 buffa
 brumbee
-bacterioid
+bacterioid 1
 brassware
 bicolligate
 buffable
