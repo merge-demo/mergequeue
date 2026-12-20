@@ -5231,7 +5231,7 @@ fluxroot
 frugally
 fratcheous
 flavid
-fluctuosity
+fluctuosity 1
 fortemente
 foetiferous
 forecastingly
