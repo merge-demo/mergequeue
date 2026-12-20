@@ -25582,7 +25582,7 @@ clericum
 corp
 corpn
 corpora
-corporacies
+corporacies 1
 calcic
 corporalcy
 corporale
