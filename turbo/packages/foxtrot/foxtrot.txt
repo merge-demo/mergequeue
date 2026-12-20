@@ -11382,7 +11382,7 @@ ferromagneticism
 flashlamp
 feteless
 furnariides 1
-flect
+flect 1
 facies
 furnish
 fluorindine
