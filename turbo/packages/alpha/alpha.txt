@@ -1800,7 +1800,7 @@ actability
 articulare
 alizarine
 anastalsis
-acephali
+acephali 1
 afterage
 apprehendable
 anthropomorphous
