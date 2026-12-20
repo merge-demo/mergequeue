@@ -22863,7 +22863,7 @@ assemblages
 alphenic
 anyhow
 assonate
-avidness
+avidness 1
 atmosphereless
 announces
 almendro
