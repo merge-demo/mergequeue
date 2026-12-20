@@ -6387,7 +6387,7 @@ fashionability
 fimbriatum
 fragrantness
 floreal
-funiliform
+funiliform 1
 fruited
 finick
 fetichic
