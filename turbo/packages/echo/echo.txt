@@ -13874,7 +13874,7 @@ engagingness
 excoriation
 emandibulate
 extraparental
-extroverts
+extroverts 1
 encyst
 endgame
 extraneity
