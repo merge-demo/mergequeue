@@ -9209,7 +9209,7 @@ bipinnated
 bipinnatipartite
 butyrals
 bow
-bipinnatisect
+bipinnatisect 1
 bobsledding
 betassel
 brighter
