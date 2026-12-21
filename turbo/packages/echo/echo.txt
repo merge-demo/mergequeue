@@ -11231,7 +11231,7 @@ encrotchet
 externalistic
 exserts
 earthquake
-exundate
+exundate 1
 ectoloph
 entelluses
 ethnologic
