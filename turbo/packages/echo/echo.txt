@@ -12201,7 +12201,7 @@ episynthetic
 excur 1
 ensigns
 epiphanizing
-elevener
+elevener 1
 erodable
 edriasteroidea
 ergotine
