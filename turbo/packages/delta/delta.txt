@@ -2302,7 +2302,7 @@ deliberant
 decentralising
 disthene
 duckhunting 1
-decentralize
+decentralize 1
 dewatering
 decentralizing
 daphne
