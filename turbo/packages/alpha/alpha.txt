@@ -9977,7 +9977,7 @@ abluents
 activator
 assayer
 ambaris
-afshah
+afshah 1
 ambas
 attestation
 ambassade
