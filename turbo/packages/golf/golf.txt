@@ -8788,7 +8788,7 @@ gymnastically
 gorge
 greenling
 grogram
-galactoscope
+galactoscope 1
 glaserite
 gatherable
 gentilism 1
