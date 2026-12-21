@@ -2076,7 +2076,7 @@ defaced
 devolution
 disproportionally 1
 decal
-dodecylic
+dodecylic 1
 dilatory
 decalage
 dinghy
