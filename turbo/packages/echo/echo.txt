@@ -5041,7 +5041,7 @@ enrage 1
 enamellar
 exemplum
 eyelid
-editorialized
+editorialized 1
 endoaortitis
 entoolitic
 economization
