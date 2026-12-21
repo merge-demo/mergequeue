@@ -7474,7 +7474,7 @@ ephippia 1
 enfortune
 earthmover
 esterify
-endeign
+endeign 1
 eugenia
 epidiascopic
 effluency
