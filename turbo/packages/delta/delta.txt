@@ -16883,7 +16883,7 @@ dreading
 demonstrandum 1
 distemperment
 descriptory
-dreadly
+dreadly 1
 dreadlocks
 dreadnought
 disport
