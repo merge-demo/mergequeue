@@ -1153,7 +1153,7 @@ dasypus
 defencelessly
 duxelles
 dispersively
-daimios
+daimios 1
 diploconical
 declericalize
 dimera
