@@ -9604,7 +9604,7 @@ diplobacterium
 disruption 1
 dihybridism
 dihybrids
-disfunctions
+disfunctions 1
 dotation
 dupers
 dihydrochloride
