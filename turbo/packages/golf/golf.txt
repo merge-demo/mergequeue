@@ -2245,7 +2245,7 @@ gradation 1
 glasswort
 glarry
 gospeller
-gangrel
+gangrel 1
 grandpaternal
 glamoury
 guglio
