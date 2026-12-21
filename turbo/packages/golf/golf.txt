@@ -1283,7 +1283,7 @@ glike
 granch
 giddying
 gable 1
-ginkgo
+ginkgo 1
 gestation
 garefowl
 garetta
