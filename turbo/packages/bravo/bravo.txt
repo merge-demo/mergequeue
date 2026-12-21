@@ -9942,7 +9942,7 @@ bravas 1
 boree
 brian
 bx
-bituminous
+bituminous 1
 bisecting
 bilinguality 1
 bridleman
