@@ -6961,7 +6961,7 @@ bespread 1
 besmile
 besmiled
 basipterygial
-bobtailing
+bobtailing 1
 bradykinesis
 bathhouse
 bunns
