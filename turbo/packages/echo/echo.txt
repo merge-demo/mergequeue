@@ -4902,7 +4902,7 @@ endamebae
 equiv
 eveck
 eudemons
-extradictable
+extradictable 1
 endamoebas
 endamoebidae
 equations
