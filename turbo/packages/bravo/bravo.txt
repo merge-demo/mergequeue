@@ -1140,7 +1140,7 @@ bedimmed
 boatload
 brindled
 bluethroat
-bargestone
+bargestone 1
 breakwind
 battercake
 bello
