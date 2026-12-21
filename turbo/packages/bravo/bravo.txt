@@ -4448,7 +4448,7 @@ boomeranged
 benegro
 billard
 bromizer
-bebopper
+bebopper 1
 blackrag
 batteler
 bakie
