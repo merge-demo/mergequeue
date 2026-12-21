@@ -12100,7 +12100,7 @@ ballyhooed
 brooks
 bostrychoid
 brujeria
-banefully
+banefully 1
 beanery
 bagpudding
 bogach
