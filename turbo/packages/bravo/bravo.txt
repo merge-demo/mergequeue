@@ -4773,7 +4773,7 @@ billfold 1
 barbarize
 bucktails
 bronchially
-benet
+benet 1
 burking
 barrener
 brecciating
