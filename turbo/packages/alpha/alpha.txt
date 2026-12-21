@@ -22970,7 +22970,7 @@ annary
 atriocoelomic
 atriopore
 atrip
-asthenopic
+asthenopic 1
 argyraspides
 asquat
 archaical
