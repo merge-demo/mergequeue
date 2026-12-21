@@ -2766,7 +2766,7 @@ drawhorse
 despited
 dearies
 dives
-doubtable
+doubtable 1
 dihydrate
 dahomeyan
 decrassified
