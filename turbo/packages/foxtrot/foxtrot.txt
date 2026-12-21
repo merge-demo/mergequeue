@@ -11447,7 +11447,7 @@ fiducially
 fluviose
 furrily
 frigage
-frostless
+frostless 1
 fathoms
 fusible
 fluorbenzene
