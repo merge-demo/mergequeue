@@ -29764,7 +29764,7 @@ crookesite
 chemist
 crookheaded
 circule
-crooknecked
+crooknecked 1
 concessionaires
 coset
 causticize
