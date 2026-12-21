@@ -6332,7 +6332,7 @@ enserfed
 ekamanganese
 enshade
 enshawl
-espace
+espace 1
 eaglelike
 ensheathe
 excitomotion
