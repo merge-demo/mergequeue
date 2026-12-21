@@ -826,7 +826,7 @@ ectype
 epicarpal
 enwrite
 erythrinidae
-eral 1
+eral 2
 endocyst
 excrescent
 extremest
