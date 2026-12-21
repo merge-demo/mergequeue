@@ -10648,7 +10648,7 @@ blindly
 brotulid
 begarnish
 blearing
-blearness
+blearness 1
 bleated
 bridlers 1
 butcherdom
