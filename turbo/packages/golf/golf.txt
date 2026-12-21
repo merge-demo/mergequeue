@@ -1045,7 +1045,7 @@ ganglioid 1
 ganglioma
 gangliomas
 gigahertzes
-ganglionate
+ganglionate 1
 ganglionated
 gymnoconia
 gore
