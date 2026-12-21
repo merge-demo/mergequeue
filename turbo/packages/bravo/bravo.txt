@@ -11298,7 +11298,7 @@ bummle
 bachelor
 beerocracy
 blown
-bananas
+bananas 1
 blowoff
 blowouts
 bedels
