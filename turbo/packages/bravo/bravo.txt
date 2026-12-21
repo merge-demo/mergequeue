@@ -12372,7 +12372,7 @@ boombox
 beget
 bluishness
 bedizening
-bulgarian
+bulgarian 1
 bergeres
 beele
 boonk
