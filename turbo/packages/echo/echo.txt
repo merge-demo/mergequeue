@@ -6667,7 +6667,7 @@ enright
 enterotoxemia
 encarnadine
 enterotoxication
-enlight
+enlight 1
 equestrianize
 eclipser
 enspirit
