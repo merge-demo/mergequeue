@@ -1247,7 +1247,7 @@ gravures
 grogged
 ganglionectomy
 grayhound
-galactostasis
+galactostasis 1
 gonglike
 grassman
 garbill
