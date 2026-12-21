@@ -9093,7 +9093,7 @@ anthracoid
 alloxuraemia
 alloxuremia
 alveolary
-anadicrotic
+anadicrotic 1
 alphyl
 amidoacetal
 anaeroplastic
