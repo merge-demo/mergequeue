@@ -21769,7 +21769,7 @@ antiberiberin
 antiphonic 1
 assents
 asseour
-assert
+assert 1
 ahnfeltia
 asserta
 albanenses
