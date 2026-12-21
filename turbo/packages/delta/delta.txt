@@ -1347,7 +1347,7 @@ doggerelize 1
 dompt
 damagement
 discerners 1
-duelli
+duelli 1
 definer
 dauphine
 dauphines
