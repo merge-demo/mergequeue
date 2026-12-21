@@ -9717,7 +9717,7 @@ epistomata
 embargo
 erethism
 empyrical
-envapor
+envapor 1
 exegetical
 essayed
 evolutionally
