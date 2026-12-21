@@ -9035,7 +9035,7 @@ galvanizations
 girned
 glacis
 guzzlers
-glory
+glory 1
 grifting
 graving
 gritstone
