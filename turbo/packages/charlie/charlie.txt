@@ -4814,7 +4814,7 @@ carlist
 carposporous
 carpsucker
 cavalierish
-connotive
+connotive 1
 chem
 crosspost
 circuitmen
