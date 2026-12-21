@@ -22571,7 +22571,7 @@ counterbid
 conking
 conn
 connaraceous
-connate
+connate 1
 connately
 connateness
 crinate
