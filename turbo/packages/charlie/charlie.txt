@@ -18610,7 +18610,7 @@ cadillacs 1
 cystomata
 coinclination
 coachability
-coincorporate
+coincorporate 1
 condemnation
 coindicant
 coiner
