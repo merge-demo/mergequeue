@@ -1023,7 +1023,7 @@ fren
 fumosity
 feverweed
 fluidities
-fretful
+fretful 1
 filicornia
 flatboats 1
 finalists
