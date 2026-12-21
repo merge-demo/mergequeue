@@ -2086,7 +2086,7 @@ expropriatory 1
 enent
 ectocarpus
 emma
-enfeoffment
+enfeoffment 1
 emblematist
 enclosable
 enterolysis
