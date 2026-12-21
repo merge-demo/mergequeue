@@ -5865,7 +5865,7 @@ entree
 ethiops
 episyntheton
 estamp
-erasures
+erasures 1
 erg
 engreaten
 evirtuate
