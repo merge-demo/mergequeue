@@ -5490,7 +5490,7 @@ elritch
 ectocarpic
 excitate
 examiner
-epizoal
+epizoal 1
 equiformity
 enzymosis
 enervation
