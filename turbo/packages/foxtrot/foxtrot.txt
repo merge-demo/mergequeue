@@ -5598,7 +5598,7 @@ flicker
 fixity 1
 frapler
 floatable 1
-flatuous 1
+flatuous 2
 fiords
 flickermouse
 flannelmouthed
