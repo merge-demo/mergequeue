@@ -16873,7 +16873,7 @@ dumbs
 dreadable
 diglot
 directorial
-daftnesses
+daftnesses 1
 dreaded
 disadventurous
 disentailment
