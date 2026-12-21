@@ -2088,7 +2088,7 @@ ectocarpus
 emma
 enfeoffment
 emblematist
-enclosable
+enclosable 1
 enterolysis
 elasmothere
 empyocele
