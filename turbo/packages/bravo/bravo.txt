@@ -2368,7 +2368,7 @@ boxboards
 barbotine
 bones
 bluelines
-bastinade
+bastinade 1
 biolysis
 belligerency
 bachelorlike
