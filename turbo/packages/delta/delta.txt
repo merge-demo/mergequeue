@@ -9110,7 +9110,7 @@ derma
 didelphid
 dhoty
 dispunct
-dichoptic
+dichoptic 1
 dyslexias
 didelphidae
 discursive
