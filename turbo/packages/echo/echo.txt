@@ -5399,7 +5399,7 @@ eightsman 1
 example
 elsewhither
 electronvolt
-ergotization
+ergotization 1
 endowment
 ectene
 excantation
