@@ -5638,7 +5638,7 @@ fuddle 1
 fulgurata
 firetop
 flimflamming
-flimflams
+flimflams 1
 favouritism
 flimsier
 fishbolt
