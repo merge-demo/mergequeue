@@ -24103,7 +24103,7 @@ abrine
 apogenous
 arrtez
 autoette
-antigenicity
+antigenicity 1
 autofrettage
 angulation
 armament
