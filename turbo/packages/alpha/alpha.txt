@@ -17438,7 +17438,7 @@ applot
 airship
 adiate
 antiarchi
-apothegmatist
+apothegmatist 1
 acy
 atriensis
 antiattrition
