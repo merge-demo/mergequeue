@@ -4457,7 +4457,7 @@ disauthorize
 demetricize
 draughtmanship
 deceits
-diceplay
+diceplay 1
 dpt
 damns
 duress
