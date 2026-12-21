@@ -4944,7 +4944,7 @@ diacrisis
 dicrostonyx
 defailment
 displeased
-duranta
+duranta 1
 demoralized
 demoralizers
 draughty
