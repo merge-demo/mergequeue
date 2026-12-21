@@ -6362,7 +6362,7 @@ causes
 cgm
 crimison
 confederator
-causeuses
+causeuses 1
 cannellated
 clubfeet
 causidical
