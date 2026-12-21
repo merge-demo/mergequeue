@@ -444,7 +444,7 @@ gardenable
 gammexane
 grapefruits
 garrote
-gallantness
+gallantness 1
 goldless
 galipoidine
 galei
