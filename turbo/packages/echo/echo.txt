@@ -1120,7 +1120,7 @@ esterification
 elatrometer
 electrotypes
 epicaridea
-epitrichial
+epitrichial 1
 exsanguinated
 ejectee
 enarm
