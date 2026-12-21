@@ -15324,7 +15324,7 @@ batrachotoxin
 birdwitted 1
 bridewort
 bridge
-basiliscan
+basiliscan 1
 bighorn
 budtime
 bridgebuilder
