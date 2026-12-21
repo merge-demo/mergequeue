@@ -10142,7 +10142,7 @@ duckbills
 deadly
 dingdonged
 deltidia
-diverticulate
+diverticulate 1
 diploblastic
 defogging
 downy 1
