@@ -8022,7 +8022,7 @@ euthenist
 equuleus
 encoop
 electrodentistry
-ergs
+ergs 1
 enterritoriality 1
 expilate
 eggar
