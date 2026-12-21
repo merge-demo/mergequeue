@@ -62,7 +62,7 @@ faster
 fibrolite
 flimflam
 flannelmouth
-fconv
+fconv 1
 fabulously
 facebar
 forefatherly
