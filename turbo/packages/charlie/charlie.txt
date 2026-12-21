@@ -8714,7 +8714,7 @@ chapelize
 chirpier
 cellarmen
 coccolithophorid
-chapellany
+chapellany 1
 chapelled
 cimnel
 conciliation
