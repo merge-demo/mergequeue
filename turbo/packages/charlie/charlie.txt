@@ -12533,7 +12533,7 @@ chronaxie
 chronic 1
 chronica
 chronicle
-clattertrap
+clattertrap 1
 chronicling
 chronicon
 chronics
