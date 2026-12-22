@@ -712,7 +712,7 @@ germanistic 1
 gawn
 gladdest
 grounds
-gersdorffite
+gersdorffite 1
 gesticulate
 gentianic
 gor
