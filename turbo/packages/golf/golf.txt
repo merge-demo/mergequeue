@@ -2988,7 +2988,7 @@ goldenknop
 gaps
 goatherdess
 guildsmen
-geomancy 1
+geomancy 2
 garnered
 glosser
 gushingness
