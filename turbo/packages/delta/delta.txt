@@ -8338,7 +8338,7 @@ dyne
 dejerate
 dargue
 daemonies
-disruptable
+disruptable 1
 dioestrum
 disincline
 depredation
