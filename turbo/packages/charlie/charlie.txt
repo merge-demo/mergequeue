@@ -17941,7 +17941,7 @@ coelect
 cystonephrosis
 coelection
 coelector
-coreless
+coreless 1
 cloacean
 chololith 1
 captiving
