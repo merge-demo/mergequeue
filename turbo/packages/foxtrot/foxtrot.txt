@@ -8352,7 +8352,7 @@ frumentation
 faradmeter
 forgot
 frontenis
-fightable
+fightable 1
 forking
 flaveria
 freedoms
