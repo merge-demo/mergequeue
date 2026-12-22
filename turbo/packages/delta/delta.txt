@@ -2720,7 +2720,7 @@ delectable
 duetto
 decorating
 daukin
-decuple
+decuple 1
 dont 1
 discounsel
 deedful
