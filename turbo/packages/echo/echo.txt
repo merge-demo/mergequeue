@@ -11216,7 +11216,7 @@ endfile
 englyns
 eely
 exceptionably
-effulgently
+effulgently 1
 excisemanship
 evangelistary
 enthronements
