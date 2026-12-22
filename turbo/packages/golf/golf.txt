@@ -4373,7 +4373,7 @@ gnathion
 graphicalness 1
 grylli
 gunky
-guz
+guz 1
 glottochronology
 gardened
 galvanoscope
