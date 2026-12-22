@@ -17743,7 +17743,7 @@ adaptationally
 adjacencies
 amblycephalidae
 anthorine
-affinitatively
+affinitatively 1
 appliable
 appliance
 apocentre
