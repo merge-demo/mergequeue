@@ -7700,7 +7700,7 @@ demonically
 devilet
 duits
 dismembrate
-defuse
+defuse 1
 downby
 darwinism
 devilfish
