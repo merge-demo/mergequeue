@@ -13515,7 +13515,7 @@ briquette
 bouch
 blacksmith
 boucharde
-belime
+belime 1
 baccae 1
 blackbrush
 barometrography
