@@ -8789,7 +8789,7 @@ deftness
 dj
 dinettes
 diabolized
-dansant
+dansant 1
 dwined
 dictations
 diffident
