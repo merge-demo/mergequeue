@@ -2534,7 +2534,7 @@ elaborations
 edits
 elections
 euonymous
-endosmose
+endosmose 1
 egremoigne
 encomiologic
 expeditely
