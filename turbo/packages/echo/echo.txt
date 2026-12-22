@@ -12185,7 +12185,7 @@ empiriocritical
 exercent
 ephemera
 execute
-exceptor
+exceptor 1
 extravagancies
 enquicken
 eyewaters
