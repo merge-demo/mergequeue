@@ -1952,7 +1952,7 @@ acetylperoxide
 arbitrary
 antiacid
 acetylphenylhydrazine
-aslope
+aslope 1
 affinite
 acetylphenol
 agogic
