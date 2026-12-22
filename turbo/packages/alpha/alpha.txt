@@ -2529,7 +2529,7 @@ anglicize
 allozooid
 acomous
 amphikaryon 1
-abolitionists
+abolitionists 1
 anchoretic
 aconative
 acondylose
