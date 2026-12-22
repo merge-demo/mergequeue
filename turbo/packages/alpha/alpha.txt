@@ -14104,7 +14104,7 @@ atlantis
 asbestiform
 anaptychus
 antiroyalist
-ankyloglossia
+ankyloglossia 1
 araneids
 antedates
 antedating
