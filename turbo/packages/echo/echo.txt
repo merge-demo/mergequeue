@@ -1045,7 +1045,7 @@ enslavedness
 emblem
 epipleura
 elberta
-expeditions
+expeditions 1
 exadversum
 erugo 1
 etchareottine
