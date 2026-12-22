@@ -8674,7 +8674,7 @@ defeminised
 diaspore
 diastalses
 dum
-dovekey
+dovekey 1
 diastalsis
 diglossia
 dimer
