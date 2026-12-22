@@ -15916,7 +15916,7 @@ daydream
 dotages
 doubleword
 darned
-duddle
+duddle 1
 disesteemed
 diesis
 drawlingly
