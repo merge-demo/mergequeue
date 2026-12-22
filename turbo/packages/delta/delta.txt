@@ -11682,7 +11682,7 @@ discoach
 discoverable
 distilland
 disworth
-dorms
+dorms 1
 discoverer
 diabolised
 decancellation
