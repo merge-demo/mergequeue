@@ -7397,7 +7397,7 @@ elvan
 encolumn
 etruria 1
 exigences
-etalon
+etalon 1
 eluvivia
 encheat
 escarpment
