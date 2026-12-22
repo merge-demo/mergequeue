@@ -16819,7 +16819,7 @@ abscoulomb
 algarsyf
 aphorise
 aphorismer
-aphorismical
+aphorismical 1
 acanthopore
 agnoete
 aphorismos
