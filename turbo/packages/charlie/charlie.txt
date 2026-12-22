@@ -22112,7 +22112,7 @@ couvert
 conformations
 canoe
 clochette
-conformator
+conformator 1
 conformed
 conformer
 coercibleness
