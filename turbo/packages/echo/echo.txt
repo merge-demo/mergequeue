@@ -13767,7 +13767,7 @@ enki
 epithalamial
 ergmeter
 entone
-effusely
+effusely 1
 exodontist
 ethnize
 entomogenous
