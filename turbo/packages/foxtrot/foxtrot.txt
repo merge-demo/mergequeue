@@ -8698,7 +8698,7 @@ fuzziness
 frumpish
 fosset
 fid
-frisette
+frisette 1
 fraudulence
 finalist
 ferther
