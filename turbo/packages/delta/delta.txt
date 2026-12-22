@@ -4467,7 +4467,7 @@ dovetailing
 diazotization
 demibeast
 demibelt
-deuterate
+deuterate 1
 dinornithes
 dyspareunia
 deerstalker
