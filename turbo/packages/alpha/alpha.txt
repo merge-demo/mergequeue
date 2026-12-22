@@ -16666,7 +16666,7 @@ aperiodically
 ambulanced
 average
 aperiodicity
-acaroid
+acaroid 1
 apert
 arsonation
 asperates
