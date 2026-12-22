@@ -28376,7 +28376,7 @@ crawl
 cashdrawer
 crawled
 cuterebra
-chaptalized
+chaptalized 1
 cierzos 1
 contributing
 crawlerize
