@@ -6070,7 +6070,7 @@ geyerite
 genetrix
 glovemen 1
 glycemia
-griddle
+griddle 1
 gownsman
 gullishly
 guttiest
