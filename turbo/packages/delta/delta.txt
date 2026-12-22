@@ -3367,7 +3367,7 @@ dialling 1
 decolor
 disrestore
 dynagraph
-dithionate 1
+dithionate 2
 deflagrator
 deflating
 discommend
