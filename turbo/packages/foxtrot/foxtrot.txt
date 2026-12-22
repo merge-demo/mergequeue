@@ -10443,7 +10443,7 @@ flaxtail
 frontwards
 fragrant
 fermatian
-fungitoxic
+fungitoxic 1
 fingerhook
 fribblers
 ferruling
