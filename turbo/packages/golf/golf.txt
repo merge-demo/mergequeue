@@ -4015,7 +4015,7 @@ gesticulated
 grotzen
 gymnorhinal
 gouter 1
-gesticulates
+gesticulates 1
 ginnier 1
 gubbings
 gellert
