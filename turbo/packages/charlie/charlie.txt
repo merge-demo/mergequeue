@@ -3509,7 +3509,7 @@ capsulogenous
 cataphyllum 1
 callus
 capsulolenticular
-capsulopupillary
+capsulopupillary 1
 chromospheres
 capsulorrhaphy
 convocationally
