@@ -9216,7 +9216,7 @@ facts
 frostfishes
 flagmaking 1
 flannelbush
-flashier
+flashier 1
 finnac
 forpining
 frivolism
