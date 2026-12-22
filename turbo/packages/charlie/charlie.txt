@@ -22113,7 +22113,7 @@ conformations
 canoe
 clochette
 conformator
-conformed
+conformed 1
 conformer
 coercibleness
 cumbered
