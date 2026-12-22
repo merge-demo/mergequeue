@@ -6055,7 +6055,7 @@ floriation
 freet
 fertilize
 frizz 1
-farting
+farting 1
 flavorfulness
 fractionated
 fungiform
