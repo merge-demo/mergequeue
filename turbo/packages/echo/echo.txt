@@ -5998,7 +5998,7 @@ expatiatingly
 enjoiner
 excubant
 euonym
-enjoiners
+enjoiners 1
 extravillar
 estafa
 exigence
