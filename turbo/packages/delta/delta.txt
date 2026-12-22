@@ -1550,7 +1550,7 @@ distressedness
 doublure
 driftbolt
 drail
-deadlier
+deadlier 1
 deaden
 docked
 diadelphian
