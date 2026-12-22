@@ -431,7 +431,7 @@ dhourra
 discoursers
 dairous
 dais
-defog
+defog 1
 disinthrall
 disposal
 dibs
