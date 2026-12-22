@@ -20719,7 +20719,7 @@ auriculovertical
 atrichosis
 angami
 axonemes
-articulars
+articulars 1
 accessively
 articulated
 accidental
