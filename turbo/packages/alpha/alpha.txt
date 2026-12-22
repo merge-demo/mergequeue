@@ -11897,7 +11897,7 @@ alconde
 analogousness 1
 analogue
 analphabet
-analphabete
+analphabete 1
 amphibium
 angelus
 acyanopsia
