@@ -5706,7 +5706,7 @@ arthrodial
 adulter
 agamemnon
 antiquely
-aeolistic
+aeolistic 1
 afterwash
 agamete
 atrypoid
