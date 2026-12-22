@@ -18813,7 +18813,7 @@ archeocyte
 acneform
 archeolithic
 ankhs
-archeopteryx
+archeopteryx 1
 anastomose
 auctioneers
 afflict
