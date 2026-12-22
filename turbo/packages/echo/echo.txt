@@ -2955,7 +2955,7 @@ eloined
 endonuclear
 elicits
 engagee
-equaeval
+equaeval 1
 epihydrinic
 elides
 electrotropism
