@@ -9805,7 +9805,7 @@ detonators
 descendant
 dinosaur
 dilutedly
-duresses
+duresses 1
 duelist
 dilutely
 draffish
