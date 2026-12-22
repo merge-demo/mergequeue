@@ -12174,7 +12174,7 @@ dodoisms
 disfranchises
 drosophilae
 depel
-dudgeon
+dudgeon 1
 deride
 discoursiveness
 deliquesce
