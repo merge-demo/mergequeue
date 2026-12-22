@@ -2134,7 +2134,7 @@ epitria
 exoneration
 electrosurgical
 endleaf
-enfoil
+enfoil 1
 exterminatress
 emasculates
 enanthematous
