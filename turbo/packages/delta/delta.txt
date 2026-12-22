@@ -6636,7 +6636,7 @@ dustband
 dipped
 dictyotaceae
 desertfully
-deserticolous
+deserticolous 1
 disturbor
 demotion
 driers
