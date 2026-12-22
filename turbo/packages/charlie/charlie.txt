@@ -8082,7 +8082,7 @@ chaffman
 culicines
 codiniac
 curries
-coracosteon
+coracosteon 1
 continent
 convocating
 carcer
