@@ -2601,7 +2601,7 @@ diplocephalous 1
 decoat
 decoct
 demiquaver
-dashes
+dashes 1
 decoctive
 deaminizing
 demishirt
