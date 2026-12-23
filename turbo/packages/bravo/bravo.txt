@@ -11247,7 +11247,7 @@ bescouring
 bullfight
 bewail
 burez
-brightening
+brightening 1
 biod 1
 bertrand
 bertha
