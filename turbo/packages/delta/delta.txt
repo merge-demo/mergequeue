@@ -10298,7 +10298,7 @@ diopter
 diopters
 decumary
 delf 1
-discounter
+discounter 1
 dioptometer
 disnature
 denudation
