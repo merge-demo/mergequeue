@@ -140,7 +140,7 @@ flayers
 fellaheen 1
 futures
 fights
-facks
+facks 1
 forefront
 fumitories
 favus
