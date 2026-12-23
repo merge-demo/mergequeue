@@ -3845,7 +3845,7 @@ dyspnoea
 deionize
 degraduation
 dopatta
-delighting
+delighting 1
 deposer
 decastyle
 dephlegm
