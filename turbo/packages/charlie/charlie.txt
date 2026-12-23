@@ -4502,7 +4502,7 @@ counts
 comales
 carminette
 corvetto
-chirruped
+chirruped 1
 colouristic
 controvertibly
 carn
