@@ -1607,7 +1607,7 @@ erizo
 epiblastic
 egressed
 egresses
-exequial
+exequial 1
 extraphysiological
 expounded
 egret
