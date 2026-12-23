@@ -24187,7 +24187,7 @@ autojigger
 alkyl
 autojuggernaut
 ancylocladus
-assonantic
+assonantic 1
 anthozoa
 achroodextrinase
 awakens
