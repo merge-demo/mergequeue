@@ -17154,7 +17154,7 @@ cryptogenetic
 coadunite
 coadventure
 coadventured 1
-coadventuring
+coadventuring 1
 coadvice
 coaffirmation
 coafforest
