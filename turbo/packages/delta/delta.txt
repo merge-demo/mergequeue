@@ -4695,7 +4695,7 @@ dropkicker
 digoneutic
 decking
 derealization
-declaration
+declaration 1
 drifting
 disheveling
 ducklar
