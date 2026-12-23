@@ -4835,7 +4835,7 @@ greisen
 gritter
 gunnel
 gleg
-gigantize
+gigantize 1
 greenings
 goiterogenic
 gladfulness
