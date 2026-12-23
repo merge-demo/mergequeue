@@ -18626,7 +18626,7 @@ abundances
 arccos
 appomattoc
 apostume
-assiduousness
+assiduousness 1
 anhematosis
 arch
 anteriorness
