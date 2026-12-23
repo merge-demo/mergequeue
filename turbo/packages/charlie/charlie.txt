@@ -31391,7 +31391,7 @@ chemotropic
 camoufleurs 1
 curiologically
 curiologics
-chewable
+chewable 1
 couldron 1
 colophon
 curios
