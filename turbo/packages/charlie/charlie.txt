@@ -26956,7 +26956,7 @@ countermanding
 countermaneuver
 countfish
 columbotitanate
-colorable
+colorable 1
 chevaux
 countermarching
 complexification
