@@ -8315,7 +8315,7 @@ facelift
 funniest
 favuses
 foryield 1
-furnished
+furnished 1
 fautorship
 fodge
 fusate
