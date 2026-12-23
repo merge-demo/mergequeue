@@ -10072,7 +10072,7 @@ amerceable 1
 asquirm
 ambivalence
 ambiversion
-arrect
+arrect 1
 amble
 apanteles
 ambleocarpus
