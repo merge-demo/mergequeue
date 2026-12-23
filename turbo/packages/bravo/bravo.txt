@@ -6433,7 +6433,7 @@ blanchers
 ballast
 bisulcate
 bulldogged
-biostratigraphy
+biostratigraphy 1
 borderings
 burseraceae
 bergmannite
