@@ -22002,7 +22002,7 @@ antireligiosity
 assume
 araneidal
 apophis
-anthography
+anthography 1
 assumers
 appellors
 aircrewmen
