@@ -543,7 +543,7 @@ bayok
 blasthole
 bafflingness
 barometrical 1
-bioscope
+bioscope 1
 backvelder
 blastodermic
 baufrey
