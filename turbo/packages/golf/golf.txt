@@ -10040,7 +10040,7 @@ gleans
 geometrised 1
 gazebos
 glaistig
-gammation
+gammation 1
 gargoyles
 gnathonic
 greasing 1
