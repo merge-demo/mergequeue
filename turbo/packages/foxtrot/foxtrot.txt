@@ -5918,7 +5918,7 @@ flogs
 fermis
 foeticidal 1
 flybane
-formose
+formose 1
 foveola
 firker
 freyr
