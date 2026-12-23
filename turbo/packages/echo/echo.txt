@@ -3385,7 +3385,7 @@ epiploon
 equiparate
 embargoes
 endocrinologist 1
-eavedropper
+eavedropper 1
 embark
 epichorial
 embarkations
