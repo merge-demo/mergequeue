@@ -12342,7 +12342,7 @@ dichromaticism
 deathweed
 dishcloth
 dishcloths
-disparkle
+disparkle 1
 desulfured
 distraint
 dupable
