@@ -13986,7 +13986,7 @@ druggister
 desalter
 distorters
 distorting
-dignity
+dignity 1
 dactylioglyphy
 dolomitised
 decasualising
