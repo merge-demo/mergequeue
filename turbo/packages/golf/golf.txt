@@ -8517,7 +8517,7 @@ gulpers
 genie
 gabling
 ginglymus
-gluttoness
+gluttoness 1
 grouchingly
 grownups
 geomedical
