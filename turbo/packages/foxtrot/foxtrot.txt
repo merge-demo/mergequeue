@@ -2461,7 +2461,7 @@ falla 1
 fornax
 ferruginated
 flowable
-fungal
+fungal 1
 foliocellosis
 fairnesses
 firelocks
