@@ -2271,7 +2271,7 @@ assessee
 apsid
 anabas
 arsenicate
-areographer
+areographer 1
 acichloride
 aciculae
 amended
