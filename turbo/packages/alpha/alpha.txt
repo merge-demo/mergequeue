@@ -2526,7 +2526,7 @@ alpiste
 agria
 acomia
 anglicize
-allozooid
+allozooid 1
 acomous
 amphikaryon 1
 abolitionists
