@@ -2283,7 +2283,7 @@ flypasts
 fumaria
 forshape
 full 1
-flavones
+flavones 1
 finlandization
 filamentiferous
 fantails
