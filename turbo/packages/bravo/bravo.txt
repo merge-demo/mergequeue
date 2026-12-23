@@ -5688,7 +5688,7 @@ belie
 belied
 bridalty
 blatancy
-brawniness
+brawniness 1
 branle
 beliefful
 bikram
