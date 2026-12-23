@@ -3380,7 +3380,7 @@ cervelas
 cyclopite
 coenact
 comfits
-cappings
+cappings 1
 coagencies
 capple
 cappuccino
