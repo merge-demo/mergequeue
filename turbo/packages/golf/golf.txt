@@ -6808,7 +6808,7 @@ garbleable
 goniunia
 groceteria
 goitrogen
-gonoblast
+gonoblast 1
 girders
 glossodynamometer 1
 goodwill
