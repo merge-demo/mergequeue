@@ -7387,7 +7387,7 @@ gallberry
 glochidial
 gossips 1
 glomerule 1
-gilthead
+gilthead 1
 glyptograph
 gallach
 gynostemia
