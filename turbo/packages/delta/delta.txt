@@ -3228,7 +3228,7 @@ disrelation
 defencive
 dents 1
 defend
-dikast
+dikast 1
 dolmenic
 demimondaine
 distrainor
