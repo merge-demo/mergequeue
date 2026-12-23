@@ -15745,7 +15745,7 @@ dormice
 dishpans
 dormilona
 dormitive
-dormitories
+dormitories 1
 dissenting
 dimwits
 dormouse 1
