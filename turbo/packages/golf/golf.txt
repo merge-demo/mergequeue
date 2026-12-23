@@ -1436,7 +1436,7 @@ glottalized
 garnishee
 glovemaker
 geophagous
-glossagra
+glossagra 1
 ghenting
 grossart
 grillages
