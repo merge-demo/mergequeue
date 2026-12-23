@@ -2212,7 +2212,7 @@ achroiocythaemia
 apod
 anabasse
 anguinidae
-aerostats
+aerostats 1
 autoptic
 assessably
 alginic
