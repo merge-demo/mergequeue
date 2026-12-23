@@ -5972,7 +5972,7 @@ etourderie
 enigmatist 1
 enigmatographer
 exempts
-encoronet
+encoronet 1
 enisled
 enisles
 echinoderidae
