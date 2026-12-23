@@ -3650,7 +3650,7 @@ earlet
 endogonidium
 embright
 entreprenant
-entombment
+entombment 1
 epigrammatist
 endura
 euploids
