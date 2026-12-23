@@ -2551,7 +2551,7 @@ casework
 collaborated
 candleshine
 conceders
-chaucerism
+chaucerism 1
 candleshrift
 capitalizations
 cecidiology
