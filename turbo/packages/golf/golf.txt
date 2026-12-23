@@ -7161,7 +7161,7 @@ gastrotaxis
 gabbros
 gabelle
 glistering
-geometrise
+geometrise 1
 glycuronid
 guans
 gaffs
