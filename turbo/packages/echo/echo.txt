@@ -13518,7 +13518,7 @@ exteriorization
 electrocauterization
 elbert
 earcap
-epitimesis
+epitimesis 1
 epicranial
 embowels
 eccles
