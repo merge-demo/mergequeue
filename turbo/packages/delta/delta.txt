@@ -5554,7 +5554,7 @@ disproven
 depascent
 debilitation
 disrepute
-depatriate
+depatriate 1
 dispergation
 doornails
 depauperize
