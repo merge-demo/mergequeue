@@ -17386,7 +17386,7 @@ dipleurula
 droppers
 diurnalness
 deathbed
-disframe
+disframe 1
 declaims
 departmentalisation
 droppings
