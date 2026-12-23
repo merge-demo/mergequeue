@@ -3639,7 +3639,7 @@ adenographical
 affricate
 adenohypersthenia
 atry
-archecentric
+archecentric 1
 applyingly
 atactiform
 acclimatization
