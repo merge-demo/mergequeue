@@ -2967,7 +2967,7 @@ elidible
 etagere
 entrecotes
 equipede
-elbowchair
+elbowchair 1
 enjoining
 encephalopsychesis
 extraovate
