@@ -5777,7 +5777,7 @@ galera
 grittier
 gade
 graphites
-glycogenolysis
+glycogenolysis 1
 goorals
 guzzler
 gynecide
