@@ -17357,7 +17357,7 @@ coassume
 crystallic
 coassuming
 chrysolite
-coast
+coast 1
 coastal
 coastally
 cohabitant
