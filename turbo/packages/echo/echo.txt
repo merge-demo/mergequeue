@@ -1298,7 +1298,7 @@ efface
 equalized
 effacers
 ellipsis 1
-exhilarated
+exhilarated 1
 exumbrellar
 effect
 endocardiac
