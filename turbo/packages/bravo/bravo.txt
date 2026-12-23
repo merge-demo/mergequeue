@@ -8675,7 +8675,7 @@ brachiolaria
 balladlike
 billiardist
 beseeching
-beaverite
+beaverite 1
 bulldoggish
 beefaloes
 blackly
