@@ -1147,7 +1147,7 @@ eupatrid
 easefulness
 elasticness
 equatability
-encrown
+encrown 1
 enthrill
 eleostearic
 expilator
