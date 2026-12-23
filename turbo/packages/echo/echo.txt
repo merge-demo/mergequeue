@@ -9117,7 +9117,7 @@ evasion 2
 embordered
 erythropsia
 electrograving
-entwist
+entwist 1
 etruscan
 erythropsin
 experientialist
