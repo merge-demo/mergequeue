@@ -13139,7 +13139,7 @@ ciceronian
 chiaroscuro
 clon
 ciceronianist
-compellability
+compellability 1
 colluviums
 clavellate
 ciceronianize
