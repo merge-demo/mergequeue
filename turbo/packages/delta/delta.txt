@@ -2502,7 +2502,7 @@ dilaters
 dahlin
 declamatory
 dateable
-decibar
+decibar 1
 dendrochronology
 drysaltery
 displeasingly
