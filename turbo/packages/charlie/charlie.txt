@@ -24499,7 +24499,7 @@ copable
 carrs
 coax
 carphophis
-confraternity
+confraternity 1
 copacetic
 cornland
 creammaking
