@@ -9823,7 +9823,7 @@ ethnographist
 extincteur 1
 econometrician
 eatables
-entrance
+entrance 1
 enanthema
 estats
 eternise
