@@ -6566,7 +6566,7 @@ caxon
 cretaceous
 caravan
 caxton
-confluence
+confluence 1
 caxtonian
 caza
 cazimi
