@@ -12614,7 +12614,7 @@ ephete
 enuretic
 empyemas
 embassage
-exogen
+exogen 1
 earldom
 encratism
 exogenously
