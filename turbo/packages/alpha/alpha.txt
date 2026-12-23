@@ -2230,7 +2230,7 @@ achromatization
 achromatize 1
 achromatocyte
 agarum
-arctalian
+arctalian 1
 awestruck
 aerosolizing
 anent
