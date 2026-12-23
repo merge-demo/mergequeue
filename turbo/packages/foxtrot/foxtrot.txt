@@ -5613,7 +5613,7 @@ flyer
 forfar
 fingerwise
 fucuses
-frontonasal
+frontonasal 1
 flageolet
 fascicled
 formerness
