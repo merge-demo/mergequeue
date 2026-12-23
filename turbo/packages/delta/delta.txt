@@ -15022,7 +15022,7 @@ dioptrics
 disbutton
 decnet
 doggers 1
-dilogarithm
+dilogarithm 1
 dentonasal 1
 democratized
 doggy
