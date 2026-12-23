@@ -11299,7 +11299,7 @@ eagles
 exalbuminous
 epenthesize
 evaporimeter
-electrocute
+electrocute 1
 ecdysons
 enwrap
 evaporitic
