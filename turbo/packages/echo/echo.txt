@@ -6697,7 +6697,7 @@ espaliers
 evaginable
 emunge
 entertake
-exstimulate
+exstimulate 1
 exhumed
 eonism
 eloining
