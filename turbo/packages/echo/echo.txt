@@ -10139,7 +10139,7 @@ enumerators
 eurhodine
 embace
 expansion
-epilogical
+epilogical 1
 effluent
 expressionful
 equivalences
