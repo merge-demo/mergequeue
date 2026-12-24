@@ -8848,7 +8848,7 @@ gelsemia
 gauntleting
 germain
 guttler
-generalize
+generalize 1
 griddler
 galleys
 gynandria
