@@ -16561,7 +16561,7 @@ cowinners
 carburization
 cantish
 capsules
-cloisterwise
+cloisterwise 1
 cloistral
 concoagulation
 coincided
