@@ -11454,7 +11454,7 @@ bivious
 barytones
 bolthead
 bluetit
-basis
+basis 1
 bluffly
 bullhoof
 boychik
