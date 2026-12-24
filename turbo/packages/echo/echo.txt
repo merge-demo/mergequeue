@@ -6937,7 +6937,7 @@ empt
 entozoologically
 entrain
 enantiomorphy
-extranormal
+extranormal 1
 elicitate
 embrocado
 entraining
