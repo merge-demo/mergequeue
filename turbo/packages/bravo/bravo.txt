@@ -7638,7 +7638,7 @@ belesprit
 bewrapt
 bewreck
 besee
-brighten
+brighten 1
 befreckle
 biodynamic
 bewry
