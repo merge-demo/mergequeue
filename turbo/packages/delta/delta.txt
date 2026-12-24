@@ -2465,7 +2465,7 @@ dunghill
 destrudo
 demerol
 decipium
-diplodocus
+diplodocus 1
 dipyre
 decision
 defeatists
