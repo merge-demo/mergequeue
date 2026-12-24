@@ -4717,7 +4717,7 @@ electralize
 exponentially
 encysting
 emptiest
-encysts
+encysts 1
 emersonianism
 evenest
 eyepieces
