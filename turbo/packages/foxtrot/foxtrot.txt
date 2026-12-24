@@ -6664,7 +6664,7 @@ fumigatory
 fica
 ferbams
 finewed
-faence
+faence 1
 fofarraw
 falderol
 fortifier
