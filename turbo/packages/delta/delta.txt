@@ -8214,7 +8214,7 @@ damasked
 dissectors
 dulcor
 despumation
-diorism
+diorism 1
 diadochic
 diadochite
 diadochokinesia
