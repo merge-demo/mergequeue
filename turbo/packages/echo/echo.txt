@@ -7298,7 +7298,7 @@ electro
 epochism
 escalier
 exception
-enfettered
+enfettered 1
 exaggerating
 epalpebrate
 eternises
