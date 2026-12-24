@@ -9170,7 +9170,7 @@ grassing
 gradins
 gristmilling
 gladstone
-gloweringly
+gloweringly 1
 globigerinas
 glassfish
 gripey
