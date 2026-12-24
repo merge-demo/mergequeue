@@ -7365,7 +7365,7 @@ dipode
 dogtoothing 1
 drumheads
 decanery
-dueful
+dueful 1
 dematerialisation
 divestment
 demeritorious
