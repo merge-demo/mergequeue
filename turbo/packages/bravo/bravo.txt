@@ -982,7 +982,7 @@ betook
 brooming
 bronchoscopically
 banishment
-bindle
+bindle 1
 bahoe
 biotype
 bycoket
