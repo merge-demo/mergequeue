@@ -1157,7 +1157,7 @@ amorphic
 asramas
 airshed
 acalephoid
-anaclastic
+anaclastic 1
 arow
 acalyculate
 apheliotropic
