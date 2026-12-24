@@ -12832,7 +12832,7 @@ exacerbate
 ecomomist
 ensynopticity
 egoist
-eburneoid
+eburneoid 1
 euphonised
 evacuators
 embarked
