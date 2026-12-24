@@ -10420,7 +10420,7 @@ chigoes
 chih
 conquered
 coryphaena
-ceratopsia
+ceratopsia 1
 cledde
 curlily
 clinocephalic
