@@ -21048,7 +21048,7 @@ cypsela
 compunct
 conjured
 crassilingual
-compunction
+compunction 1
 curvedness
 catenaries
 consolidate
