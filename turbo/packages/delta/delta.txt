@@ -18597,7 +18597,7 @@ dust
 delphian
 dustbins
 dustcart
-devocalisation
+devocalisation 1
 distance
 decrepitly
 dustcover
