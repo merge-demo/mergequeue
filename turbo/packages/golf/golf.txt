@@ -774,7 +774,7 @@ gathers
 grizzliest
 gemologies
 galvanotropism
-globulolysis
+globulolysis 1
 ganymede
 glossolalist
 gluck
