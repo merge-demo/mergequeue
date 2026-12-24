@@ -10024,7 +10024,7 @@ embarking 1
 exempting
 endocrinism
 endoperidial
-endogamous
+endogamous 1
 eterne
 endangerment
 enzootically
