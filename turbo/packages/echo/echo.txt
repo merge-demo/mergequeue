@@ -5319,7 +5319,7 @@ ethonomic
 exhaustively
 exsertion
 endospore
-evidentness
+evidentness 1
 encharm
 epiphyte
 epituberculous
