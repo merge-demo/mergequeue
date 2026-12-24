@@ -1864,7 +1864,7 @@ garbure
 glycogenic
 gaussmeter 1
 gatteridge
-gammaridae
+gammaridae 1
 guayabo 1
 gaucho
 generalists
