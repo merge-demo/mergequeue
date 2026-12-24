@@ -11306,7 +11306,7 @@ evaporitic
 enforcively
 evapotranspiration
 ecaudata
-ergatoid
+ergatoid 1
 evenglow
 eneid
 erudite
