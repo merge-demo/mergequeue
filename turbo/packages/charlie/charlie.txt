@@ -31683,7 +31683,7 @@ cushionflower
 cushioning 1
 celestial
 cowardy
-conveyorize
+conveyorize 1
 cushionless
 ciruses
 cushionlike
