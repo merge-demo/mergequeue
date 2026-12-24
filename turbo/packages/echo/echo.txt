@@ -4066,7 +4066,7 @@ eutherian
 ecthymata
 euthymy
 esthetophore
-emboil
+emboil 1
 equitant
 enjambement
 erotophobia
