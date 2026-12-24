@@ -6627,7 +6627,7 @@ fireweeds 1
 fairgrass
 funds
 fancymonger
-fatuousness
+fatuousness 1
 focussed
 fetlocked
 ferricyanic
