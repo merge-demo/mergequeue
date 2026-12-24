@@ -12477,7 +12477,7 @@ amphigastrium
 amenty
 actinides
 argante
-androsphinx
+androsphinx 1
 androsporangium
 autostethoscope
 arteriology
