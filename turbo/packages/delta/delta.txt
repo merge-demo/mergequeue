@@ -9022,7 +9022,7 @@ debel
 depeach
 dicots
 dicoumarin
-disembed
+disembed 1
 depravate
 deaconhood
 dermatoplast
