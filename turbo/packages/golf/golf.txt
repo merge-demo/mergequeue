@@ -573,7 +573,7 @@ ginhound 1
 galut
 geohydrology
 gynaecocoenic
-globelet
+globelet 1
 gladding
 gallicizer
 galliform
