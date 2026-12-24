@@ -2228,7 +2228,7 @@ acrestaff
 archangel
 achromatization
 achromatize 1
-achromatocyte
+achromatocyte 1
 agarum
 arctalian
 awestruck
