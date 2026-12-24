@@ -8709,7 +8709,7 @@ convalescency
 capturable
 crenelle
 chapelgoing
-cockpits
+cockpits 1
 chapelize
 chirpier
 cellarmen
