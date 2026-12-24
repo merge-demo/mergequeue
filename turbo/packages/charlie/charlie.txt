@@ -3817,7 +3817,7 @@ carbolfuchsin
 curlewberry
 carbolic
 carbolics
-centricity
+centricity 1
 cavalryman
 carbolising
 carbolize
