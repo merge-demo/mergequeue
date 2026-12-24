@@ -24914,7 +24914,7 @@ awakable
 acoelomate
 awake
 aortosclerosis
-awakened 1
+awakened 2
 apeak
 amminolysis
 algometer
