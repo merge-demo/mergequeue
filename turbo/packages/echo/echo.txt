@@ -8818,7 +8818,7 @@ embelin
 entempest 1
 empetraceous
 epistolize
-epilate
+epilate 1
 ethoxy
 exigently
 ethnobotanist
