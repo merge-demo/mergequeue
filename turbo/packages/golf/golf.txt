@@ -7184,7 +7184,7 @@ gnawable
 gossip
 gloryful
 granate
-generalship
+generalship 1
 gospoda
 gillotage
 granuloma
