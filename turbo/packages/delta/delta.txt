@@ -15221,7 +15221,7 @@ dolisie
 deny
 dolite
 dolium
-darogha
+darogha 1
 dureful
 distinguishability
 dryest
