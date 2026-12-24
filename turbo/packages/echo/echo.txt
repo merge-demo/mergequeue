@@ -13300,7 +13300,7 @@ explosively
 enolization
 explosiveness 1
 equipt
-electromyograph
+electromyograph 1
 elusively
 encomendero
 expone
