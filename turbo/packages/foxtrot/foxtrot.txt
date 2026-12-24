@@ -8143,7 +8143,7 @@ fossilology
 foretrace
 forecastleman
 fountful
-frequentable
+frequentable 1
 forwake
 foreutter
 fillercap
