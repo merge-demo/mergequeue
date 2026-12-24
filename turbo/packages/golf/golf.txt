@@ -1743,7 +1743,7 @@ gallic
 gofer
 grx
 guanine
-gentisein
+gentisein 1
 grouchiest
 gossypine
 gastropulmonic
