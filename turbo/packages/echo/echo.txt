@@ -960,7 +960,7 @@ escandalize
 expulser
 embalming
 euchrone
-effronteries
+effronteries 1
 erythroblastotic
 elixirs
 enhearse
