@@ -10653,7 +10653,7 @@ fickly 1
 fitzroy
 feltlike
 forblack
-flocculency
+flocculency 1
 fruitester
 fivepence
 fitments
