@@ -4766,7 +4766,7 @@ bedrench
 baldling
 blast
 bed
-bedribble
+bedribble 1
 burglarizes
 bibracteate
 billfold 1
