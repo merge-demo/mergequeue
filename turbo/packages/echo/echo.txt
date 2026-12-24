@@ -5095,7 +5095,7 @@ electrosensitive
 epilogic
 estray
 explanitory
-exsanguinous
+exsanguinous 1
 exprobratory
 endocoele
 enaliosaurian
