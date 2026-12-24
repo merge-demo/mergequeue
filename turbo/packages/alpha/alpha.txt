@@ -15485,7 +15485,7 @@ anabolize 1
 antimelancholic
 attainder
 assented
-anapestic
+anapestic 1
 antimension
 archisperm
 antimere
