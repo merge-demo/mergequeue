@@ -13875,7 +13875,7 @@ acyloin
 anoscopy
 adytum 1
 aseismatic
-anospinal
+anospinal 1
 anostraca
 anotherguess
 anotherkins
