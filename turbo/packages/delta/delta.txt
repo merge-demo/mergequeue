@@ -6868,7 +6868,7 @@ derivative
 desmopathology
 desmopexia
 dreamer
-dentary
+dentary 1
 desmorrhexis
 deifies
 demilitarization
