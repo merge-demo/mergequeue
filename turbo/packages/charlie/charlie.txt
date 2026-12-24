@@ -11040,7 +11040,7 @@ chisellike
 coevolvedcoevolves
 collectable
 chiselmouth
-chisels
+chisels 1
 chisled
 conichalcite
 chistka
