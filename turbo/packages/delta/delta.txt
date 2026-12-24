@@ -3227,7 +3227,7 @@ doftberry
 disrelation
 defencive
 dents 1
-defend
+defend 1
 dikast
 dolmenic
 demimondaine
