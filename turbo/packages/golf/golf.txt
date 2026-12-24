@@ -4240,7 +4240,7 @@ gadaea
 grumph
 gunsling
 guimpes
-gasteralgia
+gasteralgia 1
 garrisoning
 gilty
 groset
