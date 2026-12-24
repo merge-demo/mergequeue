@@ -728,7 +728,7 @@ gypsydom
 gugglet
 galvanizers
 gripple 1
-goaling
+goaling 1
 galvanizing
 gemmiferousness
 galvanologist
