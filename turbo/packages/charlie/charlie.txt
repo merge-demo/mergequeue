@@ -10346,7 +10346,7 @@ chicquest
 cooperite
 chicquing
 colly
-cystinuria
+cystinuria 1
 chics
 callid
 classing
