@@ -16333,7 +16333,7 @@ decorum
 downsizing
 discontinuable
 dichord 1
-dovetails
+dovetails 1
 daylight
 deplumate
 disarmature
