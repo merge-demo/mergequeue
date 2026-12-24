@@ -2977,7 +2977,7 @@ gavialis
 gowfer
 gewgawy
 gelly
-galvanocauteries
+galvanocauteries 1
 gentlefolk
 gambusia
 guatambu
