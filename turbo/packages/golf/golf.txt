@@ -680,7 +680,7 @@ germanesque
 gaddishness 1
 gideon
 granulomatosis
-goneril
+goneril 1
 gastronomer
 gallying
 gemaric
