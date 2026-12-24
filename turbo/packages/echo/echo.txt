@@ -7123,7 +7123,7 @@ exclusions
 echar
 estanciero
 eudaemonism
-everyday
+everyday 1
 esotrope
 endocolitis
 engrossed
