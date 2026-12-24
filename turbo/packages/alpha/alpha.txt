@@ -14177,7 +14177,7 @@ amphivorous
 auriga
 adjusts
 agglutinogenic
-assonanced
+assonanced 1
 anarthrous
 achlamydate
 assonantly
