@@ -982,7 +982,7 @@ amassette
 abstergent
 absterges
 antituberculin
-awheft
+awheft 1
 amphigastrula
 abstersiveness 1
 aggregable
