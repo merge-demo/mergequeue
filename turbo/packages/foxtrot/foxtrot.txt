@@ -5221,7 +5221,7 @@ flavescence
 fumarolic
 fingall
 flytrap
-flatnose
+flatnose 1
 flavescent
 funguses
 flews
