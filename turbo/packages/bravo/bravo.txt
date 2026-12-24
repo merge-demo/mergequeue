@@ -13160,7 +13160,7 @@ borrasca
 bandoliered
 bonanzas
 bubo
-borrowable
+borrowable 1
 barocyclonometer
 borrower
 borrowers
