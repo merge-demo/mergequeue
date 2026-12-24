@@ -876,7 +876,7 @@ cs
 cayuca
 commendador
 crost
-cosmothetic
+cosmothetic 1
 cayuga
 cayugan
 cayugas
