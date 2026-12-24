@@ -10680,7 +10680,7 @@ glyceryl
 grove
 goldin
 glyphographic
-generalty
+generalty 1
 glycerols
 gurnard
 gastrojejunal
