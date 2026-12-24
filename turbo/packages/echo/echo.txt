@@ -2827,7 +2827,7 @@ endoubt
 enseat
 enleen
 exorbitate
-electroluminescent
+electroluminescent 1
 explicans
 evenhanded
 enaluron
