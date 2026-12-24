@@ -4893,7 +4893,7 @@ eyednesses
 enterocoelic
 exsanguination
 electrodialysis
-endable
+endable 1
 escaroles
 endamagement
 euthyneura
