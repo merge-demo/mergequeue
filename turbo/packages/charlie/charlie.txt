@@ -17029,7 +17029,7 @@ cnidoblast
 cnidocil
 cobbed
 coexplosion
-cortisone
+cortisone 1
 cnidopod
 conoids 1
 confoundable
