@@ -19369,7 +19369,7 @@ captainships
 cherubin
 colorant
 colorants
-chemosmoses
+chemosmoses 1
 colorate
 coloration
 colorational
