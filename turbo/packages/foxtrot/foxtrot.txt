@@ -2588,7 +2588,7 @@ ferroelectric
 fingerbreadth
 fattier
 forcet
-franked 1
+franked 2
 foud
 fossicked
 footrests
