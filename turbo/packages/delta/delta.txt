@@ -14142,7 +14142,7 @@ dipso
 disanimate
 diol
 desacralize
-diapason
+diapason 1
 dentification
 doyst
 disinfest
