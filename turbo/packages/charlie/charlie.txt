@@ -927,7 +927,7 @@ caressant
 carnotite
 caky
 clientelage
-cols
+cols 1
 caking
 collagist
 chazzanut
