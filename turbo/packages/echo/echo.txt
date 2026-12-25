@@ -5028,7 +5028,7 @@ entomb
 enqueued
 excuses
 encumbrances
-emollescence
+emollescence 1
 eucosmid
 excipulaceae
 emboweller
