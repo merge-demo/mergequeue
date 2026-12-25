@@ -7272,7 +7272,7 @@ aggravable
 albuminose
 apollos
 alarm
-assumably
+assumably 1
 alarmclock
 abamps
 alarmedly
