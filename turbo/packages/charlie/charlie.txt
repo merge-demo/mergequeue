@@ -2445,7 +2445,7 @@ carbonatation
 centgener
 canchalagua
 condonation
-cropsickness
+cropsickness 1
 cherubically
 cancion
 cancionero
