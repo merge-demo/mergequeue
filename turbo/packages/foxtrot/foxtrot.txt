@@ -6980,7 +6980,7 @@ fond
 fusile
 fondateur
 fonded
-fondest
+fondest 1
 favilla
 fonding
 fondle 1
