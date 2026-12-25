@@ -5391,7 +5391,7 @@ adenose
 affronts
 affuse
 alkarsine
-atropism
+atropism 1
 afghan
 acroneurosis
 amylopectin
