@@ -18441,7 +18441,7 @@ dogsbody
 dogey
 duplicators
 duncehood
-dejects
+dejects 1
 dysphemize
 diamondbacks
 dismalize
