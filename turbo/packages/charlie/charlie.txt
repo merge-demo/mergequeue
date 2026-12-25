@@ -22680,7 +22680,7 @@ childing
 chyloid
 calorized
 chebule
-crossgrainedness
+crossgrainedness 1
 counterdecision
 ciderlike
 caseworms
