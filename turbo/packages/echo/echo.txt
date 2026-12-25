@@ -5634,7 +5634,7 @@ epacme
 elicitable
 enform 1
 ergometric
-enfort
+enfort 1
 embarrasses
 epicritic
 enforth
