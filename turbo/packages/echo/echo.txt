@@ -4710,7 +4710,7 @@ euripides
 electrowin
 erythrodegenerative
 eremophyte
-eelware
+eelware 1
 exalbuminose
 encist
 electralize
