@@ -1530,7 +1530,7 @@ brutalization
 brassish
 bichromated
 bezel
-basted
+basted 1
 batterdock
 ballads
 balete
