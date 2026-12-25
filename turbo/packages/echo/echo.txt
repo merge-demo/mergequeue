@@ -11191,7 +11191,7 @@ electrotonicity
 experimentalist
 epibolies
 evangeliaries
-endocycle
+endocycle 1
 enkindling
 elohism
 encomimiums
