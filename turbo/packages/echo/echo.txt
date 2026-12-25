@@ -866,7 +866,7 @@ englobement 1
 eddic
 entourages
 epistolizer
-eigenfunction
+eigenfunction 1
 encomiastical 1
 endophyte
 entailed
