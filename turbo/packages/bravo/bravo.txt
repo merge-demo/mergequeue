@@ -1278,7 +1278,7 @@ billiard
 bedstead
 behindhand
 bardie
-balanceable
+balanceable 1
 burion
 bafflements
 bilocellate
