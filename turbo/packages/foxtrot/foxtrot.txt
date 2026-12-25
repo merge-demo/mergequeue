@@ -10852,7 +10852,7 @@ fennici
 fulfullment
 functionless
 fontanels 1
-furoin
+furoin 1
 fishpool
 fusarium
 forficate
