@@ -11612,7 +11612,7 @@ boarspear
 balloter
 burns
 bevels 1
-bacauan
+bacauan 1
 blacks
 bizant
 bourtrees
