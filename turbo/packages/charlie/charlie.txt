@@ -4225,7 +4225,7 @@ chinatown
 care
 citeable
 coerect
-constitutiveness
+constitutiveness 1
 coronated
 carecloth
 cadetcy
