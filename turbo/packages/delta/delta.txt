@@ -13764,7 +13764,7 @@ dubieties
 desugaring
 duennas
 degression
-damndests
+damndests 1
 deemphasize
 dangering
 downlooker
