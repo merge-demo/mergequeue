@@ -11797,7 +11797,7 @@ enrolment
 elaphrium
 elegits
 euryon
-exaudi
+exaudi 1
 ethenoidal 1
 exaun 1
 earthrise
