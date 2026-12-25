@@ -11883,7 +11883,7 @@ amidomyelin
 abdominocardiac
 analogised
 alchem
-analogize
+analogize 1
 appropriation
 analogon
 antihemorrheidal
