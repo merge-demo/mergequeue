@@ -2232,7 +2232,7 @@ gaumy
 galax
 gonidiogenous
 gehlenite
-goblet
+goblet 1
 gratuity
 grunted
 geoplanidae
