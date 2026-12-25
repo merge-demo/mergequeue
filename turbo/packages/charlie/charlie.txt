@@ -14632,7 +14632,7 @@ coadjustment
 cystophotography
 churchlet
 coxier
-captans
+captans 1
 checkmating
 catch
 concomitancy
