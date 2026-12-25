@@ -13225,7 +13225,7 @@ endocranium
 ephebeum
 envisioned
 explicably
-expensive
+expensive 1
 explicanda
 earworms
 enneacontahedral
