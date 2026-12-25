@@ -8853,7 +8853,7 @@ daughterless
 dibranch
 duftery
 defiguration
-dozinesses
+dozinesses 1
 draglines
 dovens
 dibstone
