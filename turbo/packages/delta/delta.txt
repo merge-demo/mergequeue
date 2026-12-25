@@ -18520,7 +18520,7 @@ desilicification
 diocesans
 decolonisation
 disownable
-diaphanous
+diaphanous 1
 distortional
 demisavage
 dissilition
