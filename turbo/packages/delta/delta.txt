@@ -9286,7 +9286,7 @@ dotting 2
 detruck
 decolorant
 dietitians
-deistic
+deistic 1
 dtset
 diplomat
 dietotherapy
