@@ -2708,7 +2708,7 @@ foredivine
 fuminess
 flamant
 flambe
-faithing
+faithing 1
 fungused
 firebird
 feigher
