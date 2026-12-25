@@ -7086,7 +7086,7 @@ centiday
 cannikin 1
 copt
 confluences
-centigrams
+centigrams 1
 centile
 cendre
 catamited
