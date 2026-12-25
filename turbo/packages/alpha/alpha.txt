@@ -16754,7 +16754,7 @@ auburn
 annunciated
 arrestee
 aphasiacs
-aphasics
+aphasics 1
 ambience
 anabaptized
 averse
