@@ -2322,7 +2322,7 @@ afflation
 anacardium
 acidometry
 antinationalization
-asmear
+asmear 1
 anacamptically
 acidoses
 antiradically
