@@ -8341,7 +8341,7 @@ gudes 1
 grandparental
 glump
 genonema
-glenoid
+glenoid 1
 gasket
 geophytic
 gnarling
