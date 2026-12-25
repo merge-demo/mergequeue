@@ -5916,7 +5916,7 @@ eurytopicity
 exoenzymic
 embuskin
 ephemeron
-exclave
+exclave 1
 efflorescence 1
 esophagogastrostomy
 eftest
