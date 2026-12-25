@@ -17898,7 +17898,7 @@ bivium
 boundable
 bushelers
 bankcard
-bescurvy
+bescurvy 1
 bushelfuls
 belabour
 bonytail
