@@ -20074,7 +20074,7 @@ alcoholizing
 aiger
 audad
 accessable
-appetize
+appetize 1
 anaphoras
 anaplasis
 apophyses
