@@ -11412,7 +11412,7 @@ distorted
 desertless
 drawn
 dubiety
-diverted
+diverted 1
 discobolos
 disbelieving
 degassing
