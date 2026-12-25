@@ -4864,7 +4864,7 @@ carryed
 carrier
 carryings
 carriole
-carrioles
+carrioles 1
 cutwaters
 caplet
 carryon
