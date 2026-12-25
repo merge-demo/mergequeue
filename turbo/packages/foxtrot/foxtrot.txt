@@ -1510,7 +1510,7 @@ furanose
 foundering
 flavanthrene
 fient
-forebodingness
+forebodingness 1
 forestology 1
 formamido
 fastens
