@@ -31533,7 +31533,7 @@ cursive
 complicating
 conveyal
 cursives
-chorused
+chorused 1
 chromosomes
 cursorary
 cundite
