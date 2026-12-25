@@ -2536,7 +2536,7 @@ fluorine
 fiatconfirmatio
 fanam 1
 feeler
-frugivorous
+frugivorous 1
 fibromembranous
 filamentule
 frangibility
