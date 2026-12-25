@@ -5265,7 +5265,7 @@ emulsionize
 engrafting
 effectuate
 ecmnesia
-endorsable
+endorsable 1
 excerpt
 extravagation
 enrolles
