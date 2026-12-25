@@ -2963,7 +2963,7 @@ epistoler
 ekronite
 ethenic
 entomology
-elidible
+elidible 1
 etagere
 entrecotes
 equipede
