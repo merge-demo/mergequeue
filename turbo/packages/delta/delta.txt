@@ -3907,7 +3907,7 @@ dichroscope
 dekameters
 decumani
 dekapode
-disinter
+disinter 1
 duo
 diospyraceae
 dahlsten
