@@ -19119,7 +19119,7 @@ absorbant
 alkylamino
 alphanumeric
 archencephalic
-agritos
+agritos 1
 actu
 amendable
 anthocyanidin
