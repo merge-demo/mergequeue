@@ -12523,7 +12523,7 @@ disinflate
 dortour
 droitural
 doping
-depend
+depend 1
 defies
 divertible
 disingenuousness
