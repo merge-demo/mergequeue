@@ -3298,7 +3298,7 @@ foreconscious
 facewise
 foveae
 ferrohydrocyanic
-fractionization
+fractionization 1
 fossilologist
 folklorist
 featherlessness
