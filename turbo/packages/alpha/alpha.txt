@@ -7656,7 +7656,7 @@ archership
 alchemizing
 alchimy
 antisepticist
-alcidine
+alcidine 1
 abstracter
 alcine
 atomist
