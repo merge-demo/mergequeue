@@ -13944,7 +13944,7 @@ crowl
 commemoratory
 cinquefoil
 corporature
-cinquefoiled
+cinquefoiled 1
 cinquefoils
 cacographer
 cinquepace
