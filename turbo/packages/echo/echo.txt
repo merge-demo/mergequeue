@@ -9828,7 +9828,7 @@ enanthema
 estats
 eternise
 elenchtical
-exact
+exact 1
 estrich
 eikon
 egocentricity
