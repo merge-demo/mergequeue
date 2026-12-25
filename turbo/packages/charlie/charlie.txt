@@ -25215,7 +25215,7 @@ chalastic
 corindon
 continually
 coexpanded
-corynebacteria
+corynebacteria 1
 coryneform
 corineus
 candelabrums
