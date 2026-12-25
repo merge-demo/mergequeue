@@ -17754,7 +17754,7 @@ decapods
 descried
 drachmal 1
 desicate
-devaluing
+devaluing 1
 dubitate
 doyenne
 dubitatingly
