@@ -2525,7 +2525,7 @@ demieagle
 discomorula
 drinkproof
 deconsecration
-doglegged
+doglegged 1
 druith
 ditheism
 desertism
