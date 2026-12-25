@@ -4164,7 +4164,7 @@ cardiologic
 cariogenic
 calculating
 cardiologist
-cardiomegaly
+cardiomegaly 1
 cyclus
 cardiomelanosis
 contradivide
