@@ -10869,7 +10869,7 @@ doddart
 debaters
 deconcentrate
 deluding
-disjuncts
+disjuncts 1
 desalting
 disculpate
 decerebrize
