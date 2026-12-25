@@ -2674,7 +2674,7 @@ barleycorn
 bournonite
 bilge
 bellying
-bable
+bable 1
 bribeable
 barling
 birdwise
