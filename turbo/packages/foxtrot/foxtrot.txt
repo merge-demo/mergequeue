@@ -75,7 +75,7 @@ felonious 1
 furthers
 flysch
 fordeal
-fullfaces
+fullfaces 1
 facemark
 flunkeyhood
 flocklike
