@@ -8552,7 +8552,7 @@ dewfall
 desiredly
 diaphanously
 douglas
-diphthongal
+diphthongal 1
 deobstruent
 discommodious
 dermographia
