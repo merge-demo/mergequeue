@@ -1803,7 +1803,7 @@ grassy
 glummer
 glyptology 1
 gatekeepers
-glos
+glos 1
 gentile
 groupage
 grasses
