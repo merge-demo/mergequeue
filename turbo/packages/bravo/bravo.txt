@@ -6401,7 +6401,7 @@ benzopyrylium
 backcourt 1
 bluestem
 blastomycetes
-benzoquinoxaline
+benzoquinoxaline 1
 balau
 benzosulfimide
 biophysiologist
