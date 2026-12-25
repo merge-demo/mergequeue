@@ -22822,7 +22822,7 @@ anadem
 atma
 atman
 acotyledon
-amazon
+amazon 1
 aggregately
 ahousaht 1
 atmo
