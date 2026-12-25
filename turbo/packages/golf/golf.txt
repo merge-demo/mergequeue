@@ -4853,7 +4853,7 @@ gummiferous
 gagelike
 gatherer
 growlingly
-gunnysack
+gunnysack 1
 gablatores
 gunnen
 gaff 1
