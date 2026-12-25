@@ -3481,7 +3481,7 @@ evelight 1
 eurypterus
 evenwise
 emblazoned
-emblazoner
+emblazoner 1
 emblazonments
 elastic
 etherialising
