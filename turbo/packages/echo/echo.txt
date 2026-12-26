@@ -6019,7 +6019,7 @@ extensimeter 1
 embayment
 endoparasitic 1
 evites
-eurhythmics
+eurhythmics 1
 ectodermoidal
 enumerates
 enkidu
