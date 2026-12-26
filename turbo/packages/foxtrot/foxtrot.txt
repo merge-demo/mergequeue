@@ -6828,7 +6828,7 @@ fructifier
 foliaged 1
 fustigator
 fussify
-flipjack
+flipjack 1
 fourhanded
 fabled
 furomonazole
