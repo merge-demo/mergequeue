@@ -10371,7 +10371,7 @@ geneki
 gordiid
 gullery
 grasshook
-gingerwort
+gingerwort 1
 grike 1
 gapingstock
 gullets
