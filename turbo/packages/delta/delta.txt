@@ -16187,7 +16187,7 @@ disburse
 drupetum
 draconic
 dialector
-deerskins
+deerskins 1
 dewy 1
 dizens
 deallocates
