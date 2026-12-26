@@ -6690,7 +6690,7 @@ gastropancreatic
 gawk
 genuflected
 goniatites
-garterless
+garterless 1
 gobylike
 gibbet
 gulae
