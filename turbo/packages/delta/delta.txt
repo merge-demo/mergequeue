@@ -5453,7 +5453,7 @@ dep
 doss
 deorganization
 decolouriser
-doubtfully
+doubtfully 1
 deorganize 1
 deregister
 donation
