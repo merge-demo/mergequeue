@@ -15284,7 +15284,7 @@ dermatophytic
 dochter
 delusional
 dialler
-diffuse
+diffuse 1
 diasporas
 dirling
 diospyros
