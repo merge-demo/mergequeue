@@ -2650,7 +2650,7 @@ acranial 1
 alcaaba
 anachronistical
 antisepticize
-aphthic
+aphthic 1
 amiloun
 aethalia
 assignor
