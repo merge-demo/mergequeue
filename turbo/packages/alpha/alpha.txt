@@ -16185,7 +16185,7 @@ allometry
 antiskid
 amorphia
 aloofness
-analgetic
+analgetic 1
 andron
 antismoking
 axopodium
