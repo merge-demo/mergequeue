@@ -1157,7 +1157,7 @@ gnawings
 geochronologist
 gueparde
 galactometry
-gnetums
+gnetums 1
 guffin
 gaol
 gulls
