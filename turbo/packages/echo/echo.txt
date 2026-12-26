@@ -9646,7 +9646,7 @@ emphases
 encloud 1
 embost
 espartos
-enhydritic
+enhydritic 1
 especialness
 esperantido
 extrapatriarchal
