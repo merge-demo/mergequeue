@@ -9898,7 +9898,7 @@ cameograph
 caffle
 catalogic
 chronobiology
-chemosphere
+chemosphere 1
 collateral
 cancers
 chemosurgery
