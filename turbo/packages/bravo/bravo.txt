@@ -7296,7 +7296,7 @@ betear
 betel
 buttwood
 baseboards
-banalize
+banalize 1
 barad 1
 bali
 betell
