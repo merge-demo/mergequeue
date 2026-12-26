@@ -10501,7 +10501,7 @@ dusack 1
 denominationalize
 diplantidian
 drynaria
-diplarthrism
+diplarthrism 1
 dilapidator
 decentest
 depressants
