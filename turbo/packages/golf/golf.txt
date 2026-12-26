@@ -10519,7 +10519,7 @@ genitors
 geometrina
 geodesical
 gratiola 1
-gibs
+gibs 1
 gulix
 grallic
 galeorchis
