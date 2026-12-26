@@ -18080,7 +18080,7 @@ deflexing
 demihearse
 devoto
 dulness
-dysphemism
+dysphemism 1
 diabetics
 dogskin
 dongs
