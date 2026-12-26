@@ -7902,7 +7902,7 @@ desecration
 delphinite
 draconianism
 desperadoes
-defrock
+defrock 1
 droughty
 diminuting
 dewlapped
