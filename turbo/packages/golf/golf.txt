@@ -5748,7 +5748,7 @@ gatherers
 goldsmithery
 glockenspiel
 gallopade
-gaultherase 1
+gaultherase 2
 gobos
 grisoutine
 glossolysis
