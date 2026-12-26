@@ -13879,7 +13879,7 @@ encyst
 endgame
 extraneity
 ethiop
-executancy
+executancy 1
 euglobulin
 equivoque
 expo
