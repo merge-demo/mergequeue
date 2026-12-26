@@ -2146,7 +2146,7 @@ coalbin
 conterminate
 cymba
 corduroy
-campho
+campho 1
 castrations
 camphocarboxylic
 camphoid
