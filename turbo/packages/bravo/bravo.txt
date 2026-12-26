@@ -8673,7 +8673,7 @@ burds
 beliquored
 brachiolaria
 balladlike
-billiardist
+billiardist 1
 beseeching
 beaverite
 bulldoggish
