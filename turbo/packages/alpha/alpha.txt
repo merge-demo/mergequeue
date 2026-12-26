@@ -17120,7 +17120,7 @@ arsenyl
 arithmetize
 apodictive
 apodyteria
-adverb
+adverb 1
 apodyterium
 apods
 azotizing
