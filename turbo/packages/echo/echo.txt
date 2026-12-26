@@ -6636,7 +6636,7 @@ exhedrae
 enterology 1
 epactal
 enterologic
-epanastrophe
+epanastrophe 1
 ergophile
 ethionamide
 exhaled
