@@ -4022,7 +4022,7 @@ empiercement
 enwind
 evirato
 exaggerator
-extensibleness
+extensibleness 1
 epirogenetic
 evaporative
 exercise
