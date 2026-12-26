@@ -2134,7 +2134,7 @@ fountainous
 foreprize
 fulsome
 faculous
-flunks
+flunks 1
 favours
 foddered
 fellatrice
