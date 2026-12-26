@@ -24267,7 +24267,7 @@ calcarea
 chuffest
 convulsant
 convulse
-convulsedly
+convulsedly 1
 compulsiveness
 circuity
 chorion
