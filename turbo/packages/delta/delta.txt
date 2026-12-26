@@ -4187,7 +4187,7 @@ deadlatch
 deloo
 deloul
 decocted
-deloused
+deloused 1
 dribs
 decimal
 deodorisation
