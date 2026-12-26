@@ -24928,7 +24928,7 @@ awaking
 automotor
 archform
 arseniosiderite
-ankylose
+ankylose 1
 adroit
 antidiphtheritic
 awkwardish
