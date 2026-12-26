@@ -6995,7 +6995,7 @@ fineries
 furnacing
 freemason
 forestate
-fondly
+fondly 1
 fluorspar
 flauntingly
 fatagaga 1
