@@ -9782,7 +9782,7 @@ denumerable
 dolefish
 digesters
 dillydally
-dejectile
+dejectile 1
 diapaused
 discanonize
 debcle
