@@ -4483,7 +4483,7 @@ emulators
 embryophyta
 encephalographic
 ekphorize
-esiphonal
+esiphonal 1
 elinguate
 episematic
 earlock
