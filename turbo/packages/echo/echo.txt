@@ -4352,7 +4352,7 @@ exotically
 encamp
 embrasure
 enantiomorph
-encratic
+encratic 1
 equinovarus
 electrolyzer
 ethine
