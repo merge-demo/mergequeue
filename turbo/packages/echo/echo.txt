@@ -3128,7 +3128,7 @@ eloigned
 eleometer
 euphonetic
 emissive
-esteriferous
+esteriferous 1
 earthsmoke
 eloigning
 enactment
