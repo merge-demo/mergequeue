@@ -19600,7 +19600,7 @@ columnate
 centimolar
 columnates 1
 columnation
-crinkleroot
+crinkleroot 1
 crystaled
 columner
 commonalties
