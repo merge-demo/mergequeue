@@ -8009,7 +8009,7 @@ damageable
 dft
 dysthymic
 dialects
-defences
+defences 1
 derbylite
 dietician
 duomi
