@@ -13949,7 +13949,7 @@ englishism
 ethylthioethane
 exotery
 employments
-extraoral
+extraoral 1
 extraordinary
 exterioration
 eschews
