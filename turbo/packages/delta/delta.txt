@@ -7953,7 +7953,7 @@ decimeters
 dextroaural
 dismes
 drupiferous
-dartos
+dartos 1
 dithyrambically 1
 durenol
 dextrocularity
