@@ -4933,7 +4933,7 @@ abductors
 alomancy
 anticommercialness
 aerograph
-aristogenic
+aristogenic 1
 acrostical
 antimechanism
 alluvia
