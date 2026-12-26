@@ -15691,7 +15691,7 @@ dipylon
 desilverization
 dysaptation
 desaurin
-deteriorates
+deteriorates 1
 dorado
 doralium
 discovers
