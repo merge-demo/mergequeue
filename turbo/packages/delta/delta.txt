@@ -18041,7 +18041,7 @@ displeasurable
 dynamitist
 dislocations
 diffusiometer
-disorganize
+disorganize 1
 duler
 dissimilating
 dull
