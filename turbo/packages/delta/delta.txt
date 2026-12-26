@@ -6770,7 +6770,7 @@ demoralizer
 diathermic
 desilvers
 demultiplex
-demoniacal
+demoniacal 1
 daeva
 dolichocephal
 drafts
