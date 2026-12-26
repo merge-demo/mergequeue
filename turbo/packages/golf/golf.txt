@@ -2863,7 +2863,7 @@ glyptal
 gynaeceum 1
 groggier
 gallerylike
-gigmanhood
+gigmanhood 1
 guddled
 gynospore
 gyromitra
