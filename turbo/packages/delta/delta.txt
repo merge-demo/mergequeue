@@ -6123,7 +6123,7 @@ detrimental
 dropout
 durgen
 dissolvable
-deckedout
+deckedout 1
 derated
 diphtheroid
 derater
