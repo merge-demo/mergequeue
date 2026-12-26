@@ -13430,7 +13430,7 @@ assafetida
 ankylostomiasis
 ankylotic
 anklejack
-ankles
+ankles 1
 aetolian
 aminase
 assimilatory
