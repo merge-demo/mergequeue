@@ -3338,7 +3338,7 @@ amalgamators
 archiprelatical
 arrestors
 abiogenous
-aerology
+aerology 1
 adays
 adjustors
 agrestal
