@@ -5876,7 +5876,7 @@ butterbur 1
 bellwether
 bradmaker
 bellwort
-belock
+belock 1
 basimesostasis
 belomancy
 bethwack
