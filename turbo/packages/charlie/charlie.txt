@@ -6122,7 +6122,7 @@ catsos
 carloadings
 catspaw
 catstep
-counteropposite
+counteropposite 1
 catstick
 ciderkin
 cafeterias
