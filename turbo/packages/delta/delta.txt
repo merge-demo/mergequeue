@@ -1008,7 +1008,7 @@ darkeys
 daneball
 disruptions
 deformeter
-dumbed 1
+dumbed 2
 digest
 descrying
 daffling
