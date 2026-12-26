@@ -5450,7 +5450,7 @@ echoized
 epilobium
 entranced
 energeticness
-epacrid
+epacrid 1
 estimatingly
 extrasystole
 exospheres
