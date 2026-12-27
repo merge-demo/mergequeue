@@ -8736,7 +8736,7 @@ faintise 1
 fringepod
 frankfort
 forbiddable
-flogged
+flogged 1
 followership
 forester
 foeless
