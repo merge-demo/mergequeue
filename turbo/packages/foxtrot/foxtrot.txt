@@ -630,7 +630,7 @@ fertility
 faintingly
 fluctiferous
 flavorless
-frighter
+frighter 1
 fragaria
 fiorin
 floodways
