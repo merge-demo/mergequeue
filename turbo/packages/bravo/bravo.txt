@@ -11040,7 +11040,7 @@ basilemma
 bails
 between
 bloats
-banally
+banally 1
 brachygnathous
 byelorussian 1
 berlin
