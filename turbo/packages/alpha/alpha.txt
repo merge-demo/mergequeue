@@ -18594,7 +18594,7 @@ ask
 analytics 1
 arbutean
 anthropomorphite
-abrogates
+abrogates 1
 abbotship
 alarmisms
 amboyna
