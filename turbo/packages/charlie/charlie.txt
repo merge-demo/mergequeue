@@ -19574,7 +19574,7 @@ creophagist
 columbine
 climactic
 chamfrons
-cusp
+cusp 1
 centriole
 copesetic
 columbotantalate
