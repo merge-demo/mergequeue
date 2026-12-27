@@ -4909,7 +4909,7 @@ cogitable
 carsick
 carsickness
 chromolithograph
-caviteno
+caviteno 1
 ceilinged
 carrottop
 carstone
