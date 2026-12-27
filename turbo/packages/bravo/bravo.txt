@@ -4825,7 +4825,7 @@ boundedly
 bigamists
 beautiless
 broadwise
-bartram
+bartram 1
 branchiurous
 bulchin
 bedtime
