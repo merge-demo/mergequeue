@@ -1064,7 +1064,7 @@ gipsology
 gomphiasis
 gradus
 grays
-glossic
+glossic 1
 gangplows
 geomalic
 glaucoma
