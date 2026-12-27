@@ -19869,7 +19869,7 @@ acquereur
 armies
 abthainry
 armiferous
-agnoetism
+agnoetism 1
 agnoetae
 attributives
 armiger
