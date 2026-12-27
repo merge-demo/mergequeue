@@ -5913,7 +5913,7 @@ batswing
 blitzkrieg
 belast 1
 berber
-brandenburgs
+brandenburgs 1
 buffaloes
 beltane
 belauding
