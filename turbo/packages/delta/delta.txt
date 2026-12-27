@@ -17624,7 +17624,7 @@ dopants
 democratism
 destructibleness
 dichotomisation 1
-disgraced
+disgraced 1
 druses
 dishevels
 delimitize
