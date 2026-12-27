@@ -2580,7 +2580,7 @@ faddishness
 feinting
 fumes
 forechase
-friscal
+friscal 1
 fogramity
 flongs
 ferrocyanate
