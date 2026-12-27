@@ -11237,7 +11237,7 @@ flemished
 fluorescing
 funked
 flatbrod
-forbearable
+forbearable 1
 feuilleton
 filter
 functional
