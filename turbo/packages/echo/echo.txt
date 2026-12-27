@@ -10326,7 +10326,7 @@ externation
 electroplaque
 ethnographer
 equinox
-elephantine
+elephantine 1
 enquired
 explain
 etwite
