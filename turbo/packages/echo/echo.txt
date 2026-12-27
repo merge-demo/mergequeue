@@ -11622,7 +11622,7 @@ epulosis
 economics
 exacerbatingly
 expulses 1
-enddamaged
+enddamaged 1
 exactable
 exactas
 ergastoplasm
