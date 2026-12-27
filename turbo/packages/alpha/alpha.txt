@@ -8725,7 +8725,7 @@ aerocurve
 aller
 allergenic
 abouchement
-allergenicity
+allergenicity 1
 atheology
 alang
 actinopod
