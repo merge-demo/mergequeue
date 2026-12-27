@@ -5481,7 +5481,7 @@ devoiced
 dorsiventrality
 doryphoros
 dews
-deoxygenated
+deoxygenated 1
 divestitures
 dilatation
 deoxyribonucleotide
