@@ -5920,7 +5920,7 @@ exclave
 efflorescence 1
 esophagogastrostomy
 eftest
-ethmonasal
+ethmonasal 1
 enheart
 exantlation
 endobronchially
