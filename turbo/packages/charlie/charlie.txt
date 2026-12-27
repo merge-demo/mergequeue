@@ -8241,7 +8241,7 @@ coenaculum
 comas
 caucho
 corticium
-chalcographic
+chalcographic 1
 chalcographical
 chalcographist
 chalcolithic
