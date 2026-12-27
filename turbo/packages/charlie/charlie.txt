@@ -13239,7 +13239,7 @@ cycloid
 coalternation
 cycloidean
 coalshed
-culmicolous
+culmicolous 1
 cycloidotrope
 capercailzie
 cesura
