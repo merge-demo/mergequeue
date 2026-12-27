@@ -15259,7 +15259,7 @@ decelerate
 decalcomania
 didelphyidae
 dolmans
-diamylose
+diamylose 1
 diluviums
 dolmas
 dolmen
