@@ -16668,7 +16668,7 @@ davenport
 draintile
 debouchure
 duodiode
-detach
+detach 1
 darnel
 drinking
 despondent
