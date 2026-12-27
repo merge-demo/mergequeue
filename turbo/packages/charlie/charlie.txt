@@ -19553,7 +19553,7 @@ chlorazide
 capabilities
 columbaria
 columbaries
-clours
+clours 1
 cypraeiform
 columbate
 columbeion
