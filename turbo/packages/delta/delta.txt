@@ -14673,7 +14673,7 @@ dignified
 djin
 disrespondency
 dissected
-describe
+describe 1
 doxies
 dieselize
 decurrency
