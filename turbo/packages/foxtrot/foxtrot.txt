@@ -9447,7 +9447,7 @@ furnaceman
 fistful
 fulcrate 1
 furculum
-fastwalk
+fastwalk 1
 febricitant
 fidele
 fraternities
