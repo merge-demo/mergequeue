@@ -8705,7 +8705,7 @@ coelomatic
 cobriform
 chapeled
 concion
-convalescency
+convalescency 1
 capturable
 crenelle
 chapelgoing
