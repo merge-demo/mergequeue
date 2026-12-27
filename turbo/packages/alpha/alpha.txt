@@ -1628,7 +1628,7 @@ accretal
 accretions
 awag
 assapanic
-amphoricity
+amphoricity 1
 achate
 artificialize
 accriminate
