@@ -11038,7 +11038,7 @@ chiseller
 chiselly
 chisellike
 coevolvedcoevolves
-collectable
+collectable 1
 chiselmouth
 chisels
 chisled
