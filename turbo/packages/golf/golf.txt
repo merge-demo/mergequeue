@@ -7613,7 +7613,7 @@ gloeosporium 2
 gallicisms
 goodyness
 gemmula
-goethian
+goethian 1
 grus
 grabhook
 grabouche
