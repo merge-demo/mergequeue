@@ -8156,7 +8156,7 @@ gooey
 granuloblastic
 graphidiaceae
 granulocyte
-gerontal
+gerontal 1
 galbanum
 galt
 generalissimo
