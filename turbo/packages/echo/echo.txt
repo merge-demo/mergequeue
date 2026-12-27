@@ -11342,7 +11342,7 @@ ethnohistory
 exotropic
 electrodesiccation
 eryopid 1
-embarrel
+embarrel 1
 edificator
 eruciform
 emanatively
