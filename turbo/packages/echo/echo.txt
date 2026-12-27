@@ -9443,7 +9443,7 @@ eyeshades
 eggshell
 escheats
 exiture
-enfierce
+enfierce 1
 enamber 1
 eschel
 eschele
