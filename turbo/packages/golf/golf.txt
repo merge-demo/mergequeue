@@ -8040,7 +8040,7 @@ gallocyanine
 gumless
 gettering
 gasbags
-gustable
+gustable 1
 greekess
 gentilize
 gabby
