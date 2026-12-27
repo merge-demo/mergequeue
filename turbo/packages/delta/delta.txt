@@ -8573,7 +8573,7 @@ discernibly
 derisiveness
 diaphonic
 divertedly
-denegation
+denegation 1
 disputably
 diaphoreses
 diaphoretical
