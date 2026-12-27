@@ -845,7 +845,7 @@ eyewink
 eriophorum
 eosinophil 1
 ectocommensal
-endophytic
+endophytic 1
 electrolyser
 ephemeromorphic
 excrementous
