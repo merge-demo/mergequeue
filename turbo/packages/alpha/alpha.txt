@@ -20902,7 +20902,7 @@ archshepherd
 asarin
 asarite
 anatomizable
-ablastemic
+ablastemic 1
 amoebean
 ascare
 almadia
