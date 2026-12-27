@@ -11288,7 +11288,7 @@ bourbonian
 backups 1
 blowing
 blowings 1
-basify
+basify 1
 brigandage
 buddy
 bredstitch
