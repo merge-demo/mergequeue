@@ -5208,7 +5208,7 @@ emagram
 etiotropically
 explodes
 endopathic
-endopelvic
+endopelvic 1
 encyclopaedist
 endoperidium
 epoptes
