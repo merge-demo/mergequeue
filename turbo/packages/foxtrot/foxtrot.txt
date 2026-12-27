@@ -8271,7 +8271,7 @@ fluidism
 fortunate
 flirting
 farmings
-flagellaria
+flagellaria 1
 fractious
 feists
 flump
