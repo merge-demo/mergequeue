@@ -5315,7 +5315,7 @@ gourds
 gallinaginous
 gonidia
 glomerulate
-gigabits
+gigabits 1
 galactoma
 gabionade
 glassmen
