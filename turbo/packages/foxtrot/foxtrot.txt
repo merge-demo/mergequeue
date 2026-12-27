@@ -7893,7 +7893,7 @@ fetticus
 forewarned
 feiseanna 1
 featherworker
-foresee
+foresee 1
 faitor
 frakturs
 foreseeable
