@@ -1010,7 +1010,7 @@ grimacing
 gnomons
 geophilous 1
 guttle
-glanduliferous
+glanduliferous 1
 geognostic
 geodetician
 ganger
