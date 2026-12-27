@@ -19997,7 +19997,7 @@ abatjour
 apertured
 aals
 amasta
-armure
+armure 1
 armures
 arn
 antirachitic
