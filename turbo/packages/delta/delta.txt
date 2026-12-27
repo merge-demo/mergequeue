@@ -4466,7 +4466,7 @@ decahydrated
 dovetailing
 diazotization
 demibeast
-demibelt
+demibelt 1
 deuterate
 dinornithes
 dyspareunia
