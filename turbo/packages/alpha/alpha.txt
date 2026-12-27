@@ -23750,7 +23750,7 @@ aurums
 alopecurus
 auscultascope
 aldopentose
-andropetalar
+andropetalar 1
 apocope
 academic
 auscultates
