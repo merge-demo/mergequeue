@@ -10630,7 +10630,7 @@ discoveries
 dithionous
 diplopod
 diplopoda
-discorrespondent
+discorrespondent 1
 delocalization
 dissociates
 divests
