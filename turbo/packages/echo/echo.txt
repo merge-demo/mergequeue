@@ -3224,7 +3224,7 @@ enswathes
 enfollow
 elul
 epidemic
-erects
+erects 1
 enclitical
 encephalotomy
 eyesore
