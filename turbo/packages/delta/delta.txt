@@ -16616,7 +16616,7 @@ dragonwort
 dedolent
 desoxyribonuclease
 dragoonable
-denunciable
+denunciable 1
 dragoonage
 dragrope
 decades
