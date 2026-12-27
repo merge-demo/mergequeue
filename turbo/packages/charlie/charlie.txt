@@ -254,7 +254,7 @@ cities
 cachepot
 crenelations
 cognati
-condensing
+condensing 1
 caches
 cachespell
 cagayans
