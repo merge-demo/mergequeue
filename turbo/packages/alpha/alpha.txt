@@ -17050,7 +17050,7 @@ ables
 apocarp
 amaethon
 apocentric
-anthropomorphic
+anthropomorphic 1
 apoquinine
 acroscleroderma
 apocha
