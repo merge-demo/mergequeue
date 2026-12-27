@@ -7490,7 +7490,7 @@ agma
 anchoress
 albuginea
 archivist
-apometabolous
+apometabolous 1
 amban
 album
 algedonic
