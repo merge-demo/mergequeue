@@ -14101,7 +14101,7 @@ boarders
 brachygraphical
 bikol 1
 berlinite
-burkites
+burkites 1
 behaviour
 bogusness
 brachiopoda
