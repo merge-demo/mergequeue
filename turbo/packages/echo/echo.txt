@@ -9414,7 +9414,7 @@ electroretinographic
 enstool
 echeneid
 enantobiosis
-emulgens
+emulgens 1
 escaper
 embodied
 enfranchiser
