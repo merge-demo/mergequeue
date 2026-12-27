@@ -24193,7 +24193,7 @@ coachful
 claw
 crestless
 collocutory
-counterrecoil
+counterrecoil 1
 crepeiest
 comedial 1
 cleaverwort
