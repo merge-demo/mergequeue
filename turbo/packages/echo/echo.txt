@@ -1497,7 +1497,7 @@ erringly
 entocondylar
 experimentarian
 empyesis
-endophytous
+endophytous 1
 egad
 encyclopediac
 entomophilous
