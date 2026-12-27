@@ -5826,7 +5826,7 @@ efficace
 electrovalency
 exfoliation 1
 erlkings
-epicele
+epicele 1
 extrinsic
 engrafter
 engrailed
