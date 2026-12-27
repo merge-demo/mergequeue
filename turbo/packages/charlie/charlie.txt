@@ -16612,7 +16612,7 @@ circut
 clonos
 clonothrix
 carangus
-clonus
+clonus 1
 cloof
 chymaqueous
 chemicoluminescence
