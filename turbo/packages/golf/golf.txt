@@ -10036,7 +10036,7 @@ genetoid
 geomancies
 gambang
 gangliac
-gleans
+gleans 1
 geometrised 1
 gazebos
 glaistig
