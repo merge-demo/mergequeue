@@ -18135,7 +18135,7 @@ debatable
 dardistan 1
 distinctionless
 dardic
-duppa
+duppa 1
 domatophobia
 dumose 1
 decoded
