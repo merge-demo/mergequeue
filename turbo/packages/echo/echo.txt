@@ -5638,7 +5638,7 @@ enfort
 embarrasses
 epicritic
 enforth
-estrangle
+estrangle 1
 eigenvalue
 epithi
 exhibitorial
