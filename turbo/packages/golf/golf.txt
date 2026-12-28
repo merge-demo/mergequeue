@@ -6066,7 +6066,7 @@ giesel
 gunate
 glasshouse
 guidebookish
-geyerite
+geyerite 1
 genetrix
 glovemen 1
 glycemia
