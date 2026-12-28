@@ -3698,7 +3698,7 @@ fillies
 families
 feetless
 firedogs 1
-foalfoot 1
+foalfoot 2
 flaccidities
 fillings
 footwarmers
