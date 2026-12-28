@@ -5825,7 +5825,7 @@ footback
 forgrown
 filariid
 floatage
-farmeries
+farmeries 1
 flung 1
 fayal
 feverously
