@@ -19930,7 +19930,7 @@ comity
 comitia
 comitial
 colortype
-cashbox
+cashbox 1
 cuscuses
 contrastimulus
 comitje
