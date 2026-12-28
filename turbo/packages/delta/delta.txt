@@ -937,7 +937,7 @@ digonous
 dauts
 detachers
 directives
-diacoca
+diacoca 1
 dewed 1
 dures
 darb
