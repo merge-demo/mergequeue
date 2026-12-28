@@ -12044,7 +12044,7 @@ exumbrella
 epiclike
 enforcible
 elflike 1
-eyestones
+eyestones 1
 exotoxins
 expurgatorial
 embalmed
