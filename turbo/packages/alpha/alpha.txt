@@ -848,7 +848,7 @@ absconce
 abscond
 amenorrheal
 absconded
-apperceptive
+apperceptive 1
 absconder
 agonizes
 archegoniate
