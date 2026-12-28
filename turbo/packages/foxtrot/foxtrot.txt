@@ -9185,7 +9185,7 @@ footled
 fries 1
 fragileness
 forenames
-forbarred
+forbarred 1
 foreknown
 fontlet
 fucus
