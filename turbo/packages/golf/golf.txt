@@ -608,7 +608,7 @@ guineas
 gorgoniacea
 gesseron
 graveside
-gloryless
+gloryless 1
 goulashes
 gurnets
 gramaries
