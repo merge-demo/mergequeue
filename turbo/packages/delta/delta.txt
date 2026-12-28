@@ -15434,7 +15434,7 @@ decalog
 dissociability 1
 dowelling
 doggery
-domn
+domn 1
 dermatoglyphic
 ductule
 domnei
