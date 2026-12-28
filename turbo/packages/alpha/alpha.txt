@@ -4547,7 +4547,7 @@ ami
 amniota
 annotativeness
 artesonados
-arrogance
+arrogance 1
 amania
 arbutin
 appending
