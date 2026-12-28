@@ -56,7 +56,7 @@ flavonoid 1
 flagellist
 flauntier
 forebless
-foresight
+foresight 1
 friskily
 faster
 fibrolite
