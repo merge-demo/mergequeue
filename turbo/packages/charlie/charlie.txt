@@ -22991,7 +22991,7 @@ consistible
 cent
 curbline
 caphtor
-consistorial
+consistorial 1
 corydon
 consistorian
 consistories
