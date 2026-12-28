@@ -4846,7 +4846,7 @@ formidolous 1
 fructiparous
 feasting
 fascicular
-furnishing
+furnishing 1
 fodder
 foliums
 froebelism
