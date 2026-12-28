@@ -1565,7 +1565,7 @@ batterer
 blauboks
 beclowning
 ballerina
-ballet
+ballet 1
 balletomane
 bigged
 blastiest
