@@ -8710,7 +8710,7 @@ eluate
 entrike 1
 eked
 equisetaceous
-epicondylar
+epicondylar 1
 endothelia
 enchain
 erupting
