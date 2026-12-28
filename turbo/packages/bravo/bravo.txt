@@ -9849,7 +9849,7 @@ botcher
 burnsian
 banderols
 bieberite
-bemedalled
+bemedalled 1
 buccaneering
 boxthorns
 batch
