@@ -2076,7 +2076,7 @@ campania
 cecils
 cardinalities
 comdg
-condoles
+condoles 1
 crunchier
 campanile
 colloquiquiums
