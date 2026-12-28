@@ -5597,7 +5597,7 @@ epicist
 episiostenosis
 entyloma
 emus
-energistic
+energistic 1
 europe
 epistemology
 explodable
