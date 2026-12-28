@@ -12853,7 +12853,7 @@ euryaleae
 engrace 1
 endsheet
 excommunicating
-elvish
+elvish 1
 eserines
 extorting
 erastus
