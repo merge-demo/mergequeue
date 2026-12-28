@@ -2485,7 +2485,7 @@ brendan
 balaklava
 blitzkriegs
 baphomet
-bereason
+bereason 1
 bearhound
 bibliophilism
 binotic
