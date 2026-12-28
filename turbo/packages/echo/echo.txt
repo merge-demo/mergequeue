@@ -5253,7 +5253,7 @@ entreatable
 educt
 embryotegae
 editors
-endopodite
+endopodite 1
 exagitation
 eskimoid
 exarteritis
