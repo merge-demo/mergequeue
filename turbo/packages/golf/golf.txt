@@ -5928,7 +5928,7 @@ goclenian
 guttlers
 gluepot
 garrison
-gemitorial
+gemitorial 1
 globuliform
 gaylussacia
 greathead
