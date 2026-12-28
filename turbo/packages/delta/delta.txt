@@ -4311,7 +4311,7 @@ deplores
 demagnetizing
 devilbird
 djins
-devoutness
+devoutness 1
 durning
 delimit
 duckhood
