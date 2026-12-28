@@ -17777,7 +17777,7 @@ ducdame
 diplocoria
 defector
 duchan
-diagraph
+diagraph 1
 demythologize
 dorsigrade
 dysanagnosia
