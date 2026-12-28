@@ -15298,7 +15298,7 @@ design
 distilleries
 dudman 1
 dismit
-demonolatry
+demonolatry 1
 deafforestation
 dolphus 1
 dexterity
