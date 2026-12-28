@@ -5578,7 +5578,7 @@ equalization
 epidendrum
 elutions
 enfold
-exceptionalness
+exceptionalness 1
 epicene
 engendrure
 edenization
