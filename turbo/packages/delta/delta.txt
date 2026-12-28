@@ -15014,7 +15014,7 @@ depots
 diphthongising
 disrout
 durnedest
-decided
+decided 1
 deformer
 doggerelling
 deposals
