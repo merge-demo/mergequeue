@@ -6934,7 +6934,7 @@ disembarrassed
 dispute
 domineer
 despecialize 1
-despecificate
+despecificate 1
 despecification
 desperado
 darky
