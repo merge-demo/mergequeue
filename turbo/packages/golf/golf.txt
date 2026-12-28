@@ -5235,7 +5235,7 @@ giganticidal
 grindery 1
 gothicness
 grissons
-gambian
+gambian 1
 gloamings
 gaited
 gemmipara
