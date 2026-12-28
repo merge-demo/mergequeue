@@ -4172,7 +4172,7 @@ fakiness
 fairlike
 fractionlet 1
 faithwise
-figments
+figments 1
 figuredly
 fag
 firebox
