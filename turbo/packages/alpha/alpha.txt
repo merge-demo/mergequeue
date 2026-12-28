@@ -2499,7 +2499,7 @@ alcoholizable
 antireduction
 acocotl
 aluminic
-acoela
+acoela 1
 arrendation
 autoloaders
 anadicrotism
