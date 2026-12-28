@@ -2500,7 +2500,7 @@ candidates
 candidatures
 cachalots
 candide
-churls
+churls 1
 candidiasis
 candidness
 candidnesses
