@@ -29532,7 +29532,7 @@ cerealist
 crith
 crithidia
 crithomancy
-critic
+critic 1
 coheir
 criticalness
 coendured
