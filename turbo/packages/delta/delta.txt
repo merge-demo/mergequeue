@@ -446,7 +446,7 @@ discept
 dogbanes
 debates
 darksum 1
-defensative
+defensative 1
 disseats
 daysides
 deprevation
