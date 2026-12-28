@@ -4935,7 +4935,7 @@ eversion
 endeavour
 endamaging
 estreated
-ericeticolous
+ericeticolous 1
 exilable
 effacer
 emulsifiable
