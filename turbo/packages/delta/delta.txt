@@ -11962,7 +11962,7 @@ duotriacontane
 disemployment
 dicentras
 decoic
-disenabled
+disenabled 1
 duplicates
 differen
 disenchant
