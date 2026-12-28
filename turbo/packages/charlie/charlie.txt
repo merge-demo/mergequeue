@@ -22411,7 +22411,7 @@ conicle
 chessman
 champlainic
 curacies
-conidioid
+conidioid 1
 coproducer
 conidiophorous
 conidiospore
