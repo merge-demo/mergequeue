@@ -10688,7 +10688,7 @@ dingar
 diaculum
 depit
 dormin
-demurs
+demurs 1
 dippier
 dipping
 depersonalizing
