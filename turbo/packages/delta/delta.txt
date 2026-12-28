@@ -10752,7 +10752,7 @@ dartingly
 dipterocarpaceous
 devolve
 dipterocarpous
-dipterocarpus
+dipterocarpus 1
 delay
 doughtily
 divas
