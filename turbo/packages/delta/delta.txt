@@ -2092,7 +2092,7 @@ decalitre
 dunlop
 dinornithid
 disappearance
-disencumbering
+disencumbering 1
 dinoflagellida
 dixiecrat
 dauphiness
