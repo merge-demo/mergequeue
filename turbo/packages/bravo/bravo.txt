@@ -2858,7 +2858,7 @@ buttonmold
 barbery
 barrabora
 barrack
-briguer
+briguer 1
 borh
 ballers
 barracking
