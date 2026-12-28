@@ -9473,7 +9473,7 @@ gauntness
 grassiest 1
 gluish
 galloots
-grimmest
+grimmest 1
 guaharibo
 glaciate
 grumbling
