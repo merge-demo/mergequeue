@@ -4193,7 +4193,7 @@ decimal
 deodorisation
 doorjamb
 detectible
-delphacidae
+delphacidae 1
 disincorporated
 dogcart
 depasturing
