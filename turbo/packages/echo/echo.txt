@@ -10252,7 +10252,7 @@ elucidatory
 electrocution
 endoscopist
 ethylation
-entrust
+entrust 1
 earlap
 embroiled
 everblooming
