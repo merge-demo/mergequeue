@@ -5088,7 +5088,7 @@ glycan
 guilders
 gravery 1
 glassmaking
-gunfought
+gunfought 1
 gud 1
 gibsons
 galactophygous 1
