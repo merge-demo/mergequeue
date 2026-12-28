@@ -2557,7 +2557,7 @@ disjudication
 declass
 dimorphs
 dweller
-declassification
+declassification 1
 disbudder
 derringer
 declassifies
