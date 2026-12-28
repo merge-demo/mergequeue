@@ -12445,7 +12445,7 @@ dertrum
 damageableness
 dancette
 defy
-deboise
+deboise 1
 demesne
 dislimb
 dicalcium
