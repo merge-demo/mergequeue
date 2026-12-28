@@ -12770,7 +12770,7 @@ chunder
 chung
 camassia
 chunga
-calomel
+calomel 1
 computes
 confronted
 crooknecks
