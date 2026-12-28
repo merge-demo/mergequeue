@@ -28944,7 +28944,7 @@ cribrate
 cribriform
 cribriformity
 cribs
-conelike
+conelike 1
 cribworks
 cardinalate
 convocated
