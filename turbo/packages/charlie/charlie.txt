@@ -13162,7 +13162,7 @@ cyclamens
 cyclamine
 cataphonic
 clin
-craftsmanlike
+craftsmanlike 1
 chetahs
 coworker
 confusability 1
