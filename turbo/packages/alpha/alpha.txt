@@ -13684,7 +13684,7 @@ apprenticed
 ambivalent
 anoestrum
 amygdalothripsis
-acidize
+acidize 1
 aposporogony
 albumenising
 accretion
