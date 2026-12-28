@@ -6700,7 +6700,7 @@ artize
 adenotyphus
 atacameno
 anseres
-anc
+anc 1
 ambrology
 amorphophyte
 aimless
