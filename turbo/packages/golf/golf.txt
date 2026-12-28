@@ -6692,7 +6692,7 @@ genuflected
 goniatites
 garterless
 gobylike
-gibbet
+gibbet 1
 gulae
 growable
 geotherm
