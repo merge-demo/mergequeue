@@ -4713,7 +4713,7 @@ eremophyte
 eelware
 exalbuminose
 encist
-electralize
+electralize 1
 exponentially
 encysting
 emptiest
