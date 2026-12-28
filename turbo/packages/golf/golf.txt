@@ -3689,7 +3689,7 @@ gelastic
 grapsus
 ghostfishes
 garrisonism
-gallinae
+gallinae 1
 gnathite
 goalmouth
 gherkins
