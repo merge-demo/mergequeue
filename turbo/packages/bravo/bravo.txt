@@ -3327,7 +3327,7 @@ basisphenoidal
 barbut
 basitemporal 1
 besotment
-basitting
+basitting 1
 basiventral
 beudantite
 basked
