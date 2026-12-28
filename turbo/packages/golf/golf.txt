@@ -2321,7 +2321,7 @@ guaiacols
 goloe 1
 gibbartas
 galopin
-geldings
+geldings 1
 garlandage
 gelated
 gorgets
