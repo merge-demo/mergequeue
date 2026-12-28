@@ -9558,7 +9558,7 @@ endosmotic
 enchytraeidae 1
 emigree
 euchromatic
-embarrassed
+embarrassed 1
 eskimoized
 electrolysed
 embeam
