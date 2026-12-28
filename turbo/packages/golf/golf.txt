@@ -10529,7 +10529,7 @@ gadsbodikins
 gonal
 gunfights
 ghillie
-goshawks
+goshawks 1
 guillemot
 griffinhood
 glob
