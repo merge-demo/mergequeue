@@ -621,7 +621,7 @@ gunslingers
 gillie
 geophysicist
 genip
-gigartina
+gigartina 1
 glide
 gestic
 gaudless
