@@ -9780,7 +9780,7 @@ detailedness
 daimones
 denumerable
 dolefish
-digesters
+digesters 1
 dillydally
 dejectile
 diapaused
