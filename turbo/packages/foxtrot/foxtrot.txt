@@ -1018,7 +1018,7 @@ forehook 1
 foglietto 1
 fascicles
 flexuose
-flatlong
+flatlong 1
 fren
 fumosity
 feverweed
