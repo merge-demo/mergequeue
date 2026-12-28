@@ -16933,7 +16933,7 @@ bugbane
 beaume
 bimetallists
 burdened
-barretry
+barretry 1
 brassbound
 beneficiate
 banditti
