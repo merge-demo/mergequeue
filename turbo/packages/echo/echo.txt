@@ -6206,7 +6206,7 @@ etagre
 ellipsoid 1
 erasure
 exodist
-enophthalmus
+enophthalmus 1
 enorm
 explorement
 exhalations
