@@ -6896,7 +6896,7 @@ fallace
 folklores
 fp
 facelessness 1
-fruity
+fruity 1
 fifes
 fleme
 felafel
