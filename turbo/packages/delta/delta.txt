@@ -5649,7 +5649,7 @@ debe
 diopsidic
 depigmentate
 depigmentation
-depigmentize
+depigmentize 1
 dissidence
 dynamite
 distracts
