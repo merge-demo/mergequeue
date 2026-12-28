@@ -2678,7 +2678,7 @@ detectaphone
 demiplacate
 dcollet
 dhurnas
-dishonourer
+dishonourer 1
 digynous
 dudeens
 deconcentration
