@@ -12688,7 +12688,7 @@ concede
 catafalques
 colorer
 cobaltous
-cataloguize
+cataloguize 1
 cratch
 chuff
 chuffer
