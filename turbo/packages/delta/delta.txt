@@ -11516,7 +11516,7 @@ dodrantal 1
 detective
 downland
 desorbs
-discompanied
+discompanied 1
 disavowing
 deepmouthed
 dimethyls
