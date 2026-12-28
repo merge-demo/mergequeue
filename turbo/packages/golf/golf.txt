@@ -9827,7 +9827,7 @@ gymnotid
 gesturing
 gumdigging
 glebous
-guesstimated
+guesstimated 1
 guayaqui
 gawcie
 glossohyal
