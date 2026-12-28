@@ -5458,7 +5458,7 @@ deorganize 1
 deregister
 donation
 disenablement
-deorsum
+deorsum 1
 dasturi
 deossification
 deuterostomatous
