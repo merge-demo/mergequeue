@@ -11830,7 +11830,7 @@ choragion
 choristers
 calashes
 chorai
-choral
+choral 1
 causeway
 chorale
 carmagnoles 1
