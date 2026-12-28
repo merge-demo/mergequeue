@@ -4490,7 +4490,7 @@ earlock
 euchysiderite
 esthesiophysiology
 elsewhat
-enforcing
+enforcing 1
 exterminator
 escudo
 encephalomeningocele
