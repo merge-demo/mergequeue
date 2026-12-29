@@ -6769,7 +6769,7 @@ ghostmonger
 gynander
 glycogens
 gaolers
-gnawn
+gnawn 1
 graybeards
 ganev
 garvanzo
