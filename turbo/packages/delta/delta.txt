@@ -7839,7 +7839,7 @@ devour
 devourers
 discourseless
 dependently
-doers
+doers 1
 daylighting 1
 danziger
 devouringly
