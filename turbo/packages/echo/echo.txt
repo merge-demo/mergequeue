@@ -1145,7 +1145,7 @@ encipherer
 equivalved
 eupatrid
 easefulness
-elasticness
+elasticness 1
 equatability
 encrown
 enthrill
