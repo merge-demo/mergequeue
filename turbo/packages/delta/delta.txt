@@ -5927,7 +5927,7 @@ disentraced
 defeatee
 depreter
 depriment
-deprint
+deprint 1
 depriorize
 desmotropy
 disorderedness
