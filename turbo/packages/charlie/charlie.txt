@@ -15870,7 +15870,7 @@ cleeking
 clef
 cassinese
 chesterfields
-chronomancy
+chronomancy 1
 cleft
 confer
 cleidagra
