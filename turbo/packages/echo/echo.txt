@@ -2881,7 +2881,7 @@ ental
 elevable
 embraceor
 electrionic
-epergne
+epergne 1
 escalators
 eleven 1
 eegrass
