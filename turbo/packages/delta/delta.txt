@@ -17868,7 +17868,7 @@ dismark
 denervate
 dabb
 defi
-desubstantialize
+desubstantialize 1
 dialogist
 dunst
 dezincing
