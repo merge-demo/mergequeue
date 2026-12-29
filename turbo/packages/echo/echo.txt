@@ -12387,7 +12387,7 @@ erythrocytometry
 experient
 eyer
 elocutioner
-ergometer
+ergometer 1
 extinctions
 effude
 epapillate
