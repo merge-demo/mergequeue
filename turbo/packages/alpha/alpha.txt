@@ -1966,7 +1966,7 @@ armorial
 acetins
 acardite
 almeries
-archigony
+archigony 1
 adangle
 acetize
 assertions
