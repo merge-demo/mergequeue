@@ -10534,7 +10534,7 @@ guillemot
 griffinhood
 glob
 gossipingly
-gudesakes
+gudesakes 1
 gentamicin
 gunge
 gunjah
