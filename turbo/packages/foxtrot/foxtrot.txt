@@ -10479,7 +10479,7 @@ flegm 1
 forereading
 fluitant
 fatness
-frutescent
+frutescent 1
 frostings
 fanzine
 finises
