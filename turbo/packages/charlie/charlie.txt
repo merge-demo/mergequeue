@@ -22047,7 +22047,7 @@ confiscators
 churnable
 chromocytometer
 clairschacher
-confit
+confit 1
 caesalpiniaceous 1
 confiteor 1
 comparts
