@@ -10185,7 +10185,7 @@ chyack
 chianti
 chiao
 capsicum
-chiapanec
+chiapanec 1
 chiapanecan
 chlorochrous
 compurgatory
