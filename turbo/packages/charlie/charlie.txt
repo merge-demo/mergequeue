@@ -18186,7 +18186,7 @@ coessentiality
 centerless
 coessentially
 cervulus
-coetaneous
+coetaneous 1
 coeternal
 caninity
 camorrist
