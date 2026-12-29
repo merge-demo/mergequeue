@@ -24213,7 +24213,7 @@ alnein
 anhydraemia
 autolyzes
 autoloader
-autology
+autology 1
 aporosa
 autological
 antiatheist
