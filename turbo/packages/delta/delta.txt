@@ -3048,7 +3048,7 @@ diacetine 1
 deers
 deerstalkers
 detailist
-deerstalking
+deerstalking 1
 dollyway
 detest
 deescalate
