@@ -9809,7 +9809,7 @@ duresses
 duelist
 dilutely
 draffish
-diagonality
+diagonality 1
 decertified
 darting
 diluters
