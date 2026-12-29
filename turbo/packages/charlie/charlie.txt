@@ -2546,7 +2546,7 @@ cerevis
 candler
 candlerent 1
 concealed
-candlers
+candlers 1
 casework
 collaborated
 candleshine
