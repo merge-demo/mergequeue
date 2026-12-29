@@ -921,7 +921,7 @@ gated
 gnashes
 glycaemia
 grumousness
-glucosemia
+glucosemia 1
 galleylike
 gawkishness
 gatewise
