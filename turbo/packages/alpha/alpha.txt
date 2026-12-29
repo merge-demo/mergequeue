@@ -5820,7 +5820,7 @@ alongside 1
 ahoy
 auxetics
 atlatl
-achromobacter
+achromobacter 1
 aligner
 agatized
 anuric
