@@ -24320,7 +24320,7 @@ ablepsy
 autophotoelectric
 autoincrement
 afterworking
-autoplast
+autoplast 1
 affianced
 acetonate
 autopoisonous
