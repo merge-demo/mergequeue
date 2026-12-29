@@ -164,7 +164,7 @@ enriched
 exequy
 eelbobber
 expiring
-expressive
+expressive 1
 enticed
 echinostome
 echidna
