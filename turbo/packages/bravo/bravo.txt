@@ -2612,7 +2612,7 @@ barytons
 busing
 bowable
 bears
-brittlely
+brittlely 1
 barytophyllite
 blawed
 brushproof
