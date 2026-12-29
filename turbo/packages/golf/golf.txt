@@ -6548,7 +6548,7 @@ grannom
 glaucic
 graceless
 galls 1
-goma
+goma 1
 glossoplegia
 grins
 granduncles
