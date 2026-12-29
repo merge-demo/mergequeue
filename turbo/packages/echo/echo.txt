@@ -5210,7 +5210,7 @@ explodes
 endopathic
 endopelvic
 encyclopaedist
-endoperidium
+endoperidium 1
 epoptes
 endophagous
 ephebeion
