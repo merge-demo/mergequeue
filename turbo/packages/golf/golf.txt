@@ -4844,7 +4844,7 @@ galaxian
 geck
 glaiks
 glaciates 1
-gladiator
+gladiator 1
 grabbiest
 guatemalan
 gastrophile
