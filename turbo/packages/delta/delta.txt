@@ -10508,7 +10508,7 @@ depressants
 defoggers
 depectible
 diplacuses
-diple
+diple 1
 dechemicalize
 dacryocystotome
 dipleural
