@@ -17033,7 +17033,7 @@ cortisone
 cnidopod
 conoids 1
 confoundable
-cardiacs
+cardiacs 1
 carbonite
 capernoity
 coabode
