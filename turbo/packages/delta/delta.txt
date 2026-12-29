@@ -14634,7 +14634,7 @@ derating
 depressing
 diallel
 docmac
-dixain
+dixain 1
 decentre
 diplococcocci
 decameter
