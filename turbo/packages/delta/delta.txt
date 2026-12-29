@@ -14399,7 +14399,7 @@ downstage
 dorsoapical
 droiturel
 dispireme
-divergement
+divergement 1
 distensible
 divergent
 dissentient
