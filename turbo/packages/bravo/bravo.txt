@@ -633,7 +633,7 @@ bromates 1
 benomyls
 bratstva
 behearse
-bacterid
+bacterid 1
 birdcages
 baraka
 behaves
