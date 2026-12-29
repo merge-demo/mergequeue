@@ -6187,7 +6187,7 @@ elision
 ennoblement
 euryhaline
 ennobling
-ensteel
+ensteel 1
 ectosarcous
 exterritorialize
 enoint
