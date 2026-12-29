@@ -4359,7 +4359,7 @@ feerie 1
 fetography
 fatigueless
 frustrates
-frankable
+frankable 1
 fourflusher
 forewomen
 foresleeve
