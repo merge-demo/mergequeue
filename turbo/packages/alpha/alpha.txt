@@ -18300,7 +18300,7 @@ apparel
 acquisitum
 adjunct
 awshar
-arability
+arability 1
 arabinic
 arabinosic
 arabinoside
