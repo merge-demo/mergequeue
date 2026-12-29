@@ -11733,7 +11733,7 @@ chondrography
 championship
 cytomegalic
 conduplication
-chondroitic
+chondroitic 1
 chondroitin
 cucurbitaceae
 chondromyces
