@@ -4860,7 +4860,7 @@ effeminateness
 excludible
 explete
 enjamb
-encroachments
+encroachments 1
 exsect
 epitaxic
 encrustation
