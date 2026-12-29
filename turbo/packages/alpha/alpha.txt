@@ -24576,7 +24576,7 @@ auxology
 ammonea 1
 argentarius
 anachorism
-auxotonic
+auxotonic 1
 annihilator
 auxotox
 auxotroph
