@@ -21900,7 +21900,7 @@ chirognostic
 counterbond
 cheddars
 congiary
-coziness
+coziness 1
 cancellarian
 confelicity
 cataclasm
