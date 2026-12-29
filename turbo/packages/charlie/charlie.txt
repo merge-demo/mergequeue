@@ -22584,7 +22584,7 @@ connectibility
 cryptanalysis
 connaturalize
 chg
-cosech
+cosech 1
 connaturalness
 connature
 chlamydoselachidae
