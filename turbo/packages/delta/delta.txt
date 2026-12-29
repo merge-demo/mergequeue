@@ -12447,7 +12447,7 @@ dancette
 defy
 deboise
 demesne
-dislimb
+dislimb 1
 dicalcium
 disyllabized
 discontinuations
