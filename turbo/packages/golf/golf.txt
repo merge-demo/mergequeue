@@ -997,7 +997,7 @@ glissette 1
 glossed
 gordunite
 ganga 1
-gangamopteris 1
+gangamopteris 2
 gangava
 groundward
 gynobase
