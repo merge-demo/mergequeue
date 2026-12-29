@@ -17800,7 +17800,7 @@ ducked 1
 discussionis
 disarrange
 domicilii
-duckery
+duckery 1
 duckers
 dimission
 duces
