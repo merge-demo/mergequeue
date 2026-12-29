@@ -6384,7 +6384,7 @@ demeanour
 doronicum
 despond
 derogate
-denuclearization
+denuclearization 1
 derogates
 diglyceride
 dillseed
