@@ -2809,7 +2809,7 @@ deknight
 droller
 decretalist
 despumating
-debility
+debility 1
 dulcitude
 desalinization
 deedbote 1
