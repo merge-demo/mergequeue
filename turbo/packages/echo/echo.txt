@@ -4888,7 +4888,7 @@ extratorrid
 english
 erythroneocytosis
 encumbrous
-evolves
+evolves 1
 eyednesses
 enterocoelic
 exsanguination
