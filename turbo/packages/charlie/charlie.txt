@@ -21984,7 +21984,7 @@ canorousness
 cabestros
 confidingness
 canteens
-coinsurable
+coinsurable 1
 coexclusive
 configurating
 configuration
