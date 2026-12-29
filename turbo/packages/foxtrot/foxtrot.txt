@@ -10135,7 +10135,7 @@ forgives
 filisters
 fenite
 fissile 1
-frontlet
+frontlet 1
 fitter
 fabricant
 falcidian
