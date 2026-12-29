@@ -2072,7 +2072,7 @@ eutectics
 edictal
 entraps
 enchainements 1
-ecphractic
+ecphractic 1
 epi
 eugene
 earwitness
