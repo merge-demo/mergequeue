@@ -17328,7 +17328,7 @@ chukars
 cadis 1
 coarsely
 cranched
-coarsened
+coarsened 1
 circumsail
 cecidomyian
 coarseness
