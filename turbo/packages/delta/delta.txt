@@ -18357,7 +18357,7 @@ dryerman
 doubleton
 duodenate
 duodenation
-depurge
+depurge 1
 degelation
 deus
 dyestuff
