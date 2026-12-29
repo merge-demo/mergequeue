@@ -2606,7 +2606,7 @@ castile
 caned
 canela
 canelas
-canellaceous
+canellaceous 1
 cuttlefish
 canellas
 codified
