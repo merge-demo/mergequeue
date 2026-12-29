@@ -9740,7 +9740,7 @@ dilatometrically
 dynamometers
 dcbname
 daypeep
-denaturiser
+denaturiser 1
 dreamingly 1
 decence
 duct
