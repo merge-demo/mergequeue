@@ -15978,7 +15978,7 @@ antiquaries 1
 americas
 amylase
 arach
-acquital
+acquital 1
 aliasing
 anticreational
 anacreontic
