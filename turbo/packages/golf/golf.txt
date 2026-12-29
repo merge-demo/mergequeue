@@ -1898,7 +1898,7 @@ garnetwork 1
 garnet
 gynecocratic
 garibaldi
-gnomesque
+gnomesque 1
 gear
 gravewards
 guideship
