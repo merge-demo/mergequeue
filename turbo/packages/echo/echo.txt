@@ -2204,7 +2204,7 @@ exedrae
 esthesia
 epistome
 endodontology 1
-esophagoplication
+esophagoplication 1
 eldermen
 entailing
 enumerating
