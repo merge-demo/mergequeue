@@ -16732,7 +16732,7 @@ bankbooks
 bleached
 bodycheck
 bucko
-buckoes
+buckoes 1
 baronetise
 balaam 1
 basilicae
