@@ -6274,7 +6274,7 @@ enrive
 eyeholes
 enroll 1
 epicyclic
-enrollee
+enrollee 1
 euplectella
 extraorbitally
 earmarking
