@@ -10919,7 +10919,7 @@ fruitist
 forgeful 1
 footgrip
 fi
-foilable
+foilable 1
 federacy
 fiscalizing 1
 fullonian
