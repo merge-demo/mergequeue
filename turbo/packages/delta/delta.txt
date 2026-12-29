@@ -18544,7 +18544,7 @@ darbs 1
 disrates
 durians
 differ
-duricrust
+duricrust 1
 duridine
 durity
 dekalitre
