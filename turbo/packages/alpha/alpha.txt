@@ -22156,7 +22156,7 @@ ampongue
 ancestries
 asthamatic
 aculeus
-antimacassar
+antimacassar 1
 allokurtic
 astheny
 achroacyte
