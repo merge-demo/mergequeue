@@ -10044,7 +10044,7 @@ dedal
 dogfought
 definitization
 dynamitard
-disqualify
+disqualify 1
 diana
 diocoel
 desulfurisation
