@@ -6225,7 +6225,7 @@ antecedency
 agonal
 athetize
 aurorae
-azygoses
+azygoses 1
 ascendency
 avirulent
 amazing
