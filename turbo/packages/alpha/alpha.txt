@@ -1106,7 +1106,7 @@ asymptotic
 abutilon
 apomorphine
 artilleryship
-abutment
+abutment 1
 articulant
 accusal
 assertible
