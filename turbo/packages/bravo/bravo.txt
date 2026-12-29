@@ -16668,7 +16668,7 @@ bardlet
 bulanda
 blacking
 brevicipitid
-buchanite
+buchanite 1
 beefier
 baronies
 bucharest
