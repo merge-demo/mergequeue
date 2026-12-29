@@ -5290,7 +5290,7 @@ eliminability
 endosclerite
 extrahepatic
 eurybathic
-eucopepoda
+eucopepoda 1
 endogamy
 endoscope
 endoscopes
