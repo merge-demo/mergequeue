@@ -2276,7 +2276,7 @@ derby
 decemviral
 deepish
 decemvirship
-decayer 1
+decayer 2
 depurator
 decennial
 dislikeful
