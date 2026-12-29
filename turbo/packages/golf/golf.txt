@@ -653,7 +653,7 @@ glower
 gantryman
 galeated
 gunkhole
-grihyasutra
+grihyasutra 1
 gallantries
 grindstones
 gilour
