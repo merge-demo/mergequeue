@@ -10974,7 +10974,7 @@ amoebaeum
 athogen
 amoebalike 1
 amoebas
-angiospermal
+angiospermal 1
 antefix
 asmolder
 aggregatory
