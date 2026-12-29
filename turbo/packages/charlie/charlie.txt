@@ -29309,7 +29309,7 @@ cryptodouble
 cryptogam
 chilitis
 cryptogame
-cryptogamy
+cryptogamy 1
 cryptogamic
 cryptogamical
 citigrade
