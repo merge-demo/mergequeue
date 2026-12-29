@@ -5035,7 +5035,7 @@ ferries
 foments
 fumatory 1
 forekeel
-faithbreaker
+faithbreaker 1
 fragrance
 faconne
 fulmarus 1
