@@ -18510,7 +18510,7 @@ durances
 downcast
 delegative
 divorced
-duraspinalis
+duraspinalis 1
 diacritic
 duration
 durations
