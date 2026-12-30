@@ -8983,7 +8983,7 @@ charisms
 cancrophagous
 charisticary
 charitative
-coquettish
+coquettish 1
 colloq
 charities
 circumrotated
