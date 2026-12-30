@@ -9623,7 +9623,7 @@ bishopling
 bandboxy
 bipedism
 biol
-bishopstool
+bishopstool 1
 bishopweed
 bigfoot
 bobbinets
