@@ -12445,7 +12445,7 @@ evened
 efformative
 exanthem
 educatory
-enneadic
+enneadic 1
 electrifying
 electroosmosis
 enomania
