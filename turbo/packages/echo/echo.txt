@@ -4869,7 +4869,7 @@ excitoglandular
 empoisons
 ebulliometer
 exoperidium
-endoderm
+endoderm 1
 enculturation
 ergatandromorph 1
 epispastic
