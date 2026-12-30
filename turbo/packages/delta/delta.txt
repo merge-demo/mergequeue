@@ -9793,7 +9793,7 @@ doorstops
 disenfranchise
 diggings
 dills 1
-delusiveness
+delusiveness 1
 deputations
 dimetria
 dier
