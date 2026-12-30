@@ -3203,7 +3203,7 @@ else
 evacuee 1
 electioneers
 elseways
-extuberance
+extuberance 1
 ecliptical
 elaiosome 1
 essayistical
