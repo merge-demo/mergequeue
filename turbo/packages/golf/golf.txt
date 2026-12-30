@@ -2568,7 +2568,7 @@ globiferous
 generant
 generate
 guitars
-gypsiferous
+gypsiferous 1
 gazetteerage
 gomerel
 giveaway
