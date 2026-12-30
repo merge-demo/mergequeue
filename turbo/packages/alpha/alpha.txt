@@ -7688,7 +7688,7 @@ alcohol
 alcoholature
 annot
 alcoholdom
-abbrev
+abbrev 1
 alcoholemia
 appetition 1
 azan
