@@ -27562,7 +27562,7 @@ coverings
 comped
 cower
 coverlets
-consultatory
+consultatory 1
 circumambiently
 consumation
 clairce
