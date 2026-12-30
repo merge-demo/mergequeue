@@ -4338,7 +4338,7 @@ espouse
 espichellite
 engulfed
 enamours
-episperm
+episperm 1
 ectropionized
 epotation
 equiradical
