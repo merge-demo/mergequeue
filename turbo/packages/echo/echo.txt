@@ -459,7 +459,7 @@ engager
 exody
 escapements
 erf
-eunuchal
+eunuchal 1
 eveners
 enanthesis
 equilibrize
