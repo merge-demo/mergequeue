@@ -5728,7 +5728,7 @@ flippancies
 freshness
 ferrary
 fainted
-fetor
+fetor 1
 flirty
 feculent
 flourishes
