@@ -6279,7 +6279,7 @@ caulescent
 caulicle
 caulicole 1
 castrated
-caulicolous
+caulicolous 1
 customed
 controversed
 conche
