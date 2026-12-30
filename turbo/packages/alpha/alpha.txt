@@ -2039,7 +2039,7 @@ awakeable
 amritas
 amidoxy
 amoret
-apsychical
+apsychical 1
 achalasia
 achape
 acharya
