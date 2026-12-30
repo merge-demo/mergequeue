@@ -10570,7 +10570,7 @@ dolorimeter
 documented
 diploidic
 dallied
-dunderbolt
+dunderbolt 1
 dominus
 diploidize
 diag
