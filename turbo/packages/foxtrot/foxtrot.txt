@@ -9200,7 +9200,7 @@ fragmentist 1
 foundries
 faucals
 fidalgo
-fuming
+fuming 1
 forsakes
 flattener 1
 feldspathose
