@@ -15672,7 +15672,7 @@ baulkiest
 burgundies
 batterable
 buffone
-barrenest
+barrenest 1
 bulkheads
 burred
 belemnid
