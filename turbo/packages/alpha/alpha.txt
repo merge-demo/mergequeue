@@ -3706,7 +3706,7 @@ autocarpic
 adeona
 attenuative
 argoan
-amies
+amies 1
 archidiaceae
 antilogarithmic
 alloted
