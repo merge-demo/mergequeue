@@ -8725,7 +8725,7 @@ diathesis
 dirl
 decima
 dimps
-diatoma
+diatoma 1
 diapase
 displacement
 deems
