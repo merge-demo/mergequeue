@@ -5615,7 +5615,7 @@ grabman
 gosport
 groundwall
 goldseed
-grisping
+grisping 1
 gnomonologically 1
 guayroto
 graptolithida
