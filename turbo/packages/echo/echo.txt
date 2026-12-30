@@ -9644,7 +9644,7 @@ enfrai
 esparsette
 emphases
 encloud 1
-embost
+embost 1
 espartos
 enhydritic
 especialness
