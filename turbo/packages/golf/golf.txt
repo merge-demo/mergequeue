@@ -3912,7 +3912,7 @@ graders
 gonotome
 grippier
 glarily
-galeoid
+galeoid 1
 gravidae
 goral
 goslet
