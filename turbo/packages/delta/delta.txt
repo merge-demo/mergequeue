@@ -14214,7 +14214,7 @@ derotrematous
 disyoked
 doublet 1
 destroyable
-disvisor
+disvisor 1
 dungs
 dynamoelectric
 donatism
