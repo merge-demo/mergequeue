@@ -5827,7 +5827,7 @@ filariid
 floatage
 farmeries
 flung 1
-fayal
+fayal 1
 feverously
 fattening
 fervidly
