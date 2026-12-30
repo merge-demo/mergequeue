@@ -5612,7 +5612,7 @@ armil
 anchoritically
 apii
 absorptivity 1
-aphototaxis
+aphototaxis 1
 aftervision
 afterwale
 amnesics
