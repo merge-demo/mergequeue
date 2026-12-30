@@ -4473,7 +4473,7 @@ advance
 antiphoner
 azurine
 advancedness
-anagenetic
+anagenetic 1
 adunc
 absurdist
 archimperial
