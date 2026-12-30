@@ -628,7 +628,7 @@ gaudless
 gradatory
 guideline
 geodetic
-gweducs
+gweducs 1
 grottowork
 gallomaniac
 gallon
