@@ -9359,7 +9359,7 @@ emane
 enrobement
 effecter
 endemism
-educable
+educable 1
 escalades
 escalating
 escalations
