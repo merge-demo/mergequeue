@@ -9863,7 +9863,7 @@ fundatorial
 flavanthrone
 fouettee
 fogeys
-forepointer
+forepointer 1
 flapdragon
 feridgi
 forefelt
