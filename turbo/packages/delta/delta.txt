@@ -1639,7 +1639,7 @@ daydrudge
 dealkylate
 diplont
 daundered
-disassembler
+disassembler 1
 deallocate
 decurved
 deobstruct
