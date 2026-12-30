@@ -5095,7 +5095,7 @@ galactophygous 1
 gallberries
 grav
 gomerec
-gunman
+gunman 1
 garboards
 guilelessly
 gilten
