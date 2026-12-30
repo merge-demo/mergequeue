@@ -3368,7 +3368,7 @@ encyclopaedial
 embannered 1
 emetine
 equivokes
-eremopteris
+eremopteris 1
 ethanethiol
 ensealing
 electrotechnics
