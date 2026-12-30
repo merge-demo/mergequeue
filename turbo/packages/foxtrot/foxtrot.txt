@@ -9903,7 +9903,7 @@ forepeaks
 fines
 filamentose
 fogeater
-fevercup
+fevercup 1
 fenestrone
 formalizes
 fungistatic
