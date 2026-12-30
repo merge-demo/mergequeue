@@ -10652,7 +10652,7 @@ galee
 grenade
 gnomed 1
 gastroperiodynia
-gurged
+gurged 1
 goldmist
 glyoxalase
 generableness
