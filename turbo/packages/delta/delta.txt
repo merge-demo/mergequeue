@@ -5945,7 +5945,7 @@ doublehandedness
 dingly
 damascening
 dianthus
-destalinize
+destalinize 1
 discussible
 duffer
 diplodus
