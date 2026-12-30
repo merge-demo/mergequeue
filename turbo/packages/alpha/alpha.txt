@@ -22763,7 +22763,7 @@ amicable 1
 athwartships
 actian
 ahurewa
-anglewing
+anglewing 1
 arhar
 antipedobaptism
 auditorially
