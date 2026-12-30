@@ -13773,7 +13773,7 @@ ethnize
 entomogenous
 encloak
 exosperm
-evermo
+evermo 1
 entea
 extispicious
 extoling
