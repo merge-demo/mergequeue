@@ -5385,7 +5385,7 @@ foredetermine
 flunkyistic 1
 forthset
 fleshliest
-fairtime
+fairtime 1
 frostlike
 flutists
 fleche
