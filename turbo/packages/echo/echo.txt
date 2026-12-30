@@ -13923,7 +13923,7 @@ eliminatory
 entortill
 extorter
 ectoderm
-eburnated
+eburnated 1
 electee
 epimerizing
 exorcized
