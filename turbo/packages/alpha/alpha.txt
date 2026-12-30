@@ -14866,7 +14866,7 @@ antipoverty
 aswough
 antineutron
 antichthon
-absolute
+absolute 1
 abkhas
 antichthones
 acuan
