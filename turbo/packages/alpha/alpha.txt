@@ -6754,7 +6754,7 @@ abnormities
 ainus 1
 anterodorsal
 antemetic
-ardour
+ardour 1
 agribusiness
 antiglare
 anaphorical
