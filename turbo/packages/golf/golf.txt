@@ -10186,7 +10186,7 @@ ganglioneuroma
 gearwheels 1
 gizzen
 glaucium
-goalies
+goalies 1
 gladiolar
 guids
 guidwife
