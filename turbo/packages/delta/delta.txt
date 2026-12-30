@@ -847,7 +847,7 @@ dreamtime
 dartmoor
 drizzling
 deteriorator
-duralumin
+duralumin 1
 duotone
 decrudescence
 dank
