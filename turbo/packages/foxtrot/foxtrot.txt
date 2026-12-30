@@ -10478,7 +10478,7 @@ fordid
 flegm 1
 forereading
 fluitant
-fatness
+fatness 1
 frutescent
 frostings
 fanzine
