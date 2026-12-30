@@ -3083,7 +3083,7 @@ disagrees
 defaces
 disennoble
 dunning
-defacto
+defacto 1
 defade
 dichlamydeous
 defaillance
