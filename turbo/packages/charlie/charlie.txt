@@ -10423,7 +10423,7 @@ coryphaena
 ceratopsia
 cledde
 curlily
-clinocephalic
+clinocephalic 1
 courtiery
 chihfu
 cephalograph
