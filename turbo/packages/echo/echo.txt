@@ -2228,7 +2228,7 @@ elecives
 electant
 elect
 epitheliulia
-electary
+electary 1
 excluded
 engrailing
 enthraldom
