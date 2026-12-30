@@ -12946,7 +12946,7 @@ expectantly
 expectation
 emictory
 exclusion
-equipartile
+equipartile 1
 epicyclical
 expected
 eucharises
