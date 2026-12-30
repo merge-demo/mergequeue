@@ -6501,7 +6501,7 @@ cavelike
 cavemen
 cavernal
 cavernlike
-cavernoma 1
+cavernoma 2
 cavernous
 cavernously
 cavernulous
