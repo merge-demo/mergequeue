@@ -18313,7 +18313,7 @@ cogged
 cisoceanic
 cholerically
 crenelled
-cogger
+cogger 1
 cogging
 coggledy
 cogitate
