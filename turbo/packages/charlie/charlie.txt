@@ -18153,7 +18153,7 @@ coerced
 controversion 1
 combust
 cobaltocyanide
-condylarth
+condylarth 1
 calendry
 coercers 1
 coercible
