@@ -3520,7 +3520,7 @@ disapproving
 defrayable
 disembarrassment
 dismissable
-disring 1
+disring 2
 doom
 defraying
 desaturate
