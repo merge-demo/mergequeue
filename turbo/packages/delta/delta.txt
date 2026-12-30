@@ -2166,7 +2166,7 @@ disallowing
 dinguses
 decarbonated
 decarbonation
-declaratively
+declaratively 1
 disintegrations
 disenamor
 dawns
