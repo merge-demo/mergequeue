@@ -10415,7 +10415,7 @@ gourdhead
 granitelike
 gigot
 geejee
-glareworm
+glareworm 1
 gimirrai
 guidecraft
 gutturalness
