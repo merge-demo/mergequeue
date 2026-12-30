@@ -10802,7 +10802,7 @@ filamentoid
 fullering
 footpads
 farmerette
-fuchsian
+fuchsian 1
 footsteps
 fructificative
 floundered
