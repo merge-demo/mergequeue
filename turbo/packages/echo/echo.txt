@@ -5510,7 +5510,7 @@ enfeeblements
 experimenting
 evertors
 extraocular
-exoterics
+exoterics 1
 espiritual
 enfeebles
 eulogistical
