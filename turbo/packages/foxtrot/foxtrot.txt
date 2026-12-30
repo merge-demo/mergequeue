@@ -5962,7 +5962,7 @@ frailly
 fivepins
 futileness
 frightening
-fallibility
+fallibility 1
 fortunite
 floodlit
 fibromembrane
