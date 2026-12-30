@@ -6297,7 +6297,7 @@ equijacent
 embowed
 enrut
 explainability
-experimentalize
+experimentalize 1
 euclidean
 ens
 elastica
