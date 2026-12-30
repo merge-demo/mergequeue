@@ -16440,7 +16440,7 @@ downtimes
 dunnesses
 dacoities 1
 drabbling
-doubler
+doubler 1
 drabler
 dished
 dextropinene
