@@ -6511,7 +6511,7 @@ endostosis
 ephyra
 exactly
 extratension
-entail
+entail 1
 entomophthora
 eyewash
 endurant
