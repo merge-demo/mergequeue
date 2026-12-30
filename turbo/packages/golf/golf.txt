@@ -2798,7 +2798,7 @@ gossan
 gybing
 geode
 grenadines
-gallinule
+gallinule 1
 genuflection 1
 gallates
 galactophlysis
