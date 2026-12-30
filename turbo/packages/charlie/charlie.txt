@@ -127,7 +127,7 @@ cabinlike
 crafter
 chemisorptive
 cornua
-costotransverse
+costotransverse 1
 cabiria
 cabirian
 circumcised 1
