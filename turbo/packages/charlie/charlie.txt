@@ -11029,7 +11029,7 @@ chiseled
 combinantive
 curuba
 chiseler
-cheapens
+cheapens 1
 chiselers
 cantdogs
 calorify
