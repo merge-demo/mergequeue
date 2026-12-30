@@ -7204,7 +7204,7 @@ beveled
 buckjump
 bongrace
 bullbeggar
-bauta
+bauta 1
 bute
 bituminised
 balearic
