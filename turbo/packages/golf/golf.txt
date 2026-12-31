@@ -6850,7 +6850,7 @@ glauconite
 granulomas
 gaffsman
 grisettish
-graphics
+graphics 1
 gorbal
 guaranty
 gibbsites
