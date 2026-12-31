@@ -515,7 +515,7 @@ foreshock
 frenne
 filicite
 faking
-fumify
+fumify 1
 figgle
 fassaite
 feodum
