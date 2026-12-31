@@ -22219,7 +22219,7 @@ arthrosporous
 astigmatoscope
 adulterates
 astigmatoscopy
-astigmic
+astigmic 1
 antiphon
 astigmometer
 aglossa
