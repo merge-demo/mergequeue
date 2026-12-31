@@ -17101,7 +17101,7 @@ cavings
 coadaptations
 californium
 cypseline
-coadapting
+coadapting 1
 chauliodes
 crystals
 cyclohexane 1
