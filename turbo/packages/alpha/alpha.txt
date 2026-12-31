@@ -21612,7 +21612,7 @@ aloed
 anthesterion
 arthrosia
 adjudgment
-automolite
+automolite 1
 allegement
 antiphonaries
 angary
