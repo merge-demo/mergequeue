@@ -13190,7 +13190,7 @@ elicited 1
 elapinae
 embale
 expires
-esteemable
+esteemable 1
 eastertide
 encephala
 echinite
