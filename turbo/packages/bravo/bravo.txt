@@ -555,7 +555,7 @@ blit
 belgium
 bakerlike
 bootboy
-biggishness 1
+biggishness 2
 blackie
 burrock
 brickiest
