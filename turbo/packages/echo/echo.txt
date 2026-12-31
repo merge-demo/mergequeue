@@ -4475,7 +4475,7 @@ endolithic
 encephalartos
 encephalasthenia
 effloresced
-endodermis
+endodermis 1
 escocheon
 encephalitic
 executively
