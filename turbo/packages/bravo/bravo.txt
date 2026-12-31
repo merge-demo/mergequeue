@@ -3451,7 +3451,7 @@ boughpot
 bef
 bastite 1
 brushfire
-brigade
+brigade 1
 basto
 baguios
 bucklandite
