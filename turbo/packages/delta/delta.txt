@@ -14684,7 +14684,7 @@ diaskeuast
 dk
 dkg
 dkl
-decasemic
+decasemic 1
 dks
 diademed
 deburse
