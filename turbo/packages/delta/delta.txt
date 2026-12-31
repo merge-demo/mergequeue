@@ -9482,7 +9482,7 @@ dural
 daemones
 digestiveness
 dipteroi
-divisi
+divisi 1
 diamonded
 dermad
 domically
