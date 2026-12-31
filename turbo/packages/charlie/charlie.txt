@@ -12894,7 +12894,7 @@ critism
 coronoid
 cleidocranial
 chute
-clangorously
+clangorously 1
 clachs
 chuted
 calyon
