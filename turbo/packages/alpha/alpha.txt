@@ -3847,7 +3847,7 @@ acetabuliform
 adipinic
 antiphrasis
 autotransplant
-antiplethoric
+antiplethoric 1
 adipocellulose
 adipoceriform
 adipoid
