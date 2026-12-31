@@ -9351,7 +9351,7 @@ eruptivity 1
 echinuliform
 esbatement
 enlock
-ectomorphic
+ectomorphic 1
 exolution
 emotionally
 enstate
