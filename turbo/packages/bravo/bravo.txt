@@ -4680,7 +4680,7 @@ bulnbuln
 buckstay
 blastoid
 benedictively
-boxiness
+boxiness 1
 bemisting
 bicrons
 besoin
