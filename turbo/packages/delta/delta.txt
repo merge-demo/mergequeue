@@ -2314,7 +2314,7 @@ dismounted
 diagraphs
 dekaparsec
 dermatropic
-dactylioglyphic
+dactylioglyphic 1
 diagraphics
 danglement
 drat
