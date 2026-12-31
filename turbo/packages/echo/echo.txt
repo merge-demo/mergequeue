@@ -8005,7 +8005,7 @@ exopterygota
 epipactis 1
 elasticized
 enigmaticalness
-exscript
+exscript 1
 epigonal
 ehtanethial
 enoplion
