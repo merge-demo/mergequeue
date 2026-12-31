@@ -7322,7 +7322,7 @@ epapophysis
 easeled
 evangeliser
 embryonically
-expulsing
+expulsing 1
 exile
 erinaceus
 eunomian
