@@ -603,7 +603,7 @@ iallb
 iallotibpic 1
 iallv
 ialmvfkksqonr
-ialnm
+ialnm 1
 ialo
 ialodeuv
 ialoeeoq
