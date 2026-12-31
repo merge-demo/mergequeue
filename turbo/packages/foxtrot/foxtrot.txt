@@ -4006,7 +4006,7 @@ furcula
 friese 1
 flattish 1
 fireplace
-forfeited
+forfeited 1
 forlay
 flunk
 ferric
