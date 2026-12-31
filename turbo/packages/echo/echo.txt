@@ -467,7 +467,7 @@ expediteness
 evector
 endoplastule
 ecclesia
-enumerable
+enumerable 1
 ecclesiarchy
 ensnarls
 extoll
