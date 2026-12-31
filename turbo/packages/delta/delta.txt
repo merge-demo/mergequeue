@@ -11451,7 +11451,7 @@ defalcations
 deads
 drivellers
 discolorment
-discolouring
+discolouring 1
 discolourization
 discourt
 discombobulate
