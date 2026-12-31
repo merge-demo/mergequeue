@@ -23102,7 +23102,7 @@ aquafer
 algicidal
 attargul
 axin
-antisplenetic
+antisplenetic 1
 armigers
 alluviation
 antephialtic
