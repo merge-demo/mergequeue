@@ -17598,7 +17598,7 @@ dryopteris
 denaturising
 dabbler
 dubitant
-dexterical
+dexterical 1
 decastylar
 dichoree
 dacus
