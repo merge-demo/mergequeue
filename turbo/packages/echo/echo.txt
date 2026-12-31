@@ -769,7 +769,7 @@ enabling
 embryoctony 1
 equilibrist
 ecoute
-exscinding
+exscinding 1
 eurypylous
 ecphonema
 emotes
