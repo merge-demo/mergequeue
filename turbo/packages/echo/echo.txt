@@ -6413,7 +6413,7 @@ eastering
 enactors
 exothermic
 egestion
-exsanguinate
+exsanguinate 1
 eucryphiaceous
 eastern
 equatorial
