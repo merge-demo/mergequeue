@@ -7949,7 +7949,7 @@ disallowable
 demicylinder
 downsteepy
 diathermal
-decimeters
+decimeters 1
 dextroaural
 dismes
 drupiferous
