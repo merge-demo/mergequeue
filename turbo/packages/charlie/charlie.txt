@@ -12301,7 +12301,7 @@ chilodon
 corelate
 corticopeduncular
 chromaphore
-chromas
+chromas 1
 coffeeweed
 cenote
 chromate
