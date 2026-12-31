@@ -7166,7 +7166,7 @@ fifteener
 foremind
 flukewort
 foothalt
-favoredness
+favoredness 1
 filths
 fluorinating
 festivalgoer
