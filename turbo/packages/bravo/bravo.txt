@@ -12734,7 +12734,7 @@ barrenwort
 beaux
 barging
 bimetallist
-ballant
+ballant 1
 booklear
 brandishing
 booklore
