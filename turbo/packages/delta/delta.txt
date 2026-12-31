@@ -3541,7 +3541,7 @@ demoniast
 deoxygenizing
 developedness
 diencephalon
-defunct
+defunct 1
 descendence
 discredence
 derivably
