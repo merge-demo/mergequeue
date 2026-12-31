@@ -5320,7 +5320,7 @@ exhaustively
 exsertion
 endospore
 evidentness
-encharm
+encharm 1
 epiphyte
 epituberculous
 exasperation
