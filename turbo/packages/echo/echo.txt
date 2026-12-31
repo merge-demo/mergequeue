@@ -2988,7 +2988,7 @@ epitomes
 enallage
 enfield
 eleatic
-eleoblast
+eleoblast 1
 expositing
 evaluate
 extine
