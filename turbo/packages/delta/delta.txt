@@ -4856,7 +4856,7 @@ durableness
 demonise
 dactyliotheca
 dodlet
-dimissorial
+dimissorial 1
 deaneries
 ductile
 declive
