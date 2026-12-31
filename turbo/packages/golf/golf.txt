@@ -1830,7 +1830,7 @@ gawain
 ghibellinism
 gallonage
 gill
-gawkihood
+gawkihood 1
 graphemics
 grecizing
 gleir
