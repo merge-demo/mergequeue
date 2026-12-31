@@ -21615,7 +21615,7 @@ condemnations
 caesious
 clangour
 chichimecan
-clour
+clour 1
 crustiness
 colliquation
 condemners
