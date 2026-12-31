@@ -10785,7 +10785,7 @@ directionally
 deckles
 dhan
 demoralizingly
-directly
+directly 1
 dialyzator
 deviscerate
 dispartment
