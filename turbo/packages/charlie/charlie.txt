@@ -5379,7 +5379,7 @@ cleruchies
 castellatus
 circumposition
 copulates
-chamberfellow
+chamberfellow 1
 castellum
 caster
 crinicultural
