@@ -15670,7 +15670,7 @@ britts
 broacher
 baulkiest
 burgundies
-batterable
+batterable 1
 buffone
 barrenest
 bulkheads
