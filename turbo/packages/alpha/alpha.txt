@@ -14532,7 +14532,7 @@ apostrophised
 adapis
 anthropometry
 anuloma
-anthropometric
+anthropometric 1
 acrocarpi
 allan
 anthropometrist
