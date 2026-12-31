@@ -15931,7 +15931,7 @@ cleped
 clepsydra
 contorniate
 clepsine
-condemnatory
+condemnatory 1
 cleptobioses
 corteise
 conics
