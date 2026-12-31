@@ -5167,7 +5167,7 @@ caserne
 casernes
 costumery
 caserns
-cases
+cases 1
 caseum
 cordis
 caseworks
