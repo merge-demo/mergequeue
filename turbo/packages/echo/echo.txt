@@ -9819,7 +9819,7 @@ empiric
 evolving
 estampede
 estang
-ethnographist
+ethnographist 1
 extincteur 1
 econometrician
 eatables
