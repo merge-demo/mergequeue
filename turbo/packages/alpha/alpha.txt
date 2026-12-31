@@ -19266,7 +19266,7 @@ attractions
 antitarnish
 amaranthus
 autotypes
-areal
+areal 1
 areasoner
 areca
 arecain
