@@ -10720,7 +10720,7 @@ eaver
 erasable
 enwraps
 exhumate
-exedra
+exedra 1
 elicitory
 etherializing
 equiformal
