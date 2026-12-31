@@ -8787,7 +8787,7 @@ allied
 allies
 acceders
 autoagglutinating
-arctoid
+arctoid 1
 alligatorfish
 alligatorfishes
 arbinose
