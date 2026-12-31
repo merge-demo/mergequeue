@@ -10627,7 +10627,7 @@ eudemonic
 epappose 1
 electroneutrality
 evilproof
-eisodic
+eisodic 1
 enmoss
 excavate
 endozoa
