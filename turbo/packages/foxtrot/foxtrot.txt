@@ -5052,7 +5052,7 @@ flippantly
 forthgoing 1
 flagellulae
 fibrocrystalline
-flappable
+flappable 1
 frankalmoin
 fermions
 figlike
