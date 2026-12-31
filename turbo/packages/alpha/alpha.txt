@@ -19867,7 +19867,7 @@ acapsular
 adeptest
 acquereur
 armies
-abthainry
+abthainry 1
 armiferous
 agnoetism
 agnoetae
