@@ -2070,7 +2070,7 @@ frothiness
 felahin
 factionalist
 fendillation
-favissae
+favissae 1
 fusulas
 fieldfare
 foys
