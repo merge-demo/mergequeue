@@ -4854,7 +4854,7 @@ footfall
 fustigate
 floor
 fickleness
-fooless
+fooless 1
 flagstick
 flagworm 1
 fandangle
