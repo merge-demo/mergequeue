@@ -3557,7 +3557,7 @@ bathymetrical
 biggonet
 bathing 1
 bastinadoes
-beckoning
+beckoning 1
 balon
 byronish
 brushy
