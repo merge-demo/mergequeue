@@ -8689,7 +8689,7 @@ deraigned
 demobbed
 desalinizing 1
 dichastasis
-deathrate
+deathrate 1
 depolarizing
 diethylethanolamine
 diastereoisomerism
