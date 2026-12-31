@@ -1609,7 +1609,7 @@ egressed
 egresses
 exequial
 extraphysiological
-expounded
+expounded 1
 egret
 egromancy
 emptiness
