@@ -5031,7 +5031,7 @@ flanneling
 fungoidal
 fellatios
 forepaw
-ferries
+ferries 1
 foments
 fumatory 1
 forekeel
