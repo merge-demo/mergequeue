@@ -12812,7 +12812,7 @@ barrelhouse
 boomable
 boomah
 baritonal
-boomboxes
+boomboxes 1
 boomed
 bandana
 boozehound
