@@ -1955,7 +1955,7 @@ disobeys
 dreader
 depressant
 dobla
-deckload
+deckload 1
 doze
 dodoism
 dungy
