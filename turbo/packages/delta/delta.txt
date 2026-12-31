@@ -6317,7 +6317,7 @@ delacrimation
 dermestid
 dermatoneural
 dextrogyration
-deject
+deject 1
 debit
 defibrillate
 disseminating
