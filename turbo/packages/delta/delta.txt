@@ -3157,7 +3157,7 @@ dryness
 defeats
 deathroot
 defeature
-debted
+debted 1
 daribah
 discharges
 dunnock
