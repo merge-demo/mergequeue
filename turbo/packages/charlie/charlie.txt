@@ -10329,7 +10329,7 @@ chickpeas
 cerer
 chickstone
 consultory
-canariote
+canariote 1
 chickwit 1
 chicle
 chicly
