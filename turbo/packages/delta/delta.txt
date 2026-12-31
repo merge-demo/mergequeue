@@ -11455,7 +11455,7 @@ discolouring
 discolourization
 discourt
 discombobulate
-disuniform
+disuniform 1
 denominator
 daps
 demerse
