@@ -9125,7 +9125,7 @@ grumose
 gun
 guttation
 geophagist
-grindable
+grindable 1
 gibbose
 galagos 1
 gorillas
