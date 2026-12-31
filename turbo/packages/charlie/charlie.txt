@@ -19524,7 +19524,7 @@ colstaff
 cnidogenous
 chasid
 coltishly
-coltlike
+coltlike 1
 calicos
 coltoria
 clubbier
