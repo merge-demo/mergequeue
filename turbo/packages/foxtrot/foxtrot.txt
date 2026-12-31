@@ -2775,7 +2775,7 @@ festoonery
 foretellable
 familistere
 fuddlebrained
-forgivingness
+forgivingness 1
 featness
 festinated
 festinating
