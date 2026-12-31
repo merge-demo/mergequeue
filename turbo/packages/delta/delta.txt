@@ -10193,7 +10193,7 @@ delitescency
 despise
 deemed 1
 dinkier
-dinkiest
+dinkiest 1
 departments
 dinking
 defatting
