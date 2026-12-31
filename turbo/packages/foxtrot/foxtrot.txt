@@ -8138,7 +8138,7 @@ foregate
 forthwith 1
 funnel
 ferberite
-fructuosity
+fructuosity 1
 fossilology
 foretrace
 forecastleman
