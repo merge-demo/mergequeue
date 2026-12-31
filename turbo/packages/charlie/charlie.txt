@@ -29194,7 +29194,7 @@ cryosel
 cryospheric
 criosphinx
 chromatospheric
-criosphinxes
+criosphinxes 1
 catrigged
 cryostat
 cryosurgeon
