@@ -9443,7 +9443,7 @@ flamens 1
 fratry
 flippery
 flexibly
-furnaceman
+furnaceman 1
 fistful
 fulcrate 1
 furculum
