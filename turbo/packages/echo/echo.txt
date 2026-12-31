@@ -3585,7 +3585,7 @@ exhibits
 epitomically
 embows
 exanimate
-enculturate
+enculturate 1
 enclog
 entamoeba
 encyclopaediac
