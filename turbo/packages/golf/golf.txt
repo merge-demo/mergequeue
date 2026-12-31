@@ -1640,7 +1640,7 @@ gorkiesque
 grates
 gif 1
 gastrodermal
-gastrodermis 1
+gastrodermis 2
 gulfweed
 galeopithecus
 gastroduodenitis
