@@ -10071,7 +10071,7 @@ frondiform 1
 feudatary
 firster
 foredecree
-formalise
+formalise 1
 fearfulness
 footwear
 finfishes
