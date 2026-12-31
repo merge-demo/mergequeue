@@ -5492,7 +5492,7 @@ excitate
 examiner
 epizoal
 equiformity
-enzymosis
+enzymosis 1
 enervation
 ethnically
 enetophobia
