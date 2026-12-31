@@ -25933,7 +25933,7 @@ corticolous
 corticose
 corticosteroids 1
 clandestinity
-convexity
+convexity 1
 callovian
 ceintures
 corticotrophin
