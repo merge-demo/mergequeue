@@ -14812,7 +14812,7 @@ decomponible
 demagogic
 doctorhood 1
 doctorial
-disadjust
+disadjust 1
 doctorially
 doctoring
 doctorize
