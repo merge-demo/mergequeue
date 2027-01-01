@@ -10611,7 +10611,7 @@ dunnaged
 delisting
 diplonts
 diplophase
-difficultness
+difficultness 1
 deviously
 dulias
 dezinced
