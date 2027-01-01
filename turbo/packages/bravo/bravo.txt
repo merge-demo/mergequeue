@@ -3922,7 +3922,7 @@ bombardier
 bocstaff
 befuddler
 brickbats
-bulkily
+bulkily 1
 bedirty
 bdelloura
 barbra
