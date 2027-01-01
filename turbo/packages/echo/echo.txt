@@ -7873,7 +7873,7 @@ epilimnia
 epigrams
 entozoan
 epiguanine
-elementate
+elementate 1
 enablement
 eireannach
 executioner
