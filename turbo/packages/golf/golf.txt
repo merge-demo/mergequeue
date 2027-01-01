@@ -68,7 +68,7 @@ gluemaking
 gamboler
 gogga
 gonidiophore
-gd
+gd 1
 galeenies
 garoo
 gossiper
