@@ -17123,7 +17123,7 @@ carduus
 coadjutorship
 coadjutress
 coadjutrix
-coadjuvate
+coadjuvate 1
 chartology
 crasser
 coadminister
