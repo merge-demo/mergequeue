@@ -18539,7 +18539,7 @@ diumvirate
 dibbling 1
 drivage
 diagraphic
-desulfurization
+desulfurization 1
 darbs 1
 disrates
 durians
