@@ -6104,7 +6104,7 @@ gibbled
 grisset 1
 grume
 gnaws
-gramineous
+gramineous 1
 gneiss
 glengarries
 gullibly
