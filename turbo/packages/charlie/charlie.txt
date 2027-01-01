@@ -16525,7 +16525,7 @@ clogwheel
 canners
 clogwyn
 calvinian
-cloyedness
+cloyedness 1
 chloralization
 cloyingly
 cysteinic
