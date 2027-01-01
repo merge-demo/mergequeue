@@ -8623,7 +8623,7 @@ electrovital
 echowise
 espavel
 equielliptical
-equigranular
+equigranular 1
 ecocide
 equilateral
 eriogonum
