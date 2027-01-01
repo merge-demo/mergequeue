@@ -10420,7 +10420,7 @@ finnesko
 fillagree 1
 fescue
 furlongs
-fullery
+fullery 1
 founded
 foreadvice
 frontotemporal
