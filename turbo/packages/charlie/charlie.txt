@@ -11483,7 +11483,7 @@ corelysis
 choirmasters
 cornaceous
 charthouse
-climature
+climature 1
 classmen
 calumnies
 costless
