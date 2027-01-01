@@ -15297,7 +15297,7 @@ diagnostics
 design
 distilleries
 dudman 1
-dismit
+dismit 1
 demonolatry
 deafforestation
 dolphus 1
