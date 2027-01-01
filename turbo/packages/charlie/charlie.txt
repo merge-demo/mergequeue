@@ -24630,7 +24630,7 @@ conidae
 copyreader
 copyreaders
 caudalward
-copyreading
+copyreading 1
 curiosos
 copyrightable
 consisting
