@@ -2176,7 +2176,7 @@ campylite
 chimneyhead
 campylometer
 cynicist
-coffeecup
+coffeecup 1
 cheery 1
 campyloneuron
 cowhide
