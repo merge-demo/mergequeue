@@ -643,7 +643,7 @@ frame
 facesaving
 falconelle
 falsifier
-frogmouths
+frogmouths 1
 foll
 foveolet
 floaty
