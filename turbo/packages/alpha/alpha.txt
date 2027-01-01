@@ -14455,7 +14455,7 @@ abox
 anthracothere
 anthracotherium
 anthracotic
-anthradiol
+anthradiol 1
 anthraflavic
 aerographics
 acetochloral
