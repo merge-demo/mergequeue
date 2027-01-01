@@ -4218,7 +4218,7 @@ adoptionist
 apocynum
 apepsy
 acroparalysis
-ador
+ador 1
 adorable
 ablegate
 amicrobic
