@@ -28533,7 +28533,7 @@ credences
 coring
 conterminant
 credencive
-conditioning
+conditioning 1
 credenda
 confluently
 cassada
