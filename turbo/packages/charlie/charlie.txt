@@ -19681,7 +19681,7 @@ clathrina
 catogene
 compendiousness
 claptrap
-chemisorption
+chemisorption 1
 clefts
 comatiks
 comatosely
