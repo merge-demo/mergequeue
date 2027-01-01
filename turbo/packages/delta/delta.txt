@@ -16356,7 +16356,7 @@ dissimulating
 duplation
 defilade
 defrost
-devirginator
+devirginator 1
 downstrokes
 downtake
 duodecane
