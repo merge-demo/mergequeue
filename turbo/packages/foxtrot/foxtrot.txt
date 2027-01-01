@@ -10901,7 +10901,7 @@ feeing
 fieldwort
 foreteller
 fliskier
-forsworn
+forsworn 1
 falloffs
 fides 1
 fulleries 1
