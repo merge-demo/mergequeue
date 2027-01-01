@@ -7750,7 +7750,7 @@ antichresis
 adzooks
 ambiance 1
 autoplastic
-allice
+allice 1
 arbours
 aloadae
 aculeolate
