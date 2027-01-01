@@ -8742,7 +8742,7 @@ eluted
 euphemisms
 ethysulphuric
 embrowd
-equities
+equities 1
 equivalenced
 equivalent
 ensiles
