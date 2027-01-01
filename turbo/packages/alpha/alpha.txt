@@ -3812,7 +3812,7 @@ airframes
 adiaphoron
 adiated
 ammodytidae
-adiathermancy
+adiathermancy 1
 antioxidase
 alcoranist
 accipitrary
