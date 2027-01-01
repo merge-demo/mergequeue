@@ -636,7 +636,7 @@ behearse
 bacterid
 birdcages
 baraka
-behaves
+behaves 1
 barracked
 brin
 bletherskate
