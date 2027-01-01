@@ -2078,7 +2078,7 @@ cardinalities
 comdg
 condoles
 crunchier
-campanile
+campanile 1
 colloquiquiums
 cyclist
 campaniliform
