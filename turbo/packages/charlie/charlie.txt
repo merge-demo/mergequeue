@@ -16033,7 +16033,7 @@ cleverish
 clevis
 columbous
 caridea
-capillariness
+capillariness 1
 cyanins
 cuculiform
 cotypes
