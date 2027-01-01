@@ -9150,7 +9150,7 @@ chase
 chaseable
 chased
 corbeilles
-chases
+chases 1
 chashitsu
 chasm
 carbureting
