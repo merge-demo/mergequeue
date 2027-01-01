@@ -655,7 +655,7 @@ frowstier
 flyways
 fulgurite 1
 falsity
-faltboat
+faltboat 1
 flugelmen
 faltere 1
 flavored
