@@ -8439,7 +8439,7 @@ duopsony
 degreed
 diamagnet
 diamagnetic
-diamagnetism
+diamagnetism 1
 dredging
 ditrochee
 deflexed
