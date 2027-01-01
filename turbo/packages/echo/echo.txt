@@ -1364,7 +1364,7 @@ enopla
 eucalyptol 1
 echelon
 examinative
-efficacy
+efficacy 1
 ethene
 efficacies
 engines
