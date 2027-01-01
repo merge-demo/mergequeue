@@ -10624,7 +10624,7 @@ dustcoat
 diploplaculate
 drawbacks
 degarnish
-dolomize
+dolomize 1
 doon
 discoveries
 dithionous
