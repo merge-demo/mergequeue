@@ -6596,7 +6596,7 @@ goulan
 ghostwrite
 gingivolabial
 gruis
-gawkiest
+gawkiest 1
 geldesprung
 graduateship
 gallinula
