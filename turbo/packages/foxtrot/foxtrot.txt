@@ -1037,7 +1037,7 @@ fulfill
 farmeress
 fireling
 flerrying
-farmerly
+farmerly 1
 foreknowledge
 forrel
 ferash
