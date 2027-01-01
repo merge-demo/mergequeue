@@ -7492,7 +7492,7 @@ dopster
 downtowner
 deuced
 dizenment 1
-deuces
+deuces 1
 densimetric
 detested
 diachylum
