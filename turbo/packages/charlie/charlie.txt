@@ -29814,7 +29814,7 @@ cropsick
 cropweed
 calorimeters
 casekeeper
-criminalese
+criminalese 1
 cytons
 croquets
 concussively
