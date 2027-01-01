@@ -16718,7 +16718,7 @@ avie
 aph
 aggers
 acaridan
-abjuration
+abjuration 1
 asserters
 agre
 assails
