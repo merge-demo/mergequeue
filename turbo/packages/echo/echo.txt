@@ -2677,7 +2677,7 @@ encephalocele
 epispadia 1
 epigenesist
 electrotherapeutical
-entrep
+entrep 1
 estampie
 expectorating
 excitors
