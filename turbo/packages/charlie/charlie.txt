@@ -12093,7 +12093,7 @@ cyclonoscope
 crupper 2
 conjecturalist
 chresmology
-chrestomathics
+chrestomathics 1
 chrestomathies
 celluliferous
 chria
