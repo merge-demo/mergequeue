@@ -12083,7 +12083,7 @@ chowses
 chowtime
 chowtimes
 chrematheism
-chrematistic
+chrematistic 1
 chremsel
 chremzlach
 caenogaea
