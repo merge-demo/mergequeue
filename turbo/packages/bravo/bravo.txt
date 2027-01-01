@@ -1815,7 +1815,7 @@ bowmen
 backset
 balloonet
 bedsprings
-bambute
+bambute 1
 blackheart
 baserunning
 belonid
