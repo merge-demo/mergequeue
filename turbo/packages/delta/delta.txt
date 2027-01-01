@@ -6752,7 +6752,7 @@ desilicify
 desilicified 1
 desiliconization
 dribbed
-doubly
+doubly 1
 disuniters
 documentize
 delate
