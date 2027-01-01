@@ -5581,7 +5581,7 @@ allomerism
 attentat
 apholate 1
 aftershaft
-aftershafted
+aftershafted 1
 acetylcholinic
 almagests
 appalachia
