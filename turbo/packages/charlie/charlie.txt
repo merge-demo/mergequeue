@@ -28185,7 +28185,7 @@ celebres
 colter
 cuckooed
 crosscutter
-cranked
+cranked 1
 cranker
 cullis
 crankily
