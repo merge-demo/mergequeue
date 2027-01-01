@@ -581,7 +581,7 @@ epigynum
 excision
 esophagoscopy
 eurypelma
-eurythermic
+eurythermic 1
 ecclesiastes
 electrostatically
 excommunicates
