@@ -1839,7 +1839,7 @@ eightling
 edematose
 euler
 elychnious
-epidiorite
+epidiorite 1
 encystments
 errabund
 elaterin
