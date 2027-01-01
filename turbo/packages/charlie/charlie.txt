@@ -10597,7 +10597,7 @@ cubic
 contract
 conservatoire
 covings
-corybantic
+corybantic 1
 cosmopolis
 camise
 campanology
