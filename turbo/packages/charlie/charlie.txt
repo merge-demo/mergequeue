@@ -31230,7 +31230,7 @@ craniopathy
 clawhammer
 culverineer
 cacanapa
-cura
+cura 1
 correctness
 chetah
 curable
