@@ -25343,7 +25343,7 @@ corncutter
 corndodger
 cornea
 corneal
-corneas
+corneas 1
 chiurm
 cheddaring
 cappelenite
