@@ -18241,7 +18241,7 @@ battles
 bacteraemia
 buybacks
 bribee
-bases
+bases 1
 bioreaction
 bocci
 butteryfingered
