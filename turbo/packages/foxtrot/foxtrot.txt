@@ -6642,7 +6642,7 @@ formaldehydesulphoxylate
 fancify
 forevouched
 foehnlike
-faulted
+faulted 1
 fumbling
 fulgurating
 forenotice
