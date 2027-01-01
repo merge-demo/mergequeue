@@ -6435,7 +6435,7 @@ des
 dispensative
 desensitized
 drudgeries
-downwards
+downwards 1
 desaccharification
 desmatippus
 defalcation
