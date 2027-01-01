@@ -17558,7 +17558,7 @@ conducible
 coccerin
 corr 1
 coccic
-coccidae
+coccidae 1
 cookies
 cultivative
 coagency
