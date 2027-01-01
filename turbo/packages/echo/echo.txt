@@ -326,7 +326,7 @@ enameling
 elfship
 euboic
 eastling
-embetter
+embetter 1
 eruditionist
 escots
 engaze
