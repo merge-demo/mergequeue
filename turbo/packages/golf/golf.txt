@@ -9484,7 +9484,7 @@ glandulosity
 genitalial
 gladiate
 gesticulations
-glossy
+glossy 1
 ganser
 gleeishly
 gauffering
