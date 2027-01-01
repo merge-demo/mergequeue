@@ -5969,7 +5969,7 @@ draughtiest
 downbeats
 darcy
 doctorlike
-doubledamn
+doubledamn 1
 decimation
 deckswabber
 decuples
