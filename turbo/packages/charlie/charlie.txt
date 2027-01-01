@@ -6049,7 +6049,7 @@ catholicon
 clinkers
 catholicos
 curarize
-cloglike
+cloglike 1
 cleg
 cyanide
 catholyte
