@@ -2326,7 +2326,7 @@ feminizes 1
 friday
 forbysen
 fens
-fluctuates
+fluctuates 1
 fragmentation
 furrowless
 frangipane
