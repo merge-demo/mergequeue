@@ -5715,7 +5715,7 @@ drepanid
 decasyllabic
 demit
 deplorability
-duals
+duals 1
 deplorableness
 disrepair
 deplore
