@@ -5161,7 +5161,7 @@ elevens
 endogenae
 efference
 euchres
-echeloning
+echeloning 1
 enchanter
 expedition
 endogenous
