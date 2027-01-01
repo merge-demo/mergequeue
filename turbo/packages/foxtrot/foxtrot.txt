@@ -9949,7 +9949,7 @@ fishworks
 frumentum
 flatlanders
 flanche
-frantic
+frantic 1
 favor
 flowerfence
 frigidly
