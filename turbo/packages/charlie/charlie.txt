@@ -27349,7 +27349,7 @@ courbe
 chemistries
 courbette
 courbettes
-clogginess
+clogginess 1
 carcaneted
 cantillation 1
 courgette
