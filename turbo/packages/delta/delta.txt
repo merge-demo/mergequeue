@@ -13655,7 +13655,7 @@ dialecticism
 dignitarial
 distractedness
 dolce
-def 1
+def 2
 dissimilars
 dentaries
 dequantitate
