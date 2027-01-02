@@ -1392,7 +1392,7 @@ gallotannin
 gasified
 gausterer
 gearshift
-gangplow
+gangplow 1
 galvanopsychic
 gossipee
 gipsying 1
