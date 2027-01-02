@@ -11630,7 +11630,7 @@ demiditone
 dishexecontahedroid
 disentanglements
 deprecated
-discost
+discost 1
 dimorphite
 digitally
 dulcity
