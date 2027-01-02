@@ -4888,7 +4888,7 @@ factuality
 fabricational
 funks
 foldedly
-frumpy
+frumpy 1
 fives
 fibrinate
 fellage
