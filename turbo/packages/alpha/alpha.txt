@@ -1439,7 +1439,7 @@ amplitude
 accite
 anoplotheriidae
 acclaimable
-amblyope
+amblyope 1
 atocha
 anagignoskomena
 acclaimer
