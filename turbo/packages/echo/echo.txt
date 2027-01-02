@@ -11504,7 +11504,7 @@ elegancies
 epicurean
 elastometer
 emcee
-encheiria
+encheiria 1
 erotylid
 exhaling
 eserin
