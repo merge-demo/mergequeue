@@ -5784,7 +5784,7 @@ fulgurant
 fause
 fribble
 family
-fevertwig
+fevertwig 1
 flambee
 frett
 facemaker
