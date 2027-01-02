@@ -3457,7 +3457,7 @@ fortunation
 forebowline
 frag
 franklinist 1
-forswearer
+forswearer 1
 flaccidly 1
 figgiest
 fraternisation
