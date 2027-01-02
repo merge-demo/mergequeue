@@ -337,7 +337,7 @@ estops 1
 eastre
 enturret
 extramolecular
-exempla
+exempla 1
 empresse
 embleming
 epirogenic
