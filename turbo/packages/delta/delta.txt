@@ -15755,7 +15755,7 @@ dornic
 deletive
 deterred
 dornick
-dornicks
+dornicks 1
 datival
 dornock
 dornocks
