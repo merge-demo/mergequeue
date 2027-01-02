@@ -1224,7 +1224,7 @@ gadded 1
 grocerymen
 gleetier
 gripiest
-gatewards
+gatewards 1
 grannybush
 galavants
 gramy
