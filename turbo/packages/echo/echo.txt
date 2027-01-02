@@ -13003,7 +13003,7 @@ epopee
 endochondral
 espiegle
 embryonal
-ezba
+ezba 1
 eperotesis
 entastic
 existentially
