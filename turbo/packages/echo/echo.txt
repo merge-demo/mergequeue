@@ -268,7 +268,7 @@ exhumers
 epigoneion
 enqueue
 enantioblastic
-epupillate
+epupillate 1
 endognath
 ectocuniform
 enounces
