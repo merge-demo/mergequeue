@@ -7237,7 +7237,7 @@ enterally
 eolopiles 1
 enraptures
 enigmatically
-exsector
+exsector 1
 electrocatalytic
 encephalomere
 epidemiology
