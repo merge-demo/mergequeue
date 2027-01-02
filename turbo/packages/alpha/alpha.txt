@@ -4787,7 +4787,7 @@ anaretic
 antihum 1
 aorists
 aeriality
-angiasthenia
+angiasthenia 1
 acmaea
 aerials
 aeric
