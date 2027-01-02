@@ -1003,7 +1003,7 @@ edaphosaurus
 edana
 explosibility 1
 encapsules
-euthanasic
+euthanasic 1
 enterocinetic
 epoxide
 endearments
