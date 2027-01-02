@@ -4280,7 +4280,7 @@ dichotomous
 digallate
 doc
 delustering
-deceleration
+deceleration 1
 dismayingly
 delved
 dermatopathology
