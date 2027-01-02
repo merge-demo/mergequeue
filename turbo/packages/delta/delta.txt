@@ -846,7 +846,7 @@ disheartenment
 dreamtime
 dartmoor
 drizzling
-deteriorator
+deteriorator 1
 duralumin
 duotone
 decrudescence
