@@ -3351,7 +3351,7 @@ copyfitter
 caponizing
 caponniere
 capons
-caporal
+caporal 1
 caporals
 condyle
 candlestick
