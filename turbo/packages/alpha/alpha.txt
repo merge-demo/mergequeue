@@ -10936,7 +10936,7 @@ amnionata
 acclamation
 absolution
 amosite
-armsful
+armsful 1
 antipyretic
 anhydric
 adenophore
