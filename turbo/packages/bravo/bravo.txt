@@ -6447,7 +6447,7 @@ bedrocks
 baccate
 broached
 bletted
-brattling
+brattling 1
 benzotetrazole
 behaviorist
 burge
