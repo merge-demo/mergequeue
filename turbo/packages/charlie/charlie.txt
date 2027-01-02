@@ -22214,7 +22214,7 @@ counterrate
 contraband
 crematoriums
 cresotate
-connusable
+connusable 1
 characterizer
 campanularian
 choicer
