@@ -21993,7 +21993,7 @@ configurations
 configurative
 configure
 configures
-coxcombry
+coxcombry 1
 confinable
 coulterneb
 confine
