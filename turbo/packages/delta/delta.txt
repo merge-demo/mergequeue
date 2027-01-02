@@ -5399,7 +5399,7 @@ diamonds
 drown
 duodecimality
 desegregating
-disseminated
+disseminated 1
 deyhouse
 decoction
 delicatesse
