@@ -5291,7 +5291,7 @@ gamelan
 gromil
 glycerite
 gigmanism 1
-gymnadeniopsis
+gymnadeniopsis 1
 grouping
 glyceroxide
 glycide
