@@ -11249,7 +11249,7 @@ amphictyons
 anisospore
 amphid
 amphophile
-amphidiarthrosis
+amphidiarthrosis 1
 aryans
 amphidisc
 acridan
