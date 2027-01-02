@@ -7691,7 +7691,7 @@ alcoholdom
 abbrev
 alcoholemia
 appetition 1
-azan
+azan 1
 anaudia
 appendicocaecostomy
 autoprothesis
