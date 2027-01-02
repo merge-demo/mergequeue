@@ -10760,7 +10760,7 @@ flagstaves 1
 flirter
 fletches 1
 forgotten
-footraces
+footraces 1
 folious
 firedragon
 frutex
