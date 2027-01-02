@@ -14586,7 +14586,7 @@ archegosaurus
 anthropophagist
 accoutred
 anthropophagite
-amoebous
+amoebous 1
 allophonic
 auric
 amandine
