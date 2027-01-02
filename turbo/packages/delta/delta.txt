@@ -15312,7 +15312,7 @@ domains
 dativogerundial
 dissimilatory
 diploglossata
-damnificatus
+damnificatus 1
 decarboxylate
 dromic
 devoutlessly
