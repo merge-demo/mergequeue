@@ -9650,7 +9650,7 @@ defiliation
 dillies
 dipcoat
 dicerion
-definitive
+definitive 1
 dika
 dotage
 dampened
