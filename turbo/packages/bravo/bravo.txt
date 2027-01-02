@@ -4597,7 +4597,7 @@ bilker 1
 baloskionaceae
 ballbuster
 bedazzles
-bedazzlingly
+bedazzlingly 1
 bibliopolery
 beckon
 baptise
