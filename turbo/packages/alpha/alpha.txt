@@ -866,7 +866,7 @@ actionized
 arithmic
 amianthoid 1
 absentees
-absenters
+absenters 1
 antisensuousness 2
 aflatus
 absentminded
