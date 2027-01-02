@@ -1284,7 +1284,7 @@ disking
 datsuns
 disband
 demigardebras
-dissyllabize
+dissyllabize 1
 dysodyle
 dardanarius
 disturbed
