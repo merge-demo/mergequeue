@@ -1844,7 +1844,7 @@ doughnut
 debellator
 darapti
 drugmaker
-decriminalize
+decriminalize 1
 degeneratively
 defeudalize
 debilitates
