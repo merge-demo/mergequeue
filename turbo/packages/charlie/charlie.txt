@@ -5133,7 +5133,7 @@ careys
 caseharden
 colostric
 capsaicin
-callosity
+callosity 1
 casehardening
 candida
 casey
