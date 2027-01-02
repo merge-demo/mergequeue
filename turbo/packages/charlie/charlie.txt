@@ -10362,7 +10362,7 @@ cyatholith
 chiefest
 cervalet
 chiefish
-chieftain
+chieftain 1
 chieftaincy
 chieftainess
 chieftainry
