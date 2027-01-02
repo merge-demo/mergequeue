@@ -16501,7 +16501,7 @@ dervishlike
 despatcher
 darii
 dilucidate
-disdainable
+disdainable 1
 downcurved
 diomedes
 dictated
