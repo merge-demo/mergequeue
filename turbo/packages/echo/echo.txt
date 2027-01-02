@@ -5621,7 +5621,7 @@ epitritic
 excesses
 evelyn
 exiguities
-enforces
+enforces 1
 endent
 ectropion
 electivity
