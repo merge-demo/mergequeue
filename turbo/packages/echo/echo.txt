@@ -7492,7 +7492,7 @@ estall
 eophytic
 epicardiac
 eastmost 1
-electrosynthesis
+electrosynthesis 1
 ethylate
 epibatholithic
 electrodepositor
