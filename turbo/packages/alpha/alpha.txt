@@ -18542,7 +18542,7 @@ arboresque
 aardwolf
 apprizement
 aulacomnium
-arborical
+arborical 1
 arboricole
 addresses
 acceptees
