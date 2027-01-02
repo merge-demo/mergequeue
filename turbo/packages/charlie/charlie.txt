@@ -4907,7 +4907,7 @@ carageen
 carses
 cogitable
 carsick
-carsickness
+carsickness 1
 chromolithograph
 caviteno
 ceilinged
