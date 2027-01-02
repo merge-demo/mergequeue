@@ -9984,7 +9984,7 @@ followeth
 foreshroud
 framableness
 fenceless 1
-fanga
+fanga 1
 forerevelation
 fecundations
 foredeclare
